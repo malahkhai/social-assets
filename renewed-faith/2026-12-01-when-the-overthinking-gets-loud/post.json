@@ -8,9 +8,7 @@
     "#FaithTok",
     "#ChristianTikTok",
     "#PrayerLife",
-    "#VerseOfTheDay",
-    "#DailyPrayer",
-    "#QuietTime"
+    "#VerseOfTheDay"
   ],
   "templates": [
     "pov",
@@ -19,7 +17,16 @@
     "listicle",
     "notes",
     "quote-photo",
-    "app-showcase"
+    "end-card"
+  ],
+  "photos": [
+    "forest-light",
+    "night-sky",
+    "calm-ocean",
+    "library-books",
+    "writing-pages",
+    "golden-sunrise",
+    "open-books"
   ],
   "slides": [
     {
@@ -61,7 +68,7 @@
       "template": "notes",
       "title": "A prayer when my thoughts will not sit down",
       "body": "Lord, I give you every thought I have been carrying. Teach my mind to be still.",
-      "background": "journal-desk",
+      "background": "writing-pages",
       "overlay": "darker"
     },
     {
@@ -74,13 +81,11 @@
       "translation": "KJV"
     },
     {
-      "template": "app-showcase",
+      "template": "end-card",
       "background": "open-books",
       "overlay": "darker",
       "title": "A daily verse\nis waiting",
-      "body": "Renewed Faith, in the App Store.",
-      "screenshot": "renewed-faith-bible-phone.jpg",
-      "show_icon": false
+      "cta": "Renewed Faith, in the App Store."
     }
   ],
   "files": [
