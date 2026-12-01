@@ -68,9 +68,6 @@
       "background": "color-powder",
       "overlay": "ink",
       "title": "Create your\nfree page",
-      "body": "getreplypass.com",
-      "footer": "No card needed to start.",
-      "show_icon": true,
       "cta": "Create a free page at getreplypass.com"
     }
   ],
@@ -82,7 +79,7 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 14.87,
-    "size_bytes": 3746630
+    "size_bytes": 3727411
   },
   "music": {
     "id": "holiznacc0-funky-pop",
