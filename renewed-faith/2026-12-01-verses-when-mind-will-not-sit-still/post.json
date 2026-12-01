@@ -1,0 +1,85 @@
+{
+  "brand": "renewed-faith",
+  "slug": "verses-when-mind-will-not-sit-still",
+  "date": "2026-12-01",
+  "caption": "A verse for the morning your thoughts will not sit still.\nSave this for a noisy day.\nRenewed Faith is in the App Store. Link in bio.\nWhat’s the verse you keep coming back to?",
+  "hashtags": [
+    "#BibleTok",
+    "#FaithTok",
+    "#ChristianTikTok",
+    "#VerseOfTheDay",
+    "#DailyDevotional",
+    "#Prayer",
+    "#QuietTime"
+  ],
+  "slides": [
+    {
+      "layout": "hook",
+      "eyebrow": "Save this",
+      "title": "5 verses I read\nwhen my mind\nwill not sit still",
+      "highlight": "will not sit still",
+      "body": "For the mornings your thoughts will not quiet down."
+    },
+    {
+      "layout": "verse",
+      "number": 1,
+      "eyebrow": "For the overthinking",
+      "quote": "In the multitude of my thoughts within me thy comforts delight my soul.",
+      "reference": "Psalm 94:19",
+      "translation": "KJV",
+      "number_total": 5
+    },
+    {
+      "layout": "verse",
+      "number": 2,
+      "eyebrow": "For a wandering mind",
+      "quote": "Thou wilt keep him in perfect peace, whose mind is stayed on thee: because he trusteth in thee.",
+      "reference": "Isaiah 26:3",
+      "translation": "KJV",
+      "number_total": 5
+    },
+    {
+      "layout": "verse",
+      "number": 3,
+      "eyebrow": "For the restless heart",
+      "quote": "And the peace of God, which passeth all understanding, shall keep your hearts and minds through Christ Jesus.",
+      "reference": "Philippians 4:7",
+      "translation": "KJV",
+      "number_total": 5
+    },
+    {
+      "layout": "verse",
+      "number": 4,
+      "eyebrow": "For what you are carrying",
+      "quote": "Casting all your care upon him; for he careth for you.",
+      "reference": "1 Peter 5:7",
+      "translation": "KJV",
+      "number_total": 5
+    },
+    {
+      "layout": "verse",
+      "number": 5,
+      "eyebrow": "For a troubled mind",
+      "quote": "Peace I leave with you, my peace I give unto you: not as the world giveth, give I unto you. Let not your heart be troubled, neither let it be afraid.",
+      "reference": "John 14:27",
+      "translation": "KJV",
+      "number_total": 5
+    },
+    {
+      "layout": "closing",
+      "title": "Save this\nfor a noisy day.",
+      "highlight": "noisy day",
+      "body": "A daily verse is waiting\nin Renewed Faith.",
+      "show_icon": true
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ]
+}
