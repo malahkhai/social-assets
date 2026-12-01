@@ -1,0 +1,84 @@
+{
+  "brand": "debriefher",
+  "slug": "told-debra-about-the-date",
+  "date": "2026-12-01",
+  "caption": "ok but why did nobody tell me i could just tell this app about the date.\nI talked to Debra (she's the AI in DebriefHer) about how it actually felt. not advice, not a diagnosis — she helps you notice the pattern.\nprivate dating journal. link in bio.\nwhat's the one thing you always forget to write down after?",
+  "hashtags": [
+    "#DatingTok",
+    "#datingjournal",
+    "#TalkToDebra",
+    "#DebriefHer",
+    "#greenflags"
+  ],
+  "templates": [
+    "native",
+    "notes",
+    "listicle",
+    "pov",
+    "end-card"
+  ],
+  "photos": [
+    "soft-bedroom",
+    "writing-desk",
+    "fairy-lights",
+    "window-room",
+    "beige-room"
+  ],
+  "slides": [
+    {
+      "template": "native",
+      "background": "soft-bedroom",
+      "title": "ok but why did nobody tell me i could just tell this app about the date"
+    },
+    {
+      "template": "notes",
+      "chat_title": "Debra",
+      "messages": [
+        {
+          "from": "me",
+          "text": "the date was fine but i keep rereading his last text"
+        },
+        {
+          "from": "them",
+          "text": "want to unpack how it felt, not just what he said?"
+        },
+        {
+          "from": "me",
+          "text": "yeah. i think i liked him more when he was consistent"
+        }
+      ],
+      "background": "writing-desk",
+      "overlay": "lilac"
+    },
+    {
+      "template": "listicle",
+      "number": 1,
+      "title": "she doesn't tell you what to do",
+      "body": "You tell Debra about the date. She helps you name the feeling and notice the pattern.",
+      "background": "fairy-lights",
+      "overlay": "lilac",
+      "number_total": 1
+    },
+    {
+      "template": "pov",
+      "background": "window-room",
+      "overlay": "lilac",
+      "pov_style": "caption",
+      "title": "not a diagnosis.\njust a private place\nto see the pattern."
+    },
+    {
+      "template": "end-card",
+      "background": "beige-room",
+      "overlay": "lilac",
+      "title": "Talk it out.",
+      "cta": "Talk to Debra in DebriefHer."
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+  ]
+}
