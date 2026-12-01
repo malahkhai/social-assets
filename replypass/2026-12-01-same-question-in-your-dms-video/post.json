@@ -16,7 +16,7 @@
     "notes",
     "listicle",
     "quote-photo",
-    "photo-hook"
+    "end-card"
   ],
   "transitions": [
     "cut",
@@ -27,13 +27,13 @@
   "slides": [
     {
       "template": "photo-hook",
-      "background": "creator-desk",
+      "background": "laptop-wood",
       "overlay": "ink",
       "title": "Same question\nin your DMs\nagain?"
     },
     {
       "template": "notes",
-      "background": "stack-books",
+      "background": "planner",
       "overlay": "ink",
       "chat_title": "A follower",
       "messages": [
@@ -50,7 +50,7 @@
     {
       "template": "listicle",
       "number": 1,
-      "background": "desk-flatlay",
+      "background": "studio-office",
       "overlay": "ink",
       "title": "They see the price\nbefore they ask",
       "body": "You set it. They authorize it.",
@@ -58,19 +58,20 @@
     },
     {
       "template": "quote-photo",
-      "background": "keyboard-hands",
+      "background": "dark-laptop",
       "overlay": "ink",
       "title": "No reply\n= no charge.",
       "highlight": "no charge."
     },
     {
-      "template": "photo-hook",
-      "background": "neon-night",
+      "template": "end-card",
+      "background": "color-powder",
       "overlay": "ink",
       "title": "Create your\nfree page",
       "body": "getreplypass.com",
       "footer": "No card needed to start.",
-      "show_icon": true
+      "show_icon": true,
+      "cta": "Create a free page at getreplypass.com"
     }
   ],
   "video": {
@@ -81,7 +82,7 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 14.87,
-    "size_bytes": 4053960
+    "size_bytes": 3746630
   },
   "music": {
     "id": "holiznacc0-funky-pop",
@@ -91,6 +92,13 @@
     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
     "source_url": "https://freemusicarchive.org/music/holiznacc0/power-pop/funky-pop/"
   },
+  "photos": [
+    "laptop-wood",
+    "planner",
+    "studio-office",
+    "dark-laptop",
+    "color-powder"
+  ],
   "files": [
     "video.mp4",
     "cover.jpg"
