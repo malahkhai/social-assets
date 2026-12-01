@@ -1,0 +1,93 @@
+{
+  "type": "video",
+  "brand": "renewed-faith",
+  "slug": "start-again-today-video",
+  "date": "2026-12-01",
+  "caption": "You're not a bad Christian because you missed yesterday.\nThe mercies in this verse are new every morning (Lamentations 3:23, KJV).\nRenewed Faith is in the App Store. Link in bio.\nWhat's the verse you start over with?",
+  "hashtags": [
+    "#BibleTok",
+    "#FaithTok",
+    "#ChristianTikTok",
+    "#DailyPrayer",
+    "#QuietTime"
+  ],
+  "templates": [
+    "pov",
+    "quote-photo",
+    "listicle",
+    "notes",
+    "app-showcase"
+  ],
+  "transitions": [
+    "fade",
+    "fade",
+    "fade",
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "pov",
+      "background": "golden-sunrise",
+      "overlay": "warm",
+      "title": "you missed\nyesterday.\nit's okay."
+    },
+    {
+      "template": "quote-photo",
+      "background": "calm-ocean",
+      "overlay": "darker",
+      "eyebrow": "Start again today",
+      "quote": "They are new every morning: great is thy faithfulness.",
+      "reference": "Lamentations 3:23",
+      "translation": "KJV",
+      "seconds": 3.8
+    },
+    {
+      "template": "listicle",
+      "number": 1,
+      "background": "candle-warm",
+      "overlay": "warm",
+      "title": "Say one honest\nsentence to God",
+      "body": "No perfect words needed.",
+      "number_total": 1
+    },
+    {
+      "template": "notes",
+      "background": "journal-desk",
+      "overlay": "darker",
+      "title": "A tiny morning prayer",
+      "body": "Lord, I'm here. Help me begin again.",
+      "seconds": 3.4
+    },
+    {
+      "template": "app-showcase",
+      "background": "open-books",
+      "overlay": "darker",
+      "title": "Pick it back up\ntoday",
+      "body": "Renewed Faith, in the App Store.",
+      "screenshot": "renewed-faith-bible-phone.jpg",
+      "show_icon": false
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 15.4,
+    "size_bytes": 4515729
+  },
+  "music": {
+    "id": "patrickdavies-entering-autumn",
+    "title": "Entering Autumn",
+    "artist": "Patrick Davies",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/patrick-davies/single/entering-autumn/"
+  },
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ]
+}

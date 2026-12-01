@@ -1,0 +1,103 @@
+{
+  "type": "video",
+  "brand": "debriefher",
+  "slug": "replaying-the-date-video",
+  "date": "2026-12-01",
+  "caption": "replaying the whole date in your head? say it out loud (or type it) while it's still fresh.\ntalk to Debra, the AI in DebriefHer. private dating journal, no unsolicited advice. link in bio.\nwhat's the one thing you always forget to write down?",
+  "hashtags": [
+    "#DatingTok",
+    "#datingjournal",
+    "#situationship",
+    "#TalkToDebra",
+    "#DebriefHer"
+  ],
+  "templates": [
+    "photo-hook",
+    "notes",
+    "listicle",
+    "pov",
+    "app-showcase"
+  ],
+  "transitions": [
+    "cut",
+    "cut",
+    "cut",
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "photo-hook",
+      "background": "cozy-sheets",
+      "overlay": "lilac",
+      "title": "Replaying the\nwhole date in\nyour head?",
+      "highlight": "your head?"
+    },
+    {
+      "template": "notes",
+      "background": "coffee-cup",
+      "overlay": "lilac",
+      "chat_title": "Debra (AI)",
+      "messages": [
+        {
+          "from": "them",
+          "text": "Okay, how did it actually feel?"
+        },
+        {
+          "from": "me",
+          "text": "Fun... but I keep rereading his last text."
+        },
+        {
+          "from": "them",
+          "text": "Want to put it into words before it changes?"
+        }
+      ]
+    },
+    {
+      "template": "listicle",
+      "number": 1,
+      "background": "purple-haze",
+      "overlay": "lilac",
+      "title": "Name the feeling,\nnot the verdict",
+      "body": "Excited. Unsure.\nComfortable. Overthinking.",
+      "number_total": 1
+    },
+    {
+      "template": "pov",
+      "background": "neon-night",
+      "overlay": "lilac",
+      "pov_style": "caption",
+      "title": "was that a gut\nfeeling or just\nnerves?"
+    },
+    {
+      "template": "app-showcase",
+      "background": "soft-pink",
+      "overlay": "lilac",
+      "title": "Notice your\npatterns",
+      "body": "Talk to Debra in DebriefHer.",
+      "screenshot": "debriefher-insights-phone.png",
+      "show_icon": false
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 15.77,
+    "size_bytes": 4877147
+  },
+  "music": {
+    "id": "holiznacc0-happy-dance",
+    "title": "Happy Dance",
+    "artist": "HoliznaCC0",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/holiznacc0/power-pop/happy-dance-2/"
+  },
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ]
+}

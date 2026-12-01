@@ -1,0 +1,98 @@
+{
+  "type": "video",
+  "brand": "replypass",
+  "slug": "same-question-in-your-dms-video",
+  "date": "2026-12-01",
+  "caption": "Same question in your DMs again?\nWith ReplyPass, fans see your price before they ask. You earn only if you send a qualifying reply in time. No reply = no charge.\nCreate a free page at getreplypass.com. No card needed to start.\nWhat's the question you get asked more than anything else?",
+  "hashtags": [
+    "#CreatorTok",
+    "#linkinbio",
+    "#creatoreconomy",
+    "#smallcreator",
+    "#ReplyPass"
+  ],
+  "templates": [
+    "photo-hook",
+    "notes",
+    "listicle",
+    "quote-photo",
+    "photo-hook"
+  ],
+  "transitions": [
+    "cut",
+    "cut",
+    "cut",
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "photo-hook",
+      "background": "creator-desk",
+      "overlay": "ink",
+      "title": "Same question\nin your DMs\nagain?"
+    },
+    {
+      "template": "notes",
+      "background": "stack-books",
+      "overlay": "ink",
+      "chat_title": "A follower",
+      "messages": [
+        {
+          "from": "them",
+          "text": "Can I ask you about my portfolio?"
+        },
+        {
+          "from": "me",
+          "text": "Yes. Use my ReplyPass link. You'll see the price first."
+        }
+      ]
+    },
+    {
+      "template": "listicle",
+      "number": 1,
+      "background": "desk-flatlay",
+      "overlay": "ink",
+      "title": "They see the price\nbefore they ask",
+      "body": "You set it. They authorize it.",
+      "number_total": 1
+    },
+    {
+      "template": "quote-photo",
+      "background": "keyboard-hands",
+      "overlay": "ink",
+      "title": "No reply\n= no charge.",
+      "highlight": "no charge."
+    },
+    {
+      "template": "photo-hook",
+      "background": "neon-night",
+      "overlay": "ink",
+      "title": "Create your\nfree page",
+      "body": "getreplypass.com",
+      "footer": "No card needed to start.",
+      "show_icon": true
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 14.87,
+    "size_bytes": 4053960
+  },
+  "music": {
+    "id": "holiznacc0-funky-pop",
+    "title": "Funky Pop",
+    "artist": "HoliznaCC0",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/holiznacc0/power-pop/funky-pop/"
+  },
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ]
+}
