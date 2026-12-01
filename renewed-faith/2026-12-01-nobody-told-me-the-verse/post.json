@@ -1,0 +1,73 @@
+{
+  "brand": "renewed-faith",
+  "slug": "nobody-told-me-the-verse",
+  "date": "2026-12-01",
+  "caption": "wait why did nobody tell me there's an app that's just… a verse for the day.\nI've been opening Renewed Faith for the daily verse (and a short prayer) and then getting on with my day.\nIt's in the App Store. Link in bio.\nwhat's the verse you actually read this morning?",
+  "hashtags": [
+    "#BibleTok",
+    "#FaithTok",
+    "#ChristianTikTok",
+    "#VerseOfTheDay",
+    "#QuietTime"
+  ],
+  "templates": [
+    "native",
+    "quote-photo",
+    "notes",
+    "listicle",
+    "end-card"
+  ],
+  "photos": [
+    "pine-forest",
+    "sunlit-book",
+    "stack-books",
+    "mountain-sun",
+    "starry-mountains"
+  ],
+  "slides": [
+    {
+      "template": "native",
+      "background": "pine-forest",
+      "title": "wait why did nobody tell me there's an app that's just… a verse for the day"
+    },
+    {
+      "template": "quote-photo",
+      "background": "sunlit-book",
+      "overlay": "darker",
+      "eyebrow": "this morning's verse",
+      "quote": "Thy word is a lamp unto my feet, and a light unto my path.",
+      "reference": "Psalm 119:105",
+      "translation": "KJV"
+    },
+    {
+      "template": "notes",
+      "title": "a short prayer after the verse",
+      "body": "Lord, let your word be the first thing I reach for today.",
+      "background": "stack-books",
+      "overlay": "darker"
+    },
+    {
+      "template": "listicle",
+      "number": 1,
+      "title": "open it.\nread the verse.\nthat's the whole habit.",
+      "body": "A daily verse, and a short prayer if you want one.",
+      "background": "mountain-sun",
+      "overlay": "warm",
+      "number_total": 1
+    },
+    {
+      "template": "end-card",
+      "background": "starry-mountains",
+      "overlay": "darker",
+      "title": "A verse for today.",
+      "cta": "Renewed Faith, in the App Store."
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+  ]
+}
