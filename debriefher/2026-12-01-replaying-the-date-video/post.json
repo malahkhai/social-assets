@@ -16,7 +16,7 @@
     "notes",
     "listicle",
     "pov",
-    "app-showcase"
+    "end-card"
   ],
   "transitions": [
     "cut",
@@ -27,14 +27,14 @@
   "slides": [
     {
       "template": "photo-hook",
-      "background": "cozy-sheets",
+      "background": "linen-sofa",
       "overlay": "lilac",
       "title": "Replaying the\nwhole date in\nyour head?",
       "highlight": "your head?"
     },
     {
       "template": "notes",
-      "background": "coffee-cup",
+      "background": "latte-art",
       "overlay": "lilac",
       "chat_title": "Debra (AI)",
       "messages": [
@@ -55,7 +55,7 @@
     {
       "template": "listicle",
       "number": 1,
-      "background": "purple-haze",
+      "background": "lilac-glow",
       "overlay": "lilac",
       "title": "Name the feeling,\nnot the verdict",
       "body": "Excited. Unsure.\nComfortable. Overthinking.",
@@ -63,19 +63,17 @@
     },
     {
       "template": "pov",
-      "background": "neon-night",
+      "background": "city-bokeh",
       "overlay": "lilac",
       "pov_style": "caption",
       "title": "was that a gut\nfeeling or just\nnerves?"
     },
     {
-      "template": "app-showcase",
-      "background": "soft-pink",
+      "template": "end-card",
+      "background": "succulent",
       "overlay": "lilac",
       "title": "Notice your\npatterns",
-      "body": "Talk to Debra in DebriefHer.",
-      "screenshot": "debriefher-insights-phone.png",
-      "show_icon": false
+      "cta": "Talk to Debra in DebriefHer."
     }
   ],
   "video": {
@@ -86,7 +84,7 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 15.77,
-    "size_bytes": 4877147
+    "size_bytes": 4625761
   },
   "music": {
     "id": "holiznacc0-happy-dance",
@@ -96,6 +94,13 @@
     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
     "source_url": "https://freemusicarchive.org/music/holiznacc0/power-pop/happy-dance-2/"
   },
+  "photos": [
+    "linen-sofa",
+    "latte-art",
+    "lilac-glow",
+    "city-bokeh",
+    "succulent"
+  ],
   "files": [
     "video.mp4",
     "cover.jpg"
