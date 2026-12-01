@@ -8,15 +8,21 @@
     "#datingjournal",
     "#TalkToDebra",
     "#DebriefHer",
-    "#greenflags",
-    "#redflags"
+    "#greenflags"
   ],
   "templates": [
     "photo-hook",
     "notes",
     "listicle",
     "pov",
-    "app-showcase"
+    "end-card"
+  ],
+  "photos": [
+    "cozy-sheets",
+    "coffee-cup",
+    "purple-haze",
+    "neon-night",
+    "soft-pink"
   ],
   "slides": [
     {
@@ -63,13 +69,11 @@
       "title": "was it butterflies\nor was he just\ninconsistent?"
     },
     {
-      "template": "app-showcase",
+      "template": "end-card",
       "background": "soft-pink",
       "overlay": "lilac",
       "title": "Talk it out.\nGet clarity.",
-      "body": "Talk to Debra in DebriefHer.",
-      "screenshot": "debriefher-insights-phone.png",
-      "show_icon": false
+      "cta": "Talk to Debra in DebriefHer."
     }
   ],
   "files": [
