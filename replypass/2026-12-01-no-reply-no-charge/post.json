@@ -15,7 +15,16 @@
     "quote-photo",
     "listicle",
     "notes",
-    "pov"
+    "pov",
+    "end-card"
+  ],
+  "photos": [
+    "creator-desk",
+    "city-skyline",
+    "desk-flatlay",
+    "laptop-coffee",
+    "keyboard-hands",
+    "warm-abstract"
   ],
   "slides": [
     {
@@ -26,7 +35,7 @@
     },
     {
       "template": "quote-photo",
-      "background": "neon-night",
+      "background": "city-skyline",
       "overlay": "darker",
       "title": "No reply\n= no charge.",
       "highlight": "no charge."
@@ -53,7 +62,7 @@
           "text": "Yes — send it through my ReplyPass link. If I don't reply, you don't pay."
         }
       ],
-      "background": "stack-books",
+      "background": "laptop-coffee",
       "overlay": "ink"
     },
     {
@@ -61,9 +70,14 @@
       "background": "keyboard-hands",
       "overlay": "ink",
       "pov_style": "sticker",
-      "title": "You don't need a huge\nfollowing to have a\npay-link in your bio",
-      "footer": "Create a free page at getreplypass.com",
-      "show_icon": true
+      "title": "You don't need a huge\nfollowing to have a\npay-link in your bio"
+    },
+    {
+      "template": "end-card",
+      "background": "warm-abstract",
+      "overlay": "ink",
+      "title": "On your terms.",
+      "cta": "Create a free page at getreplypass.com"
     }
   ],
   "files": [
@@ -71,6 +85,7 @@
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg",
-    "slide-05.jpg"
+    "slide-05.jpg",
+    "slide-06.jpg"
   ]
 }
