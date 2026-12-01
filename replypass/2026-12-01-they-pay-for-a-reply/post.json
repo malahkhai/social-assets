@@ -1,0 +1,80 @@
+{
+  "brand": "replypass",
+  "slug": "they-pay-for-a-reply",
+  "date": "2026-12-01",
+  "caption": "broo why did nobody tell me you can have a pay-link for replies… and if you don't reply, they don't get charged.\nWith ReplyPass, fans see the price you set before they ask. No reply = no charge.\nCreate a free page at getreplypass.com. No card needed to start.\nwhat's the question you get asked more than anything else?",
+  "hashtags": [
+    "#CreatorTok",
+    "#linkinbio",
+    "#creatoreconomy",
+    "#smallcreator",
+    "#ReplyPass"
+  ],
+  "templates": [
+    "native",
+    "quote-photo",
+    "notes",
+    "listicle",
+    "end-card"
+  ],
+  "photos": [
+    "typing-hands",
+    "tech-desk",
+    "paperwork",
+    "office-loft",
+    "neon-tech"
+  ],
+  "slides": [
+    {
+      "template": "native",
+      "background": "typing-hands",
+      "title": "broo why did nobody tell me people will pay to get a reply… and if you don't reply they don't get charged"
+    },
+    {
+      "template": "quote-photo",
+      "background": "tech-desk",
+      "overlay": "ink",
+      "title": "No reply\n= no charge.",
+      "highlight": "no charge."
+    },
+    {
+      "template": "notes",
+      "chat_title": "A follower",
+      "messages": [
+        {
+          "from": "them",
+          "text": "can i ask you how you made that?"
+        },
+        {
+          "from": "me",
+          "text": "yes — send it through my ReplyPass link. if i don't reply, you don't pay."
+        }
+      ],
+      "background": "paperwork",
+      "overlay": "ink"
+    },
+    {
+      "template": "listicle",
+      "number": 1,
+      "title": "they see the price before they ask",
+      "body": "You set it. They authorize it. Nothing is captured until you send a qualifying reply.",
+      "background": "office-loft",
+      "overlay": "ink",
+      "number_total": 1
+    },
+    {
+      "template": "end-card",
+      "background": "neon-tech",
+      "overlay": "ink",
+      "title": "On your terms.",
+      "cta": "Create a free page at getreplypass.com"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+  ]
+}
