@@ -1,0 +1,60 @@
+{
+  "brand": "renewed-faith",
+  "slug": "got-my-14th-rejection-email",
+  "date": "2026-12-02",
+  "theme": "job-hunting",
+  "caption": "if you're job hunting right now, this one's for you 🤍 #jobsearch #faith #bibleverse #christiantiktok #encouragement",
+  "hashtags": [
+    "#jobsearch",
+    "#faith",
+    "#bibleverse",
+    "#christiantiktok",
+    "#encouragement"
+  ],
+  "templates": [
+    "native",
+    "native",
+    "quote-photo",
+    "end-card"
+  ],
+  "photos": [
+    "laptop-coffee",
+    "mug-by-window",
+    "soft-sunrise",
+    "golden-field"
+  ],
+  "slides": [
+    {
+      "template": "native",
+      "background": "laptop-coffee",
+      "overlay": "none",
+      "title": "got my 14th rejection email today and honestly i almost didn't open my bible"
+    },
+    {
+      "template": "native",
+      "background": "mug-by-window",
+      "overlay": "none",
+      "title": "but this is the verse i keep coming back to while i wait"
+    },
+    {
+      "template": "quote-photo",
+      "background": "soft-sunrise",
+      "overlay": "darker",
+      "quote": "Take therefore no thought for the morrow: for the morrow shall take thought for the things of itself.",
+      "reference": "Matthew 6:34",
+      "translation": "KJV"
+    },
+    {
+      "template": "end-card",
+      "background": "golden-field",
+      "overlay": "darker",
+      "title": "i get a verse like this every morning"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg"
+  ]
+}
