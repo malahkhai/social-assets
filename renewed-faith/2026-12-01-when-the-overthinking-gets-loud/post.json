@@ -1,0 +1,95 @@
+{
+  "brand": "renewed-faith",
+  "slug": "when-the-overthinking-gets-loud",
+  "date": "2026-12-01",
+  "caption": "when the overthinking gets loud, I just start repeating a verse until it sits down.\nSave this for a noisy day.\nRenewed Faith is in the App Store. Link in bio.\nWhat's the verse you keep coming back to?",
+  "hashtags": [
+    "#BibleTok",
+    "#FaithTok",
+    "#ChristianTikTok",
+    "#PrayerLife",
+    "#VerseOfTheDay",
+    "#DailyPrayer",
+    "#QuietTime"
+  ],
+  "templates": [
+    "pov",
+    "quote-photo",
+    "quote-photo",
+    "listicle",
+    "notes",
+    "quote-photo",
+    "app-showcase"
+  ],
+  "slides": [
+    {
+      "template": "pov",
+      "background": "forest-light",
+      "overlay": "darker",
+      "pov_style": "caption",
+      "title": "when the overthinking\ngets loud"
+    },
+    {
+      "template": "quote-photo",
+      "background": "night-sky",
+      "overlay": "darker",
+      "eyebrow": "For the overthinking",
+      "quote": "In the multitude of my thoughts within me thy comforts delight my soul.",
+      "reference": "Psalm 94:19",
+      "translation": "KJV"
+    },
+    {
+      "template": "quote-photo",
+      "background": "calm-ocean",
+      "overlay": "darker",
+      "eyebrow": "For a wandering mind",
+      "quote": "Thou wilt keep him in perfect peace, whose mind is stayed on thee: because he trusteth in thee.",
+      "reference": "Isaiah 26:3",
+      "translation": "KJV"
+    },
+    {
+      "template": "listicle",
+      "number": 3,
+      "title": "A verse for\nthe restless heart",
+      "body": "The peace of God shall keep your hearts and minds.",
+      "footer": "Philippians 4:7  ·  KJV",
+      "background": "library-books",
+      "overlay": "darker",
+      "number_total": 1
+    },
+    {
+      "template": "notes",
+      "title": "A prayer when my thoughts will not sit down",
+      "body": "Lord, I give you every thought I have been carrying. Teach my mind to be still.",
+      "background": "journal-desk",
+      "overlay": "darker"
+    },
+    {
+      "template": "quote-photo",
+      "background": "golden-sunrise",
+      "overlay": "warm",
+      "eyebrow": "For what you are carrying",
+      "quote": "Casting all your care upon him; for he careth for you.",
+      "reference": "1 Peter 5:7",
+      "translation": "KJV"
+    },
+    {
+      "template": "app-showcase",
+      "background": "open-books",
+      "overlay": "darker",
+      "title": "A daily verse\nis waiting",
+      "body": "Renewed Faith, in the App Store.",
+      "screenshot": "renewed-faith-bible-phone.jpg",
+      "show_icon": false
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ]
+}

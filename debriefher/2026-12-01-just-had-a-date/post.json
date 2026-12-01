@@ -1,0 +1,82 @@
+{
+  "brand": "debriefher",
+  "slug": "just-had-a-date",
+  "date": "2026-12-01",
+  "caption": "just had a date and now you're replaying the entire night in your head?\nwrite what happened while it's still true.\nTalk to Debra in DebriefHer — private, no unsolicited advice. Link in bio.",
+  "hashtags": [
+    "#DatingTok",
+    "#datingjournal",
+    "#TalkToDebra",
+    "#DebriefHer",
+    "#greenflags",
+    "#redflags"
+  ],
+  "templates": [
+    "photo-hook",
+    "notes",
+    "listicle",
+    "pov",
+    "app-showcase"
+  ],
+  "slides": [
+    {
+      "template": "photo-hook",
+      "background": "cozy-sheets",
+      "overlay": "lilac",
+      "title": "Just had a date?\nDon't overthink\nit alone.",
+      "highlight": "alone."
+    },
+    {
+      "template": "notes",
+      "chat_title": "Debra",
+      "messages": [
+        {
+          "from": "them",
+          "text": "How did your date go? Spill."
+        },
+        {
+          "from": "me",
+          "text": "He was sweet but the convo felt a bit one sided."
+        },
+        {
+          "from": "them",
+          "text": "I'm here for you. Want to unpack how it felt?"
+        }
+      ],
+      "background": "coffee-cup",
+      "overlay": "lilac"
+    },
+    {
+      "template": "listicle",
+      "number": 1,
+      "title": "Write it down\nwhile it's still true",
+      "body": "What happened. How it felt. What your gut said.",
+      "background": "purple-haze",
+      "overlay": "lilac",
+      "number_total": 1
+    },
+    {
+      "template": "pov",
+      "background": "neon-night",
+      "overlay": "lilac",
+      "pov_style": "caption",
+      "title": "was it butterflies\nor was he just\ninconsistent?"
+    },
+    {
+      "template": "app-showcase",
+      "background": "soft-pink",
+      "overlay": "lilac",
+      "title": "Talk it out.\nGet clarity.",
+      "body": "Talk to Debra in DebriefHer.",
+      "screenshot": "debriefher-insights-phone.png",
+      "show_icon": false
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+  ]
+}

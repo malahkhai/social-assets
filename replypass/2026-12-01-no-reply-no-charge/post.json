@@ -1,0 +1,76 @@
+{
+  "brand": "replypass",
+  "slug": "no-reply-no-charge",
+  "date": "2026-12-01",
+  "caption": "No reply = no charge.\nFans authorize a price you set. You earn only if you send a qualifying reply in time.\nCreate a free page at getreplypass.com — no card needed to start.",
+  "hashtags": [
+    "#CreatorTok",
+    "#linkinbio",
+    "#creatoreconomy",
+    "#smallcreator",
+    "#ReplyPass"
+  ],
+  "templates": [
+    "photo-hook",
+    "quote-photo",
+    "listicle",
+    "notes",
+    "pov"
+  ],
+  "slides": [
+    {
+      "template": "photo-hook",
+      "background": "creator-desk",
+      "overlay": "ink",
+      "title": "Your DMs are full\nof questions that\ntake real time."
+    },
+    {
+      "template": "quote-photo",
+      "background": "neon-night",
+      "overlay": "darker",
+      "title": "No reply\n= no charge.",
+      "highlight": "no charge."
+    },
+    {
+      "template": "listicle",
+      "number": 1,
+      "title": "They know the price\nbefore they ask.",
+      "body": "You set it. They authorize it. Nothing is captured until you reply.",
+      "background": "desk-flatlay",
+      "overlay": "ink",
+      "number_total": 1
+    },
+    {
+      "template": "notes",
+      "chat_title": "A follower",
+      "messages": [
+        {
+          "from": "them",
+          "text": "Can I ask you how you built that look?"
+        },
+        {
+          "from": "me",
+          "text": "Yes — send it through my ReplyPass link. If I don't reply, you don't pay."
+        }
+      ],
+      "background": "stack-books",
+      "overlay": "ink"
+    },
+    {
+      "template": "pov",
+      "background": "keyboard-hands",
+      "overlay": "ink",
+      "pov_style": "sticker",
+      "title": "You don't need a huge\nfollowing to have a\npay-link in your bio",
+      "footer": "Create a free page at getreplypass.com",
+      "show_icon": true
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+  ]
+}
