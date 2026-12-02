@@ -59,7 +59,8 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 13.47,
-    "size_bytes": 4886143
+    "size_bytes": 4886143,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@f9b6d8415be7e987d0a96534ed86a1b653aef470/debriefher/2026-12-02-nice-but-no-spark-video/video.mp4"
   },
   "music": {
     "id": "holiznacc0-love-love-love",
