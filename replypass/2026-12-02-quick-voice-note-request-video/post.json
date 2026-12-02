@@ -1,0 +1,88 @@
+{
+  "type": "video",
+  "format": "video",
+  "brand": "replypass",
+  "slug": "quick-voice-note-request-video",
+  "date": "2026-12-02",
+  "caption": "if your DMs keep asking for a \"quick\" voice note… 🎙️\nfound a pay-link for my bio: fans see the price i set before they ask, and if i don't reply in time, they're not charged.\nfree page at getreplypass.com, no card needed to start.\nwhat's the longest voice note someone's asked you for?",
+  "theme": "voice-note-requests",
+  "hashtags": [
+    "#creatortips",
+    "#contentcreator",
+    "#smallcreator",
+    "#creatorlife",
+    "#linkinbio"
+  ],
+  "templates": [
+    "native",
+    "native",
+    "native",
+    "native",
+    "end-card"
+  ],
+  "transitions": [
+    "cut",
+    "cut",
+    "cut",
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "native",
+      "background": "woman-laptop-on-sofa",
+      "overlay": "none",
+      "title": "someone just asked for a \"quick voice note\" walking them through my whole editing process"
+    },
+    {
+      "template": "native",
+      "background": "woman-sofa-laptop",
+      "overlay": "none",
+      "title": "last month i would've recorded 9 minutes for free. today i just stared at the mic button"
+    },
+    {
+      "template": "native",
+      "background": "woman-home-office",
+      "overlay": "none",
+      "title": "so i put a pay-link in my bio. they see my price before they ask, and they get a real reply from me"
+    },
+    {
+      "template": "native",
+      "background": "phones-on-shared-desk",
+      "overlay": "none",
+      "title": "and if i can't get to it in time? they're not charged. no guilt on either side"
+    },
+    {
+      "template": "end-card",
+      "title": "a guaranteed reply, at the price you set",
+      "cta": "Create a free page at getreplypass.com"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 15.67,
+    "size_bytes": 5231365
+  },
+  "music": {
+    "id": "holiznacc0-walking-away-lofi-peaceful-motivating",
+    "title": "Walking Away ( Lofi , Peaceful , Motivating )",
+    "artist": "HoliznaCC0",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/walking-away-lofi-peaceful-motivating/"
+  },
+  "photos": [
+    "woman-laptop-on-sofa",
+    "woman-sofa-laptop",
+    "woman-home-office",
+    "phones-on-shared-desk"
+  ],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ]
+}
