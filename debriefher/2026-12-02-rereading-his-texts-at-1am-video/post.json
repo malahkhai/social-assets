@@ -1,0 +1,105 @@
+{
+  "type": "video",
+  "format": "video",
+  "brand": "debriefher",
+  "slug": "rereading-his-texts-at-1am-video",
+  "date": "2026-12-02",
+  "caption": "it's 1am and i'm on my fourth read of a text that just says \"haha yeah\"\nso i typed out what i was actually feeling instead. Debra (the AI in DebriefHer) asked me questions, no verdict, no script.\nprivate dating journal. link in bio.\nwhat's the text you've reread the most?",
+  "theme": "rereading-his-texts",
+  "hashtags": [
+    "#DatingTok",
+    "#datingdiary",
+    "#talkingstage",
+    "#TalkToDebra",
+    "#DebriefHer"
+  ],
+  "templates": [
+    "native",
+    "native",
+    "notes",
+    "native",
+    "end-card"
+  ],
+  "transitions": [
+    "cut",
+    "cut",
+    "cut",
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "native",
+      "background": "woman-phone-in-bed",
+      "overlay": "none",
+      "title": "1am. rereading his last text for the fourth time like it's going to say something new"
+    },
+    {
+      "template": "native",
+      "background": "woman-profile-dark",
+      "overlay": "none",
+      "title": "it just says \"haha yeah\"\nand somehow i've built a whole story around it"
+    },
+    {
+      "template": "notes",
+      "background": "woman-glasses-evening",
+      "overlay": "darker",
+      "chat_title": "Debra (AI)",
+      "messages": [
+        {
+          "from": "me",
+          "text": "i keep rereading his text and i don't even know why"
+        },
+        {
+          "from": "them",
+          "text": "what were you hoping it would say?"
+        },
+        {
+          "from": "me",
+          "text": "honestly? that i'm not the only one trying"
+        }
+      ]
+    },
+    {
+      "template": "native",
+      "background": "woman-night-curls",
+      "overlay": "none",
+      "title": "she didn't tell me what he meant. she asked how i felt before i opened the chat. that was the real answer"
+    },
+    {
+      "template": "end-card",
+      "background": "woman-hands-on-face",
+      "overlay": "darker",
+      "title": "it was never about the text.\nit was how it felt.",
+      "cta": "Talk to Debra in DebriefHer."
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 17.97,
+    "size_bytes": 8788798
+  },
+  "music": {
+    "id": "holiznacc0-bubbles-lofi-bright-relaxed",
+    "title": "Bubbles ( Lofi , Bright , Relaxed )",
+    "artist": "HoliznaCC0",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/bubbles-lofi-bright-relaxed/"
+  },
+  "photos": [
+    "woman-phone-in-bed",
+    "woman-profile-dark",
+    "woman-glasses-evening",
+    "woman-night-curls",
+    "woman-hands-on-face"
+  ],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ]
+}
