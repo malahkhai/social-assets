@@ -1,0 +1,56 @@
+{
+  "brand": "replypass",
+  "slug": "can-i-pick-your-brain-real-quick",
+  "date": "2026-12-02",
+  "theme": "can-i-pick-your-brain",
+  "caption": "if \"can i pick your brain real quick\" lives in your DMs too… 🫠\nFound a pay-link for my bio: fans see the price I set before they ask, and if I don't reply, they're not charged.\nFree page at getreplypass.com, no card needed to start.\nwhat's the one question you answer for free way too often?",
+  "hashtags": [
+    "#CreatorTok",
+    "#contentcreator",
+    "#linkinbio",
+    "#smallcreator",
+    "#creatortips"
+  ],
+  "templates": [
+    "native",
+    "native",
+    "native",
+    "end-card"
+  ],
+  "photos": [
+    "office-light",
+    "product-laptop",
+    "office-desks"
+  ],
+  "slides": [
+    {
+      "template": "native",
+      "background": "office-light",
+      "overlay": "none",
+      "title": "third \"can i pick your brain real quick\" this week and it's only wednesday"
+    },
+    {
+      "template": "native",
+      "background": "product-laptop",
+      "overlay": "none",
+      "title": "\"real quick\" turned into a 40 minute reply. they said thanks!! and vanished"
+    },
+    {
+      "template": "native",
+      "background": "office-desks",
+      "overlay": "none",
+      "title": "so i found a pay-link for my bio. they pay the price i set for a guaranteed reply… and if i don't reply, they don't get charged"
+    },
+    {
+      "template": "end-card",
+      "title": "pick my brain, on my terms",
+      "cta": "Create a free page at getreplypass.com"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg"
+  ]
+}
