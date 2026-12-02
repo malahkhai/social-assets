@@ -65,7 +65,8 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 15.67,
-    "size_bytes": 5231365
+    "size_bytes": 5231365,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@ccb5f0b670d5fbd323138f4a68e88ebe347d201d/replypass/2026-12-02-quick-voice-note-request-video/video.mp4"
   },
   "music": {
     "id": "holiznacc0-walking-away-lofi-peaceful-motivating",
