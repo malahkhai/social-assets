@@ -1,0 +1,83 @@
+{
+  "type": "video",
+  "format": "slideshow-video",
+  "brand": "renewed-faith",
+  "slug": "got-my-14th-rejection-email-video",
+  "date": "2026-12-02",
+  "caption": "if you're job hunting right now, this one's for you 🤍 #jobsearch #faith #bibleverse #christiantiktok #encouragement",
+  "theme": "job-hunting",
+  "hashtags": [
+    "#jobsearch",
+    "#faith",
+    "#bibleverse",
+    "#christiantiktok",
+    "#encouragement"
+  ],
+  "templates": [
+    "native",
+    "native",
+    "quote-photo",
+    "end-card"
+  ],
+  "transitions": [
+    "fade",
+    "fade",
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "native",
+      "background": "pew-window-light",
+      "overlay": "none",
+      "title": "got my 14th rejection email today and honestly i almost didn't open my bible"
+    },
+    {
+      "template": "native",
+      "background": "hands-praying-on-bible",
+      "overlay": "none",
+      "title": "but this is the verse i keep coming back to while i wait"
+    },
+    {
+      "template": "quote-photo",
+      "background": "wooden-cross-dark",
+      "overlay": "darker",
+      "quote": "Take therefore no thought for the morrow: for the morrow shall take thought for the things of itself.",
+      "reference": "Matthew 6:34",
+      "translation": "KJV"
+    },
+    {
+      "template": "end-card",
+      "background": "altar-cross-bible",
+      "overlay": "darker",
+      "title": "i get a verse like this every morning"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 13.47,
+    "size_bytes": 3779380
+  },
+  "music": {
+    "id": "pabloperez-beyond-piano-edit",
+    "title": "Beyond (Piano Edit)",
+    "artist": "Pablo Perez",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/pablo-perez/single/beyond-piano-edit/"
+  },
+  "photos": [
+    "pew-window-light",
+    "hands-praying-on-bible",
+    "wooden-cross-dark",
+    "altar-cross-bible"
+  ],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ]
+}
