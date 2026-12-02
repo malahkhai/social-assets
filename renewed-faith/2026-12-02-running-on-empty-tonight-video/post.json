@@ -1,0 +1,91 @@
+{
+  "type": "video",
+  "format": "video",
+  "brand": "renewed-faith",
+  "slug": "running-on-empty-tonight-video",
+  "date": "2026-12-02",
+  "caption": "for anyone running on empty tonight 🤍\nMatthew 11:28 (KJV) is the verse i sat with instead of scrolling.\nI get a daily verse and a short prayer in Renewed Faith. Link in bio.\nwhat verse do you go back to when you're worn out?",
+  "theme": "burnout",
+  "hashtags": [
+    "#BibleTok",
+    "#FaithTok",
+    "#ChristianTikTok",
+    "#VerseOfTheDay",
+    "#QuietTime"
+  ],
+  "templates": [
+    "native",
+    "native",
+    "quote-photo",
+    "native",
+    "end-card"
+  ],
+  "transitions": [
+    "cut",
+    "cut",
+    "cut",
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "native",
+      "background": "quiet-pew-light",
+      "title": "it's 7pm and i've said \"i'm fine\" all day. i'm not fine. i'm just tired."
+    },
+    {
+      "template": "native",
+      "background": "wooden-church-aisle",
+      "title": "so tonight i put my phone down and sat with one verse instead"
+    },
+    {
+      "template": "quote-photo",
+      "background": "church-altar-candles",
+      "overlay": "darker",
+      "eyebrow": "the verse i sat with",
+      "quote": "Come unto me, all ye that labour and are heavy laden, and I will give you rest.",
+      "reference": "Matthew 11:28",
+      "translation": "KJV"
+    },
+    {
+      "template": "native",
+      "background": "clasped-hands-bible",
+      "title": "no fixing. no plan. just \"lord, i'm tired. help me rest tonight.\""
+    },
+    {
+      "template": "end-card",
+      "background": "hands-resting-on-bible",
+      "overlay": "darker",
+      "title": "a verse and a short prayer, every day",
+      "cta": "Renewed Faith, in the App Store."
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 16.47,
+    "size_bytes": 5650302
+  },
+  "music": {
+    "id": "trgbanks-great-aunt-henrietta",
+    "title": "Great Aunt Henrietta",
+    "artist": "TRG Banks",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/TRG_Banks/Dreamland/Great_Aunt_Henrietta/"
+  },
+  "photos": [
+    "quiet-pew-light",
+    "wooden-church-aisle",
+    "church-altar-candles",
+    "clasped-hands-bible",
+    "hands-resting-on-bible"
+  ],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ]
+}
