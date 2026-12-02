@@ -1,0 +1,82 @@
+{
+  "type": "video",
+  "format": "slideshow-video",
+  "brand": "debriefher",
+  "slug": "nice-but-no-spark-video",
+  "date": "2026-12-02",
+  "caption": "he's kind. he's consistent. and i still feel nothing??\nnot a red flag, not a verdict, just something i wanted to understand.\ni talked it through with Debra, the AI in DebriefHer. private dating journal, no unsolicited advice. link in bio.\nhas \"nice but no spark\" ever turned into something for you?",
+  "theme": "nice-but-no-spark",
+  "hashtags": [
+    "#DatingTok",
+    "#datingjournal",
+    "#datingdiary",
+    "#TalkToDebra",
+    "#DebriefHer"
+  ],
+  "templates": [
+    "native",
+    "native",
+    "native",
+    "end-card"
+  ],
+  "transitions": [
+    "fade",
+    "fade",
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "native",
+      "background": "woman-cafe-reflection",
+      "overlay": "none",
+      "title": "third date with the nicest guy and i spent the whole time waiting to feel something"
+    },
+    {
+      "template": "native",
+      "background": "woman-window-phone",
+      "overlay": "none",
+      "title": "he asked good questions. he remembered my coffee order. and still… nothing"
+    },
+    {
+      "template": "native",
+      "background": "woman-journal-bw",
+      "overlay": "none",
+      "title": "so i told debra about it instead of pretending. she didn't tell me what to do, she just asked how i feel after each date with him"
+    },
+    {
+      "template": "end-card",
+      "background": "woman-thoughtful-gaze",
+      "overlay": "darker",
+      "title": "kind and no spark can both be true.",
+      "cta": "Talk to Debra in DebriefHer."
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 13.47,
+    "size_bytes": 4886143
+  },
+  "music": {
+    "id": "holiznacc0-love-love-love",
+    "title": "Love Love Love",
+    "artist": "HoliznaCC0",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/holiznacc0/power-pop/love-love-love/"
+  },
+  "photos": [
+    "woman-cafe-reflection",
+    "woman-window-phone",
+    "woman-journal-bw",
+    "woman-thoughtful-gaze"
+  ],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ]
+}
