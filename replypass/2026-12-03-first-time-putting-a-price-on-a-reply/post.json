@@ -1,0 +1,56 @@
+{
+  "brand": "replypass",
+  "slug": "first-time-putting-a-price-on-a-reply",
+  "date": "2026-12-03",
+  "theme": "first-time-charging",
+  "caption": "the first time you put a price on a reply feels so awkward…\nmine is a pay-link in my bio now. people see the price i set before they ask, and if i don't reply before the deadline, they're not charged.\nfree page at getreplypass.com, no card needed to start.\nwhat's the question you've answered for free the most?",
+  "hashtags": [
+    "#CreatorTok",
+    "#linkinbio",
+    "#creatoreconomy",
+    "#smallcreator",
+    "#getreplypass"
+  ],
+  "templates": [
+    "native",
+    "native",
+    "native",
+    "end-card"
+  ],
+  "photos": [
+    "creator-filming",
+    "writing-beside-laptop",
+    "laptop-with-coffee-hands"
+  ],
+  "slides": [
+    {
+      "template": "native",
+      "background": "creator-filming",
+      "overlay": "none",
+      "title": "spent my whole lunch break answering portfolio questions in my DMs. for free. again"
+    },
+    {
+      "template": "native",
+      "background": "writing-beside-laptop",
+      "overlay": "none",
+      "title": "so today i did the scary thing and picked a price for a reply. wrote it down, crossed it out, wrote it again"
+    },
+    {
+      "template": "native",
+      "background": "laptop-with-coffee-hands",
+      "overlay": "none",
+      "title": "it's a pay-link in my bio now. they see my price before they ask… and if i don't reply in time, they're not charged"
+    },
+    {
+      "template": "end-card",
+      "title": "your time has a price.",
+      "cta": "Create a free page at getreplypass.com"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg"
+  ]
+}
