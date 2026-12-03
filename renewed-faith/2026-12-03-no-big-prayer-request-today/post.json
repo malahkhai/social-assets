@@ -1,0 +1,61 @@
+{
+  "brand": "renewed-faith",
+  "slug": "no-big-prayer-request-today",
+  "date": "2026-12-03",
+  "theme": "gratitude",
+  "caption": "no big prayer request this morning. just thank you 🤍\nPsalm 118:24 (KJV) is the verse i'm starting today with. i get a daily verse and a short prayer in Renewed Faith, link in bio.\nwhat's one small thing you're thankful for today?",
+  "hashtags": [
+    "#gratitude",
+    "#morningprayer",
+    "#bibleverse",
+    "#christiantiktok",
+    "#faithtok"
+  ],
+  "templates": [
+    "native",
+    "native",
+    "quote-photo",
+    "end-card"
+  ],
+  "photos": [
+    "reading-at-table",
+    "open-bible-ribbon",
+    "hands-on-holy-bible",
+    "yosemite-sun"
+  ],
+  "slides": [
+    {
+      "template": "native",
+      "background": "reading-at-table",
+      "overlay": "none",
+      "title": "woke up with no big prayer request today. just… thank you?"
+    },
+    {
+      "template": "native",
+      "background": "open-bible-ribbon",
+      "overlay": "none",
+      "title": "so before my phone, i listed what's already here. coffee. quiet. one more morning."
+    },
+    {
+      "template": "quote-photo",
+      "background": "hands-on-holy-bible",
+      "overlay": "darker",
+      "quote": "This is the day which the LORD hath made; we will rejoice and be glad in it.",
+      "reference": "Psalm 118:24",
+      "translation": "KJV"
+    },
+    {
+      "template": "end-card",
+      "background": "yosemite-sun",
+      "overlay": "darker",
+      "title": "a verse and a short prayer, every morning",
+      "cta": "Renewed Faith, in the App Store."
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg"
+  ]
+}
