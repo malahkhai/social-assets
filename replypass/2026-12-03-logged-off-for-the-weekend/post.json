@@ -1,0 +1,60 @@
+{
+  "brand": "replypass",
+  "slug": "logged-off-for-the-weekend",
+  "date": "2026-12-03",
+  "theme": "weekend-inbox",
+  "caption": "if logging off for one weekend means a wall of \"hello??\" in your DMs on monday…\nfound a pay-link for my bio: fans see the price i set before they ask, and if i don't reply in time, they're not charged.\nfree page at getreplypass.com, no card needed to start.\nhow many DMs were waiting for you last monday?",
+  "hashtags": [
+    "#CreatorTok",
+    "#linkinbio",
+    "#smallcreator",
+    "#creatoreconomy",
+    "#getreplypass"
+  ],
+  "templates": [
+    "native",
+    "native",
+    "native",
+    "end-card"
+  ],
+  "photos": [
+    "team-smiling-office",
+    "woman-laptop-on-bed",
+    "person-laptop-by-window"
+  ],
+  "slides": [
+    {
+      "template": "native",
+      "background": "team-smiling-office",
+      "overlay": "none",
+      "title": "logged off for one weekend. monday morning my DMs were a wall of \"hello??\""
+    },
+    {
+      "template": "native",
+      "background": "woman-laptop-on-bed",
+      "overlay": "none",
+      "title": "every one was a \"quick question\" that needs a real answer. and they all wanted it by saturday"
+    },
+    {
+      "template": "native",
+      "background": "person-laptop-by-window",
+      "overlay": "none",
+      "title": "so now there's a pay-link in my bio. they pay the price i set for a guaranteed reply… and if i don't reply in time, they're not charged"
+    },
+    {
+      "template": "end-card",
+      "title": "log off. your link waits.",
+      "cta": "Create a free page at getreplypass.com"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg"
+  ],
+  "type": "slideshow",
+  "format": "photo-slideshow",
+  "slot": "08:00",
+  "sound": "none"
+}
