@@ -1,0 +1,85 @@
+{
+  "type": "video",
+  "format": "video",
+  "brand": "debriefher",
+  "slug": "swipe-tired-video",
+  "date": "2026-12-03",
+  "caption": "ok i didn't even want to open the app tonight. just tired of the swipe, and i told Debra that instead.\nDebra is an AI in DebriefHer, a private dating journal. she doesn't tell me what to do, she just helps me notice how it all feels. link in bio.\nwhen did swiping stop feeling fun for you?",
+  "theme": "dating-app-fatigue",
+  "hashtags": [
+    "#DatingTok",
+    "#datingjournal",
+    "#datingappfatigue",
+    "#TalkToDebra",
+    "#DebriefHer"
+  ],
+  "templates": [
+    "native",
+    "pov",
+    "pov",
+    "pov",
+    "end-card"
+  ],
+  "transitions": [
+    "cut",
+    "cut",
+    "cut",
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "native",
+      "title": "ok so i'm just tired\nof swiping lately",
+      "background": "woman-phone-street-night"
+    },
+    {
+      "template": "pov",
+      "pov_style": "caption",
+      "title": "same conversation,\nsame 'hey stranger'",
+      "background": "woman-phone-street-night"
+    },
+    {
+      "template": "pov",
+      "pov_style": "caption",
+      "title": "i don't need a new\nstrategy. i need to say\nhow i actually feel.",
+      "background": "woman-phone-street-night"
+    },
+    {
+      "template": "pov",
+      "pov_style": "caption",
+      "title": "so i told Debra (an AI)\nabout it, and she\nhelped me sort it out.",
+      "background": "woman-phone-street-night"
+    },
+    {
+      "template": "end-card",
+      "title": "Notice your\npatterns",
+      "cta": "Talk to Debra in DebriefHer."
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 15.67,
+    "size_bytes": 3788883
+  },
+  "music": {
+    "id": "holiznacc0-tranquil-mindscape-lofi-happy-reflection",
+    "title": "Tranquil Mindscape ( Lofi , Happy , Reflection )",
+    "artist": "HoliznaCC0",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/tranquil-mindscape-lofi-happy-reflection/"
+  },
+  "photo": "woman-phone-street-night",
+  "photos": [
+    "woman-phone-street-night"
+  ],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ]
+}
