@@ -1,0 +1,75 @@
+{
+  "type": "video",
+  "format": "video",
+  "brand": "replypass",
+  "slug": "career-coach-cv-reviews-video",
+  "date": "2026-12-03",
+  "caption": "if your DMs are full of \"can you look at my CV real quick\"…\nfound a pay-link for my bio: people see the price i set before they ask, and if i don't send a real reply in time, they're not charged.\nfree to create at getreplypass.com, no card needed to start.\ncareer coaches, what's the question you answer most?",
+  "theme": "career-creator",
+  "hashtags": [
+    "#CreatorTok",
+    "#careercoach",
+    "#linkinbio",
+    "#smallcreator",
+    "#ReplyPass"
+  ],
+  "templates": [
+    "native",
+    "native",
+    "native",
+    "end-card"
+  ],
+  "transitions": [
+    "cut",
+    "cut",
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "native",
+      "title": "nobody warned me that coaching careers online means reviewing CVs in my DMs every single night… for free",
+      "background": "woman-office-lead"
+    },
+    {
+      "template": "native",
+      "title": "they all start with \"quick one!!\" and end with a full CV, a cover letter and \"be brutally honest\"",
+      "background": "woman-office-lead"
+    },
+    {
+      "template": "native",
+      "title": "so i found a pay-link for my bio. they pay a price i set for a guaranteed reply, and if i don't reply in time they're not charged",
+      "background": "woman-office-lead"
+    },
+    {
+      "template": "end-card",
+      "title": "your advice is worth a price. you set it.",
+      "cta": "Create a free page at getreplypass.com"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 15.77,
+    "size_bytes": 5468091
+  },
+  "music": {
+    "id": "holiznacc0-bouncing",
+    "title": "Bouncing",
+    "artist": "HoliznaCC0",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/holiznacc0/power-pop/bouncing/"
+  },
+  "photo": "woman-office-lead",
+  "photos": [
+    "woman-office-lead"
+  ],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ]
+}
