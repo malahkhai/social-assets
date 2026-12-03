@@ -1,0 +1,86 @@
+{
+  "type": "video",
+  "format": "video",
+  "brand": "renewed-faith",
+  "slug": "most-nights-the-only-voice-video",
+  "date": "2026-12-03",
+  "caption": "for anyone feeling a bit alone tonight 🤍\nHebrews 13:5 (KJV) is the line i keep reading back to myself. i get a daily verse and a short prayer in Renewed Faith, link in bio.\nwhat verse keeps you company on the quiet nights?",
+  "theme": "loneliness",
+  "hashtags": [
+    "#loneliness",
+    "#bibletok",
+    "#christiantiktok",
+    "#faithtok",
+    "#eveningprayer"
+  ],
+  "templates": [
+    "native",
+    "native",
+    "quote-photo",
+    "native",
+    "end-card"
+  ],
+  "transitions": [
+    "cut",
+    "cut",
+    "cut",
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "native",
+      "title": "moved cities this year. most nights the only voice i hear is my own",
+      "background": "man-with-open-bible"
+    },
+    {
+      "template": "native",
+      "title": "tonight i stopped scrolling everyone else's plans and opened my bible instead",
+      "background": "man-with-open-bible"
+    },
+    {
+      "template": "quote-photo",
+      "overlay": "darker",
+      "eyebrow": "the line i read twice",
+      "quote": "…for he hath said, I will never leave thee, nor forsake thee.",
+      "reference": "Hebrews 13:5",
+      "translation": "KJV",
+      "background": "man-with-open-bible"
+    },
+    {
+      "template": "native",
+      "title": "still quiet in here. but for the first time this week it didn't feel empty",
+      "background": "man-with-open-bible"
+    },
+    {
+      "template": "end-card",
+      "title": "a verse and a short prayer, every day",
+      "cta": "Renewed Faith, in the App Store."
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 16.47,
+    "size_bytes": 6568150
+  },
+  "music": {
+    "id": "holiznacc0-into-the-mist-lofi-calm-relaxed",
+    "title": "Into The Mist ( Lofi , Calm , Relaxed )",
+    "artist": "HoliznaCC0",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/into-the-mist-lofi-calm-relaxed/"
+  },
+  "photo": "man-with-open-bible",
+  "photos": [
+    "man-with-open-bible"
+  ],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ]
+}
