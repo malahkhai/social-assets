@@ -56,5 +56,7 @@
   "type": "slideshow",
   "format": "photo-slideshow",
   "slot": "12:30",
-  "sound": "none"
+  "sound": "none",
+  "buffer_post_id": "6b1145c4ed0b1b1680ef8f65",
+  "scheduled_at": "2026-12-03T12:30:00+01:00"
 }
