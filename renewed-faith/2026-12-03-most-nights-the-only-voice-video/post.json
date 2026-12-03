@@ -85,5 +85,11 @@
   "files": [
     "video.mp4",
     "cover.jpg"
-  ]
+  ],
+  "buffer": {
+    "post_id": "6b119a6a0d0c71d80673dd89",
+    "channel_id": "6b0eff018541f09ecb0c3346",
+    "due_at": "2026-12-03T19:00:00+01:00",
+    "scheduling_type": "automatic"
+  }
 }
