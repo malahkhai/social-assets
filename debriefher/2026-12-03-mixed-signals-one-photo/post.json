@@ -1,0 +1,55 @@
+{
+  "brand": "debriefher",
+  "slug": "mixed-signals-one-photo",
+  "date": "2026-12-03",
+  "theme": "mixed-signals",
+  "caption": "he was so warm on tuesday. then two days of one-word replies. same guy??\nnot a verdict, just a feeling i wanted to sit with.\ni told Debra, the AI in DebriefHer, and she just asked how i felt each time he went quiet. private dating journal, no unsolicited advice. link in bio.\ndoes the warm-then-distant thing get to you too?",
+  "hashtags": [
+    "#DatingTok",
+    "#datingjournal",
+    "#mixedsignals",
+    "#TalkToDebra",
+    "#DebriefHer"
+  ],
+  "templates": [
+    "native",
+    "native",
+    "native",
+    "end-card"
+  ],
+  "photo": "woman-rainy-cafe-phone",
+  "photos": [
+    "woman-rainy-cafe-phone"
+  ],
+  "slides": [
+    {
+      "template": "native",
+      "overlay": "none",
+      "title": "tuesday he sent three paragraphs and a voice note. today it's \"haha yeah\"",
+      "background": "woman-rainy-cafe-phone"
+    },
+    {
+      "template": "native",
+      "overlay": "none",
+      "title": "i keep checking if i did something. i don't think i did anything",
+      "background": "woman-rainy-cafe-phone"
+    },
+    {
+      "template": "native",
+      "overlay": "none",
+      "title": "so i told debra how it felt instead of texting him a paragraph. she didn't tell me what to do, she just asked what my gut noticed each time",
+      "background": "woman-rainy-cafe-phone"
+    },
+    {
+      "template": "end-card",
+      "title": "warm then distant is allowed to confuse you.",
+      "cta": "Talk to Debra in DebriefHer."
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg"
+  ]
+}
