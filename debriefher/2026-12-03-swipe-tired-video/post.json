@@ -64,7 +64,8 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 15.67,
-    "size_bytes": 3788883
+    "size_bytes": 3788883,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@5d6f3d88f76037ebf57db31101945daf3fd553bc/debriefher/2026-12-03-swipe-tired-video/video.mp4"
   },
   "music": {
     "id": "holiznacc0-tranquil-mindscape-lofi-happy-reflection",
