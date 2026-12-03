@@ -1,0 +1,59 @@
+{
+  "brand": "debriefher",
+  "slug": "everyone-likes-him-gut-quieter",
+  "date": "2026-12-03",
+  "theme": "friends-opinion-vs-gut",
+  "caption": "everyone loves him. my friends, my sister, even my coworker who's met him once.\nand my gut is just… quiet. not loud, not screaming. just quiet.\ni talked it through with Debra, the AI in DebriefHer. private dating journal, no unsolicited advice. link in bio.\nhave you ever felt differently from everyone around you?",
+  "hashtags": [
+    "#DatingTok",
+    "#datingjournal",
+    "#datingdiary",
+    "#TalkToDebra",
+    "#DebriefHer"
+  ],
+  "templates": [
+    "native",
+    "native",
+    "native",
+    "end-card"
+  ],
+  "photos": [
+    "woman-cafe-looking-down",
+    "woman-covering-face",
+    "woman-burgundy-woods",
+    "woman-bob-thinking"
+  ],
+  "slides": [
+    {
+      "template": "native",
+      "background": "woman-cafe-looking-down",
+      "overlay": "none",
+      "title": "my friends met him once and now they're all 'he's so great, don't overthink it'"
+    },
+    {
+      "template": "native",
+      "background": "woman-covering-face",
+      "overlay": "none",
+      "title": "and he is great on paper. so why does my gut feel so quiet about it"
+    },
+    {
+      "template": "native",
+      "background": "woman-burgundy-woods",
+      "overlay": "none",
+      "title": "i told debra instead of asking the group chat again. she didn't pick a side, she just asked what my gut says when i'm alone"
+    },
+    {
+      "template": "end-card",
+      "background": "woman-bob-thinking",
+      "overlay": "darker",
+      "title": "your gut gets a vote too.",
+      "cta": "Talk to Debra in DebriefHer."
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg"
+  ]
+}
