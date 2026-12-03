@@ -1,0 +1,61 @@
+{
+  "brand": "renewed-faith",
+  "slug": "still-praying-the-same-prayer",
+  "date": "2026-12-03",
+  "theme": "waiting-on-god",
+  "caption": "for anyone still in the in-between 🤍\nPsalm 27:14 (KJV) has been on repeat for me this week. found it through the verse of the day in Renewed Faith, link in bio.\nhow long have you been in your waiting season?",
+  "hashtags": [
+    "#waitingongod",
+    "#psalms",
+    "#bibletok",
+    "#christiantiktok",
+    "#prayer"
+  ],
+  "templates": [
+    "native",
+    "native",
+    "quote-photo",
+    "end-card"
+  ],
+  "photos": [
+    "open-bible-rosary",
+    "walking-church-aisle",
+    "church-stained-cross",
+    "cross-sunset-silhouette"
+  ],
+  "slides": [
+    {
+      "template": "native",
+      "background": "open-bible-rosary",
+      "overlay": "none",
+      "title": "been praying the same prayer for months. today i finally admitted i'm tired of waiting"
+    },
+    {
+      "template": "native",
+      "background": "walking-church-aisle",
+      "overlay": "none",
+      "title": "nothing changed today. but i stopped pretending i'm fine with the in-between"
+    },
+    {
+      "template": "quote-photo",
+      "background": "church-stained-cross",
+      "overlay": "darker",
+      "quote": "Wait on the LORD: be of good courage, and he shall strengthen thine heart: wait, I say, on the LORD.",
+      "reference": "Psalm 27:14",
+      "translation": "KJV"
+    },
+    {
+      "template": "end-card",
+      "background": "cross-sunset-silhouette",
+      "overlay": "darker",
+      "title": "a verse for the waiting, every morning",
+      "cta": "Renewed Faith, in the App Store."
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg"
+  ]
+}
