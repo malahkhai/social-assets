@@ -52,5 +52,9 @@
     "slide-02.jpg",
     "slide-03.jpg",
     "slide-04.jpg"
-  ]
+  ],
+  "type": "slideshow",
+  "format": "photo-slideshow",
+  "slot": "12:30",
+  "sound": "none"
 }
