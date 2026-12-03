@@ -66,7 +66,9 @@
     "audio_codec": "aac",
     "duration_seconds": 16.47,
     "size_bytes": 6568150,
-    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@22cc6fb86877737959006ffe4a1b1e78a5e230df/renewed-faith/2026-12-03-most-nights-the-only-voice-video/video.mp4"
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@0f18966d8bb5f6d2aed9be2a4a5ad5274080d039/renewed-faith/2026-12-03-most-nights-the-only-voice-video/video.mp4",
+    "url_main_commit_403": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@22cc6fb86877737959006ffe4a1b1e78a5e230df/renewed-faith/2026-12-03-most-nights-the-only-voice-video/video.mp4",
+    "url_note": "jsDelivr refused the main-branch commit (repo > 50 MB package limit); identical file served from orphan branch cdn/renewed-faith-2026-12-03-most-nights-the-only-voice-video. Do not delete that branch."
   },
   "music": {
     "id": "holiznacc0-into-the-mist-lofi-calm-relaxed",
