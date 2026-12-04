@@ -67,7 +67,8 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 17.67,
-    "size_bytes": 1167864
+    "size_bytes": 1167864,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@d2d5b5602f7e7049551f748975a977f22ba58c6c/debriefher/2026-12-04-rereading-his-texts-1am-video/video.mp4"
   },
   "music": {
     "id": "holiznacc0-day-dreams",
