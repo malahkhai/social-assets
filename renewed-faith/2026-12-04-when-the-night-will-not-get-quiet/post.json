@@ -1,0 +1,63 @@
+{
+  "brand": "renewed-faith",
+  "slug": "when-the-night-will-not-get-quiet",
+  "date": "2026-12-04",
+  "theme": "anxiety-at-night",
+  "caption": "when the night will not get quiet.\npsalm 4:8, kjv — a verse to keep until morning.\ntoday's verse, in Renewed Faith. link in bio.",
+  "hashtags": [
+    "#BibleTok",
+    "#FaithTok",
+    "#verseoftheday",
+    "#RenewedFaith"
+  ],
+  "templates": [
+    "faith-dark",
+    "faith-dark",
+    "faith-dark",
+    "faith-dark"
+  ],
+  "photo": "milky-way",
+  "photos": [
+    "milky-way"
+  ],
+  "slides": [
+    {
+      "template": "faith-dark",
+      "role": "cover",
+      "title": "when the night will not get quiet",
+      "background": "milky-way"
+    },
+    {
+      "template": "faith-dark",
+      "role": "list",
+      "title": "for the restless mind:",
+      "items": [
+        "the thoughts that will not sit down",
+        "the what-ifs you already prayed about",
+        "the quiet you are still waiting for",
+        "a verse to keep until morning"
+      ],
+      "background": "milky-way"
+    },
+    {
+      "template": "faith-dark",
+      "role": "verse",
+      "quote": "I will both lay me down in peace, and sleep: for thou, LORD, only makest me dwell in safety.",
+      "reference": "Psalm 4:8",
+      "translation": "KJV",
+      "background": "milky-way"
+    },
+    {
+      "template": "faith-dark",
+      "role": "end",
+      "cta": "today's verse, in renewed faith",
+      "background": "milky-way"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg"
+  ]
+}

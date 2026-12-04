@@ -1,0 +1,70 @@
+{
+  "brand": "debriefher",
+  "slug": "five-questions-after-a-date",
+  "date": "2026-12-04",
+  "theme": "first-date-nerves",
+  "caption": "5 questions to ask yourself after a date — before your brain rewrites it.\ntalk to Debra in DebriefHer (she's an AI). private, no unsolicited advice. link in bio.\nwhich question do you always skip?",
+  "hashtags": [
+    "#DatingTok",
+    "#datingjournal",
+    "#TalkToDebra",
+    "#DebriefHer"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "5 questions\nto ask yourself\nafter a date"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "did i feel like myself with him?"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "what did my gut say on the way home?"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "was i listening, or already rewriting it?"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "what felt easy, and what felt like work?"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "what do i want to remember tomorrow?"
+    },
+    {
+      "template": "debra-pink",
+      "role": "end",
+      "cta": "Talk to Debra in DebriefHer"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ]
+}

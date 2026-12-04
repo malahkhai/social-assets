@@ -1,0 +1,55 @@
+{
+  "brand": "replypass",
+  "slug": "no-reply-no-charge-kit",
+  "date": "2026-12-04",
+  "theme": "no-reply-no-charge",
+  "caption": "no reply = no charge.\nthey authorize a price you set. you earn only if you send a qualifying reply in time.\ncreate a free page at getreplypass.com — no card needed to start.",
+  "hashtags": [
+    "#CreatorTok",
+    "#linkinbio",
+    "#ReplyPass"
+  ],
+  "templates": [
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "reply-cream",
+      "role": "cover",
+      "title": "no reply\n= no charge"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "they see the price before they ask"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "you only earn if you send a qualifying reply"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "if you don't reply in time, they are not charged"
+    },
+    {
+      "template": "reply-cream",
+      "role": "end",
+      "cta": "Create a free page at getreplypass.com"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+  ]
+}
