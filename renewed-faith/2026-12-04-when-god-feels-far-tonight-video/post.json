@@ -1,0 +1,89 @@
+{
+  "type": "video",
+  "format": "video",
+  "brand": "renewed-faith",
+  "slug": "when-god-feels-far-tonight-video",
+  "date": "2026-12-04",
+  "caption": "some nights prayer feels like talking to the ceiling.\npsalm 145:18, kjv — he is nearer than it feels.\ntoday's verse, in Renewed Faith. link in bio.",
+  "theme": "feeling-far-from-god",
+  "hashtags": [
+    "#BibleTok",
+    "#FaithTok",
+    "#ChristianTok",
+    "#verseoftheday",
+    "#RenewedFaith"
+  ],
+  "templates": [
+    "faith-dark",
+    "faith-dark",
+    "faith-dark",
+    "faith-dark"
+  ],
+  "transitions": [
+    "cut",
+    "cut",
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "faith-dark",
+      "role": "cover",
+      "title": "when god feels far tonight",
+      "background": "ornate-golden-altar"
+    },
+    {
+      "template": "faith-dark",
+      "role": "list",
+      "title": "if prayer feels like an empty room:",
+      "items": [
+        "you can still say his name",
+        "short, honest words are enough",
+        "feeling far is not being far",
+        "keep one verse close tonight"
+      ],
+      "background": "ornate-golden-altar"
+    },
+    {
+      "template": "faith-dark",
+      "role": "verse",
+      "quote": "The LORD is nigh unto all them that call upon him, to all that call upon him in truth.",
+      "reference": "Psalm 145:18",
+      "translation": "KJV",
+      "background": "ornate-golden-altar"
+    },
+    {
+      "template": "faith-dark",
+      "role": "end",
+      "cta": "today's verse, whenever you need it",
+      "background": "ornate-golden-altar"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 14.17,
+    "size_bytes": 8803035,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@f6ab3c78247e2998fa3a9cdf25a7d2fa8e82ec9e/renewed-faith/2026-12-04-when-god-feels-far-tonight-video/video.mp4",
+    "cdn_branch": "cdn/renewed-faith-2026-12-04-when-god-feels-far-tonight-video"
+  },
+  "music": {
+    "id": "patrickdavies-entering-autumn",
+    "title": "Entering Autumn",
+    "artist": "Patrick Davies",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/patrick-davies/single/entering-autumn/"
+  },
+  "photo": "ornate-golden-altar",
+  "photos": [
+    "ornate-golden-altar"
+  ],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ]
+}
