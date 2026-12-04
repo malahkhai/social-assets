@@ -1,0 +1,57 @@
+{
+  "brand": "renewed-faith",
+  "slug": "exam-at-ten-same-page",
+  "date": "2026-12-04",
+  "theme": "exam-stress",
+  "caption": "exam morning and my brain is just static.\nPsalm 56:3 (KJV) is the line i'm holding onto before i walk in. i open Renewed Faith for the daily verse and a short prayer, link in bio.\nanyone else got an exam this week? tell me which one 🤍",
+  "hashtags": [
+    "#BibleTok",
+    "#ChristianTikTok",
+    "#examseason",
+    "#prayer",
+    "#VerseOfTheDay"
+  ],
+  "templates": [
+    "native",
+    "native",
+    "quote-photo",
+    "end-card"
+  ],
+  "photo": "scripture-pages",
+  "photos": [
+    "scripture-pages"
+  ],
+  "slides": [
+    {
+      "template": "native",
+      "overlay": "none",
+      "title": "exam at 10. been awake since 5 rereading the same page",
+      "background": "scripture-pages"
+    },
+    {
+      "template": "native",
+      "overlay": "none",
+      "title": "my hands were too shaky to highlight anything, so i put the pen down and prayed one honest sentence",
+      "background": "scripture-pages"
+    },
+    {
+      "template": "quote-photo",
+      "overlay": "darker",
+      "quote": "What time I am afraid, I will trust in thee.",
+      "reference": "Psalm 56:3",
+      "translation": "KJV",
+      "background": "scripture-pages"
+    },
+    {
+      "template": "end-card",
+      "title": "a verse and a short prayer before the day starts",
+      "cta": "Renewed Faith, in the App Store."
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg"
+  ]
+}
