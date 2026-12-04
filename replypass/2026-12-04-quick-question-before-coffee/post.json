@@ -1,0 +1,55 @@
+{
+  "brand": "replypass",
+  "slug": "quick-question-before-coffee",
+  "date": "2026-12-04",
+  "theme": "flooded-with-free-advice-dms",
+  "caption": "8am and the inbox is already full of \"quick question\"…\nfound a pay-link for my bio: people see the price i set before they ask, and if i don't reply in time, they're not charged.\nfree page at getreplypass.com, no card needed to start.\nwhat's the \"quick question\" you answer most?",
+  "hashtags": [
+    "#CreatorTok",
+    "#linkinbio",
+    "#smallcreator",
+    "#creatoreconomy",
+    "#ReplyPass"
+  ],
+  "templates": [
+    "native",
+    "native",
+    "native",
+    "end-card"
+  ],
+  "photo": "remote-worker-desk",
+  "photos": [
+    "remote-worker-desk"
+  ],
+  "slides": [
+    {
+      "template": "native",
+      "overlay": "none",
+      "title": "8am, coffee's still hot and i already have 23 DMs that start with \"quick question\"",
+      "background": "remote-worker-desk"
+    },
+    {
+      "template": "native",
+      "overlay": "none",
+      "title": "none of them are quick. it's advice that takes me an hour… and i was giving all of it away for free",
+      "background": "remote-worker-desk"
+    },
+    {
+      "template": "native",
+      "overlay": "none",
+      "title": "so i found a pay-link for my bio. they pay the price i set for a guaranteed reply… and if i don't reply in time, they're not charged",
+      "background": "remote-worker-desk"
+    },
+    {
+      "template": "end-card",
+      "title": "your advice. your price.",
+      "cta": "Create a free page at getreplypass.com"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg"
+  ]
+}
