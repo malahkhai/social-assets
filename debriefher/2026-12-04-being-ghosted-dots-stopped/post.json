@@ -1,0 +1,57 @@
+{
+  "brand": "debriefher",
+  "slug": "being-ghosted-dots-stopped",
+  "date": "2026-12-04",
+  "theme": "being-ghosted",
+  "caption": "the three dots, then nothing. i keep checking anyway.\nnot looking for a verdict, just a place to say it out loud. i talked it through with Debra, the AI in DebriefHer. private dating journal, no unsolicited advice. link in bio.\nhow long do you give the silence before you stop checking?",
+  "hashtags": [
+    "#DatingTok",
+    "#datingjournal",
+    "#ghosted",
+    "#TalkToDebra",
+    "#DebriefHer"
+  ],
+  "templates": [
+    "native",
+    "native",
+    "native",
+    "end-card"
+  ],
+  "photo": "woman-braid-hoodie",
+  "photos": [
+    "woman-braid-hoodie"
+  ],
+  "slides": [
+    {
+      "template": "native",
+      "background": "woman-braid-hoodie",
+      "overlay": "none",
+      "title": "he said \"can't wait to see you again\" on tuesday. it's friday and the chat just… stopped"
+    },
+    {
+      "template": "native",
+      "background": "woman-braid-hoodie",
+      "overlay": "none",
+      "title": "i've opened it four times today. nothing new. i still look at his last seen like it'll explain something"
+    },
+    {
+      "template": "native",
+      "background": "woman-braid-hoodie",
+      "overlay": "none",
+      "title": "so i told debra instead of drafting a text i'd regret. she didn't tell me what to do, she just asked what the quiet is making me feel"
+    },
+    {
+      "template": "end-card",
+      "background": "woman-braid-hoodie",
+      "overlay": "darker",
+      "title": "silence is confusing. you can say that out loud.",
+      "cta": "Talk to Debra in DebriefHer."
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg"
+  ]
+}
