@@ -1,0 +1,87 @@
+{
+  "type": "video",
+  "format": "video",
+  "brand": "replypass",
+  "slug": "stop-giving-your-dms-away-video",
+  "date": "2026-12-04",
+  "caption": "if your best answers keep going out in your DMs for free…\nput a pay-link in your bio instead. fans pay a price you set for a guaranteed reply, and if you don't reply in time, they are not charged.\ncreate a free page at getreplypass.com. no card needed to start.",
+  "theme": "stop-giving-dms-away",
+  "hashtags": [
+    "#CreatorTok",
+    "#linkinbio",
+    "#creatoreconomy",
+    "#smallcreator",
+    "#ReplyPass"
+  ],
+  "templates": [
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream"
+  ],
+  "transitions": [
+    "cut",
+    "cut",
+    "cut",
+    "cut",
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "reply-cream",
+      "role": "cover",
+      "title": "stop giving your DMs\naway for free"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "i used to write long answers in my DMs every night. for free."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "now my bio has a pay-link for the questions that take real time"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "fans pay a price i set for a guaranteed reply"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "if i don't reply in time, they are not charged"
+    },
+    {
+      "template": "reply-cream",
+      "role": "end",
+      "cta": "Create a free page at getreplypass.com"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 17.67,
+    "size_bytes": 963043
+  },
+  "music": {
+    "id": "loyaltyfreakmusic-high-technologic-beat-explosion",
+    "title": "High Technologic Beat Explosion",
+    "artist": "Loyalty Freak Music",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/Loyalty_Freak_Music/ROBOT_DANCE_/Loyalty_Freak_Music_-_ROBOT_DANCE__-_02_High_Technologic_Beat_Explosion/"
+  },
+  "photo": "",
+  "photos": [],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ]
+}
