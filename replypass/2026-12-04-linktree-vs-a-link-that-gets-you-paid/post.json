@@ -1,0 +1,55 @@
+{
+  "brand": "replypass",
+  "slug": "linktree-vs-a-link-that-gets-you-paid",
+  "date": "2026-12-04",
+  "theme": "linktree-vs-pay-link",
+  "caption": "your link in bio should be doing more than listing links.\nLinktree lists links. A ReplyPass link lets fans pay for a guaranteed reply — and if you don't reply in time, they are not charged.\ncreate a free page at getreplypass.com. you can add it next to the links you already have.",
+  "hashtags": [
+    "#CreatorTok",
+    "#linkinbio",
+    "#ReplyPass"
+  ],
+  "templates": [
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "reply-cream",
+      "role": "cover",
+      "title": "linktree vs a link\nthat actually gets you paid"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "most bio tools just list your links"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "a pay-link is for questions that take real time"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "if you don't reply in time, they are not charged"
+    },
+    {
+      "template": "reply-cream",
+      "role": "end",
+      "cta": "Create a free page at getreplypass.com"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+  ]
+}
