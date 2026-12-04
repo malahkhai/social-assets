@@ -17,22 +17,22 @@
     "quote-photo",
     "end-card"
   ],
-  "photo": "man-praying-church",
+  "photo": "aisle-crucifix-glass",
   "photos": [
-    "man-praying-church"
+    "aisle-crucifix-glass"
   ],
   "slides": [
     {
       "template": "native",
       "overlay": "none",
       "title": "first december without my mum. nobody's moved her chair from the table yet",
-      "background": "man-praying-church"
+      "background": "aisle-crucifix-glass"
     },
     {
       "template": "native",
       "overlay": "none",
       "title": "i didn't have words, so i slipped into the back of the church at lunch and just sat there with it",
-      "background": "man-praying-church"
+      "background": "aisle-crucifix-glass"
     },
     {
       "template": "quote-photo",
@@ -40,7 +40,7 @@
       "quote": "The LORD is nigh unto them that are of a broken heart",
       "reference": "Psalm 34:18",
       "translation": "KJV",
-      "background": "man-praying-church"
+      "background": "aisle-crucifix-glass"
     },
     {
       "template": "end-card",
