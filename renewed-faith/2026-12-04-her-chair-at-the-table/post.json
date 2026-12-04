@@ -1,0 +1,57 @@
+{
+  "brand": "renewed-faith",
+  "slug": "her-chair-at-the-table",
+  "date": "2026-12-04",
+  "theme": "grief",
+  "caption": "first december without my mum and her chair is still at the table.\nPsalm 34:18 (KJV) is the verse i sat with in the back pew today. i open Renewed Faith for the daily verse and a short prayer, link in bio.\nif you're missing someone this season, drop their name below. i'll pray for you 🤍",
+  "hashtags": [
+    "#BibleTok",
+    "#ChristianTikTok",
+    "#grief",
+    "#prayer",
+    "#VerseOfTheDay"
+  ],
+  "templates": [
+    "native",
+    "native",
+    "quote-photo",
+    "end-card"
+  ],
+  "photo": "man-praying-church",
+  "photos": [
+    "man-praying-church"
+  ],
+  "slides": [
+    {
+      "template": "native",
+      "overlay": "none",
+      "title": "first december without my mum. nobody's moved her chair from the table yet",
+      "background": "man-praying-church"
+    },
+    {
+      "template": "native",
+      "overlay": "none",
+      "title": "i didn't have words, so i slipped into the back of the church at lunch and just sat there with it",
+      "background": "man-praying-church"
+    },
+    {
+      "template": "quote-photo",
+      "overlay": "darker",
+      "quote": "The LORD is nigh unto them that are of a broken heart",
+      "reference": "Psalm 34:18",
+      "translation": "KJV",
+      "background": "man-praying-church"
+    },
+    {
+      "template": "end-card",
+      "title": "a verse and a short prayer for the heavy days",
+      "cta": "Renewed Faith, in the App Store."
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg"
+  ]
+}
