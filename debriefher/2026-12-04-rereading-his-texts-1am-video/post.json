@@ -1,0 +1,86 @@
+{
+  "type": "video",
+  "format": "video",
+  "brand": "debriefher",
+  "slug": "rereading-his-texts-1am-video",
+  "date": "2026-12-04",
+  "caption": "it's 1am and you're scrolling up through the whole chat again. a few things worth noticing before you read it a fifth time.\ntell Debra about it in DebriefHer (she's an AI). private, no unsolicited advice. link in bio.\nwhat are you hoping the chat will say?\n#DatingTok #datingjournal #TalkToDebra #DebriefHer",
+  "theme": "rereading-his-texts",
+  "hashtags": [
+    "#DatingTok",
+    "#datingjournal",
+    "#TalkToDebra",
+    "#DebriefHer"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "transitions": [
+    "cut",
+    "cut",
+    "cut",
+    "cut",
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "rereading his texts\nat 1am?"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "what am i hoping to find in this chat?"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "would i read it the same way in daylight?"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "am i reading what he said, or what i wish he meant?"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "how do i feel after scrolling, lighter or heavier?"
+    },
+    {
+      "template": "debra-pink",
+      "role": "end",
+      "cta": "Talk to Debra in DebriefHer"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 17.67,
+    "size_bytes": 1167864
+  },
+  "music": {
+    "id": "holiznacc0-day-dreams",
+    "title": "Day Dreams",
+    "artist": "HoliznaCC0",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/holiznacc0/power-pop/day-dreams/"
+  },
+  "photo": "",
+  "photos": [],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ]
+}
