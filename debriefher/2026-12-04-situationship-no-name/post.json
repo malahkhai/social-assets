@@ -1,0 +1,56 @@
+{
+  "brand": "debriefher",
+  "slug": "situationship-no-name",
+  "date": "2026-12-04",
+  "theme": "situationship",
+  "caption": "we talk every day, he calls me 'my person' and still won't say what we are.\nno verdict here, just something i needed to untangle. i talked it through with Debra, the AI in DebriefHer. private dating journal, no unsolicited advice. link in bio.\nhave you ever been in something with no name?\n\n#DatingTok #situationship #datingjournal #TalkToDebra #DebriefHer",
+  "hashtags": [
+    "#DatingTok",
+    "#situationship",
+    "#datingjournal",
+    "#TalkToDebra",
+    "#DebriefHer"
+  ],
+  "templates": [
+    "native",
+    "native",
+    "native",
+    "end-card"
+  ],
+  "photo": "woman-cap-bw",
+  "photos": [
+    "woman-cap-bw"
+  ],
+  "slides": [
+    {
+      "template": "native",
+      "overlay": "none",
+      "title": "we text every morning. he sends me songs. he still won't say what we are",
+      "background": "woman-cap-bw"
+    },
+    {
+      "template": "native",
+      "overlay": "none",
+      "title": "and the weird part is i can't even say what i'm upset about, because nothing 'bad' happened",
+      "background": "woman-cap-bw"
+    },
+    {
+      "template": "native",
+      "overlay": "none",
+      "title": "so i told debra the whole thing. she didn't pick a side, she just asked how i feel after we talk",
+      "background": "woman-cap-bw"
+    },
+    {
+      "template": "end-card",
+      "overlay": "darker",
+      "title": "no name can still be a feeling worth writing down.",
+      "cta": "Talk to Debra in DebriefHer."
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg"
+  ]
+}
