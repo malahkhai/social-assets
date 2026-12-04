@@ -1,0 +1,55 @@
+{
+  "brand": "replypass",
+  "slug": "picking-a-price-for-my-replies",
+  "date": "2026-12-04",
+  "theme": "setting-a-price-for-your-time",
+  "caption": "never thought about what a 40-minute reply is worth until last night…\nfound a pay-link for my bio: people see the price i set before they ask, and if i don't reply in time, they're not charged.\nfree page at getreplypass.com, no card needed to start.\nhow do you even pick a price for your time?",
+  "hashtags": [
+    "#CreatorTok",
+    "#linkinbio",
+    "#contentcreator",
+    "#creatortips",
+    "#ReplyPass"
+  ],
+  "templates": [
+    "native",
+    "native",
+    "native",
+    "end-card"
+  ],
+  "photo": "woman-laptop-side",
+  "photos": [
+    "woman-laptop-side"
+  ],
+  "slides": [
+    {
+      "template": "native",
+      "overlay": "none",
+      "title": "spent 40 minutes on one DM reply last night and realised i've never once asked what my time is worth",
+      "background": "woman-laptop-side"
+    },
+    {
+      "template": "native",
+      "overlay": "none",
+      "title": "so today i actually sat down and picked a number. felt so weird typing it ngl",
+      "background": "woman-laptop-side"
+    },
+    {
+      "template": "native",
+      "overlay": "none",
+      "title": "put it on a pay-link in my bio. they see my price before they ask, i reply properly… and if i don't reply in time, they're not charged",
+      "background": "woman-laptop-side"
+    },
+    {
+      "template": "end-card",
+      "title": "your time has a price. you get to set it.",
+      "cta": "Create a free page at getreplypass.com"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg"
+  ]
+}
