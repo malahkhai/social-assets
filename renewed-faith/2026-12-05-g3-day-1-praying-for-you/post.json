@@ -1,0 +1,50 @@
+{
+  "brand": "renewed-faith",
+  "slug": "g3-day-1-praying-for-you",
+  "date": "2026-12-05",
+  "theme": "series-until-2027",
+  "caption": "Day 1 of praying for you until 2027. 🙏",
+  "hashtags": [
+    "#Faith",
+    "#PrayerLife",
+    "#Jesus",
+    "#Christian",
+    "#FaithTok"
+  ],
+  "templates": [
+    "rf-line",
+    "rf-prayer"
+  ],
+  "photo": "pew-window-light",
+  "photos": [
+    "pew-window-light"
+  ],
+  "slides": [
+    {
+      "template": "rf-line",
+      "title": "Day 1 of praying for you until 2027 🙏",
+      "background": "pew-window-light"
+    },
+    {
+      "template": "rf-prayer",
+      "title": "Lord, for whoever is\nwatching this right now:\nmeet them where they are,\nand let them feel You close.\nAmen.",
+      "background": "pew-window-light"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg"
+  ],
+  "format_tag": "G3",
+  "format_template": null,
+  "format_name": "series-praying-for-you",
+  "season": null,
+  "series_day": 1,
+  "prayer_id": "p01",
+  "brand_mention": false,
+  "winner_id": null,
+  "slot": "18:30",
+  "brief": "v2-2026-12-04",
+  "rendered_at": "2026-12-05T20:29:30",
+  "buffer_text": "Day 1 of praying for you until 2027. 🙏\n\n#Faith #PrayerLife #Jesus #Christian #FaithTok"
+}
