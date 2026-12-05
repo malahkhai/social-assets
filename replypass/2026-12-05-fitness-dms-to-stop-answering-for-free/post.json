@@ -66,5 +66,11 @@
     "slide-05.jpg",
     "slide-06.jpg",
     "slide-07.jpg"
-  ]
+  ],
+  "type": "slideshow",
+  "format": "photo-slideshow",
+  "slot": "12:30",
+  "sound": "none",
+  "format_code": "R3",
+  "brand_mention": false
 }
