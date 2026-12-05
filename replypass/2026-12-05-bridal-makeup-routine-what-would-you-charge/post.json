@@ -1,0 +1,76 @@
+{
+  "brand": "replypass",
+  "slug": "bridal-makeup-routine-what-would-you-charge",
+  "date": "2026-12-05",
+  "theme": "beauty-creator",
+  "caption": "a follower asks for your full bridal makeup routine, products and order included.\nthat's real work, not a quick reply.\nwhich option would you pick, or what's your number?",
+  "hashtags": [
+    "#CreatorTok",
+    "#beautytok",
+    "#smallcreator",
+    "#creatortips"
+  ],
+  "templates": [
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "reply-cream",
+      "role": "cover",
+      "title": "a follower asks for\nyour full bridal\nmakeup routine"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "\"what would you use on my skin for the big day, and in what order?\""
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "€5: a short list of the products you'd pick for their skin"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "€15: the full routine, step by step, in the right order"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "€40: the routine, plus answers to their follow-up questions before the wedding"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "your skills, your call.\nwhat's your price?"
+    },
+    {
+      "template": "reply-cream",
+      "role": "end",
+      "cta": "Create a free page at getreplypass.com"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ],
+  "type": "slideshow",
+  "format": "photo-slideshow",
+  "slot": "08:00",
+  "sound": "none",
+  "format_code": "R1",
+  "brand_mention": false
+}
