@@ -21,7 +21,7 @@
     {
       "template": "rf-line",
       "title": "Light one candle. God is already near.",
-      "background": "candle-warm"
+      "background": "altar-crucifix-candles"
     }
   ],
   "video": {
@@ -32,8 +32,7 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 10.0,
-    "size_bytes": 1754499,
-    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@82305ad245394f14d896a56f0ad98f5d6fc5e490/renewed-faith/2026-12-05-t1-light-one-candle-video/video.mp4"
+    "size_bytes": 2193774
   },
   "music": {
     "id": "pabloperez-beyond-piano-edit",
@@ -43,9 +42,9 @@
     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
     "source_url": "https://freemusicarchive.org/music/pablo-perez/single/beyond-piano-edit/"
   },
-  "photo": "candle-warm",
+  "photo": "altar-crucifix-candles",
   "photos": [
-    "candle-warm"
+    "altar-crucifix-candles"
   ],
   "files": [
     "video.mp4",
@@ -59,6 +58,6 @@
   "winner_id": null,
   "slot": "19:00",
   "brief": "v2-2026-12-04",
-  "rendered_at": "2026-12-05T17:33:08",
+  "rendered_at": "2026-12-05T17:33:41",
   "buffer_text": "A quiet Advent night. 🕯️\n\n#Faith #PrayerLife #Jesus #Christian #FaithTok"
 }
