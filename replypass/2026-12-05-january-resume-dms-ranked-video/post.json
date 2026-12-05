@@ -74,7 +74,8 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 20.67,
-    "size_bytes": 1236001
+    "size_bytes": 1236001,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@692bf98d983d29b06ad1d5795e18be75cb7b94d8/replypass/2026-12-05-january-resume-dms-ranked-video/video.mp4"
   },
   "music": {
     "id": "holiznacc0-warm-fuzz-lofi-retro",
