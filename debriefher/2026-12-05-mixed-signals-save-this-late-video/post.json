@@ -69,7 +69,8 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 17.67,
-    "size_bytes": 1680429
+    "size_bytes": 1680429,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@9e821f0e527dadd9db3e69bd41508f36a769b934/debriefher/2026-12-05-mixed-signals-save-this-late-video/video.mp4"
   },
   "music": {
     "id": "holiznacc0-happy-dance",
