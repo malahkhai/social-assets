@@ -1,0 +1,93 @@
+{
+  "type": "video",
+  "format": "video",
+  "brand": "replypass",
+  "slug": "january-resume-dms-ranked-video",
+  "date": "2026-12-05",
+  "caption": "career creators: january is coming, and so are the résumé DMs.\nwhich one lands in your inbox first?",
+  "theme": "career-creator",
+  "hashtags": [
+    "#CreatorTok",
+    "#careertok",
+    "#resumetips",
+    "#smallcreator"
+  ],
+  "templates": [
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream"
+  ],
+  "transitions": [
+    "cut",
+    "cut",
+    "cut",
+    "cut",
+    "cut",
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "reply-cream",
+      "role": "cover",
+      "title": "january résumé DMs,\nranked by how long\nthey actually take"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "#4 \"can you look at my résumé real quick?\"\ntwo pages and a cover letter. never quick."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "#3 \"how do i explain a two-year gap?\"\nthat's a strategy call, not a DM."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "#2 \"can you redo my LinkedIn so recruiters find me?\"\nthat's a full rewrite."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "#1 \"be brutally honest. here's my whole career.\"\nan evening, minimum."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "new year, new job hunts.\ndecide now which answers you give for free."
+    },
+    {
+      "template": "reply-cream",
+      "role": "end",
+      "cta": "Create a free page at getreplypass.com"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 20.67,
+    "size_bytes": 1236001
+  },
+  "music": {
+    "id": "holiznacc0-warm-fuzz-lofi-retro",
+    "title": "Warm Fuzz ( LoFi , Retro )",
+    "artist": "HoliznaCC0",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/warm-fuzz-lofi-retro/"
+  },
+  "photo": "",
+  "photos": [],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ]
+}
