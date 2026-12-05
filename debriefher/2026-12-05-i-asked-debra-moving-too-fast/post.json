@@ -1,0 +1,74 @@
+{
+  "brand": "debriefher",
+  "slug": "i-asked-debra-moving-too-fast",
+  "date": "2026-12-05",
+  "theme": "moving-too-fast",
+  "caption": "asked Debra (an AI) why i felt weird when things got serious so fast. she didn't tell me what to do. illustrated chat, not a real one.\nwhen did something feel faster than you were ready for?",
+  "hashtags": [
+    "#situationship",
+    "#girltalk",
+    "#datingtips",
+    "#datingadvice"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "I asked Debra why it all felt too fast…"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "chat": [
+        {
+          "from": "you",
+          "text": "he said he loved me in week three"
+        },
+        {
+          "from": "you",
+          "text": "everyone says i should be happy"
+        }
+      ]
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "chat": [
+        {
+          "from": "you",
+          "text": "so why do i feel like i need to catch my breath?"
+        }
+      ]
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "chat": [
+        {
+          "from": "debra",
+          "text": "Feeling happy and feeling rushed can sit side by side. There's no right pace here. What would slowing down look like for you?"
+        }
+      ],
+      "ai_note": true
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg"
+  ],
+  "format": "D2",
+  "format_name": "debras-verdict",
+  "cover_style": "pink",
+  "end_card": false,
+  "app_mention": false
+}
