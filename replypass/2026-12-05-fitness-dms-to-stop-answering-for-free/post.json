@@ -1,0 +1,70 @@
+{
+  "brand": "replypass",
+  "slug": "fitness-dms-to-stop-answering-for-free",
+  "date": "2026-12-05",
+  "theme": "fitness-creator",
+  "caption": "fitness creators, save this for the next \"quick question\".\nfree tips on your page are great. a personal plan, a form check or meal advice is real work.\nwhich one shows up in your DMs the most?",
+  "hashtags": [
+    "#CreatorTok",
+    "#fittok",
+    "#fitnesscoach",
+    "#smallcreator"
+  ],
+  "templates": [
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "reply-cream",
+      "role": "cover",
+      "title": "4 DMs fitness creators\nshould stop answering\nfor free"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "\"can you write me a weekly plan real quick?\"\nthat's a programme, not a DM."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "\"what should i eat to lean out?\"\nan answer that fits them takes real time."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "\"can you check my squat form?\"\nplus a two-minute video to watch twice."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "\"same weight for a month. what am i doing wrong?\"\nthat's a coaching session."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "free tips on your page are great.\nthe personal ones deserve your terms."
+    },
+    {
+      "template": "reply-cream",
+      "role": "end",
+      "cta": "Create a free page at getreplypass.com"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ]
+}
