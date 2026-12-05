@@ -1,0 +1,71 @@
+{
+  "brand": "debriefher",
+  "slug": "red-flag-green-flag-talking-stage",
+  "date": "2026-12-05",
+  "theme": "talking-stage",
+  "caption": "red flag or green flag? 🚩💚 weeks of texting, so let's hear it.\nwhich one would you call a green flag? (Debra, an AI, is just here for the debate)",
+  "hashtags": [
+    "#datingadvice",
+    "#redflags",
+    "#situationship",
+    "#girltalk"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "woman-phone-on-street",
+  "photos": [
+    "woman-phone-on-street"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "Red flag or green flag? 🚩💚",
+      "background": "woman-phone-on-street"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "he texts good morning every day but never suggests a plan"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "he remembers the little thing you said last week"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "he's \"too busy\" to call but active on every app"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "he says \"let's see where this goes\" and means it kindly"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "what would you call it?"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg"
+  ],
+  "format": "D1",
+  "format_name": "red-flag-or-green-flag",
+  "cover_style": "photo",
+  "end_card": false,
+  "app_mention": false
+}
