@@ -1,0 +1,94 @@
+{
+  "type": "video",
+  "format": "D3",
+  "brand": "debriefher",
+  "slug": "mixed-signals-save-this-late-video",
+  "date": "2026-12-05",
+  "caption": "5 mixed signals that make you reread the whole chat (save this for the next spiral)\nwhich one did you get this week? Debra, an AI, is just here to listen while you figure out how it felt.",
+  "theme": "mixed-signals",
+  "hashtags": [
+    "#datingadvice",
+    "#redflags",
+    "#situationship",
+    "#datingtips",
+    "#girltalk"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "transitions": [
+    "cut",
+    "cut",
+    "cut",
+    "cut",
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "5 mixed signals nobody warns you about (save this)",
+      "background": "woman-window-phone"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "1. full paragraphs on Monday, \"lol\" by Thursday"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "2. \"text me when you're back from Thanksgiving\" and then nothing when you are"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "3. calls you \"his person\" but Hinge is still on his home screen"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "4. asks what you want for Christmas, can't commit to Saturday"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "5. watches every story within a minute, takes a day to reply"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 17.67,
+    "size_bytes": 1680429
+  },
+  "music": {
+    "id": "holiznacc0-happy-dance",
+    "title": "Happy Dance",
+    "artist": "HoliznaCC0",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/holiznacc0/power-pop/happy-dance-2/"
+  },
+  "photo": "woman-window-phone",
+  "photos": [
+    "woman-window-phone"
+  ],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "format_name": "save-this-list",
+  "cover_style": "photo",
+  "end_card": false,
+  "app_mention": false
+}
