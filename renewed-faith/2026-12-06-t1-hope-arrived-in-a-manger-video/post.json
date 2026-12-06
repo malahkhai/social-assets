@@ -1,0 +1,63 @@
+{
+  "type": "video",
+  "format": "video",
+  "brand": "renewed-faith",
+  "slug": "t1-hope-arrived-in-a-manger-video",
+  "date": "2026-12-06",
+  "caption": "Advent hope isn't a wish. It already came. 🕯️",
+  "theme": "advent-hope",
+  "hashtags": [
+    "#Faith",
+    "#PrayerLife",
+    "#Jesus",
+    "#Christian",
+    "#FaithTok"
+  ],
+  "templates": [
+    "rf-line"
+  ],
+  "transitions": [],
+  "slides": [
+    {
+      "template": "rf-line",
+      "title": "Hope arrived in a manger. Hope is still here.",
+      "background": "church-altar-candles"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 10.0,
+    "size_bytes": 1878636
+  },
+  "music": {
+    "id": "trgbanks-great-aunt-henrietta",
+    "title": "Great Aunt Henrietta",
+    "artist": "TRG Banks",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/TRG_Banks/Dreamland/Great_Aunt_Henrietta/"
+  },
+  "photo": "church-altar-candles",
+  "photos": [
+    "church-altar-candles"
+  ],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "format_tag": "T1",
+  "format_template": 1,
+  "format_name": "keep-going-line",
+  "season": "advent",
+  "brand_mention": false,
+  "winner_id": null,
+  "slot": "22:45",
+  "brief": "v2-2026-12-04",
+  "rendered_at": "2026-12-06T22:17:04",
+  "buffer_text": "Advent hope isn't a wish. It already came. 🕯️\n\n#Faith #PrayerLife #Jesus #Christian #FaithTok"
+}
