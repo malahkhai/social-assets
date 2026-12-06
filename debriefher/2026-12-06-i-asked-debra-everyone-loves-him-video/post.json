@@ -1,0 +1,115 @@
+{
+  "type": "video",
+  "format": "D2",
+  "brand": "debriefher",
+  "slug": "i-asked-debra-everyone-loves-him-video",
+  "date": "2026-12-06",
+  "caption": "my mom loved him at Thanksgiving, my group chat says \"marry him\"… so why do i feel nothing? 🫠\ni asked Debra (she's an AI) and she didn't tell me what to do. illustrated chat, not a real one.\nhas your gut ever disagreed with everyone else?",
+  "theme": "friends-opinion-vs-gut",
+  "hashtags": [
+    "#datingadvice",
+    "#girltalk",
+    "#datinglife",
+    "#relationshiptok"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "transitions": [
+    "cut",
+    "cut",
+    "cut",
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "everyone loves him except my gut",
+      "background": "woman-thoughtful-gaze"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "chat": [
+        {
+          "from": "you",
+          "text": "he came to Thanksgiving and my mom hasn't stopped texting me about him"
+        },
+        {
+          "from": "you",
+          "text": "my group chat literally said \"don't you dare fumble this\""
+        }
+      ]
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "chat": [
+        {
+          "from": "you",
+          "text": "he's sweet, he plans the dates, he texts back fast"
+        },
+        {
+          "from": "you",
+          "text": "so why do i feel kind of flat when his name pops up?"
+        }
+      ]
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "chat": [
+        {
+          "from": "you",
+          "text": "is something wrong with me for not feeling it?"
+        }
+      ]
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "chat": [
+        {
+          "from": "debra",
+          "text": "Nothing's wrong with you for noticing that. Other people's excitement and your own feelings can be two different things. When you picture the next date, just you and him, what comes up first?"
+        }
+      ],
+      "ai_note": true
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 18.17,
+    "size_bytes": 2089863
+  },
+  "music": {
+    "id": "holiznacc0-love-love-love",
+    "title": "Love Love Love",
+    "artist": "HoliznaCC0",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/holiznacc0/power-pop/love-love-love/"
+  },
+  "photo": "woman-thoughtful-gaze",
+  "photos": [
+    "woman-thoughtful-gaze"
+  ],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "format_name": "debras-verdict",
+  "cover_style": "photo",
+  "end_card": false,
+  "app_mention": false
+}
