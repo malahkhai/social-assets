@@ -74,7 +74,8 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 20.67,
-    "size_bytes": 1222556
+    "size_bytes": 1222556,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@51ceed8a4043b24a914a840afde8bcee80363735/replypass/2026-12-06-pick-your-brain-dms-save-this-video/video.mp4"
   },
   "music": {
     "id": "holiznacc0-funky-pop",
