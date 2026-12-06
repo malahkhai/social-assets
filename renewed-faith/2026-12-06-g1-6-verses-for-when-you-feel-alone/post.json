@@ -1,0 +1,103 @@
+{
+  "brand": "renewed-faith",
+  "slug": "g1-6-verses-for-when-you-feel-alone",
+  "date": "2026-12-06",
+  "theme": "loneliness",
+  "caption": "Save this for the nights it feels like no one sees you. 🤍",
+  "hashtags": [
+    "#Faith",
+    "#PrayerLife",
+    "#Jesus",
+    "#Christian",
+    "#FaithTok"
+  ],
+  "templates": [
+    "rf-line",
+    "rf-verse",
+    "rf-verse",
+    "rf-verse",
+    "rf-verse",
+    "rf-verse",
+    "rf-verse",
+    "rf-line"
+  ],
+  "photo": "quiet-pew-light",
+  "photos": [
+    "quiet-pew-light"
+  ],
+  "slides": [
+    {
+      "template": "rf-line",
+      "title": "6 verses for when you feel alone (save this)",
+      "background": "quiet-pew-light"
+    },
+    {
+      "template": "rf-verse",
+      "quote": "The LORD is nigh unto them that are of a broken heart; and saveth such as be of a contrite spirit.",
+      "reference": "Psalm 34:18",
+      "translation": "KJV",
+      "background": "quiet-pew-light"
+    },
+    {
+      "template": "rf-verse",
+      "quote": "Be strong and of a good courage, fear not, nor be afraid of them: for the LORD thy God, he it is that doth go with thee; he will not fail thee, nor forsake thee.",
+      "reference": "Deuteronomy 31:6",
+      "translation": "KJV",
+      "background": "quiet-pew-light"
+    },
+    {
+      "template": "rf-verse",
+      "quote": "God is our refuge and strength, a very present help in trouble.",
+      "reference": "Psalm 46:1",
+      "translation": "KJV",
+      "background": "quiet-pew-light"
+    },
+    {
+      "template": "rf-verse",
+      "quote": "For he hath said, I will never leave thee, nor forsake thee.",
+      "reference": "Hebrews 13:5",
+      "translation": "KJV",
+      "background": "quiet-pew-light"
+    },
+    {
+      "template": "rf-verse",
+      "quote": "Casting all your care upon him; for he careth for you.",
+      "reference": "1 Peter 5:7",
+      "translation": "KJV",
+      "background": "quiet-pew-light"
+    },
+    {
+      "template": "rf-verse",
+      "quote": "And, lo, I am with you alway, even unto the end of the world.",
+      "reference": "Matthew 28:20",
+      "translation": "KJV",
+      "background": "quiet-pew-light"
+    },
+    {
+      "template": "rf-line",
+      "title": "Save this for later 🤍",
+      "sub": "Send it to someone who needs it today.",
+      "background": "quiet-pew-light"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg"
+  ],
+  "format_tag": "G1",
+  "format_template": null,
+  "format_name": "save-this-list",
+  "season": null,
+  "brand_mention": false,
+  "winner_id": null,
+  "slot": "18:30",
+  "brief": "v2-2026-12-04",
+  "rendered_at": "2026-12-06T17:46:22",
+  "buffer_text": "Save this for the nights it feels like no one sees you. 🤍\n\n#Faith #PrayerLife #Jesus #Christian #FaithTok"
+}
