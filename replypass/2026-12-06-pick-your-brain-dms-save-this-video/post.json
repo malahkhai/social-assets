@@ -1,0 +1,93 @@
+{
+  "type": "video",
+  "format": "video",
+  "brand": "replypass",
+  "slug": "pick-your-brain-dms-save-this-video",
+  "date": "2026-12-06",
+  "caption": "save this for the next \"can I pick your brain?\"\nfree tips on your page help everyone. one-on-one help is real work.\nwhich one lands in your DMs the most?",
+  "theme": "can-i-pick-your-brain",
+  "hashtags": [
+    "#CreatorTok",
+    "#SmallCreator",
+    "#ContentCreator",
+    "#CreatorTips"
+  ],
+  "templates": [
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream"
+  ],
+  "transitions": [
+    "cut",
+    "cut",
+    "cut",
+    "cut",
+    "cut",
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "reply-cream",
+      "role": "cover",
+      "title": "\"can I pick your brain?\"\nDMs to stop answering\nfor free (save this)"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "the résumé teardown\n\"just tell me everything that's wrong with it\""
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "the custom plan\n\"can you put together a 12-week program for me?\""
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "the product list\n\"what's your full skincare routine, with links?\""
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "the coffee chat\n\"just 15 minutes on a call, I promise\""
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "a free tip helps everyone.\na personal plan is work. treat it like work."
+    },
+    {
+      "template": "reply-cream",
+      "role": "end",
+      "cta": "Create a free page at getreplypass.com"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 20.67,
+    "size_bytes": 1222556
+  },
+  "music": {
+    "id": "holiznacc0-funky-pop",
+    "title": "Funky Pop",
+    "artist": "HoliznaCC0",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/holiznacc0/power-pop/funky-pop/"
+  },
+  "photo": "",
+  "photos": [],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ]
+}
