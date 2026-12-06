@@ -71,5 +71,6 @@
   "format_name": "december-dating",
   "cover_style": "pink",
   "end_card": true,
-  "app_mention": true
+  "app_mention": true,
+  "slot": "13:00"
 }
