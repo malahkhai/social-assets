@@ -1,0 +1,75 @@
+{
+  "brand": "debriefher",
+  "slug": "red-flag-green-flag-nice-no-spark",
+  "date": "2026-12-06",
+  "theme": "nice-but-no-spark",
+  "caption": "red flag or green flag? 🚩💚 these ones are sneaky. tell me where you land.\nwhat would you call the last one? (Debra, an AI, is just here for the debate)",
+  "hashtags": [
+    "#datingadvice",
+    "#redflags",
+    "#girltalk",
+    "#datingtips"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "Red flag or green flag? 🚩💚"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "he's so nice and you feel nothing"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "he plans the date and books the table"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "he texts back in 4 minutes, every time"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "he says \"we should hang out sometime\" and never picks a day"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "your best friend loves him, your gut is quiet"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "what would you call it?"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ],
+  "format": "D1",
+  "format_name": "red-flag-or-green-flag",
+  "cover_style": "pink",
+  "end_card": false,
+  "app_mention": false
+}
