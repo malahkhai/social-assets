@@ -1,0 +1,76 @@
+{
+  "brand": "replypass",
+  "slug": "visa-voice-note-what-would-you-charge",
+  "date": "2026-12-06",
+  "theme": "voice-note-requests",
+  "caption": "a follower asks for a voice note about their visa options. \"just a quick one!\"\nexplaining someone's options properly takes real time, even out loud.\nwhich option would you pick, or what's your price?",
+  "hashtags": [
+    "#CreatorTok",
+    "#creatortips",
+    "#smallcreator",
+    "#immigration"
+  ],
+  "templates": [
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "reply-cream",
+      "role": "cover",
+      "title": "a follower asks for\na voice note about\ntheir visa options"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "\"i graduate in may on a student visa. what are my options? a voice note is fine!\""
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "$5: a short voice note on the one question they asked"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "$15: a full voice note that walks through each option they have"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "$40: the voice note, plus answers to their follow-up questions"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "your knowledge, your call.\nwhat's your price?"
+    },
+    {
+      "template": "reply-cream",
+      "role": "end",
+      "cta": "Create a free page at getreplypass.com"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ],
+  "type": "slideshow",
+  "format": "photo-slideshow",
+  "slot": "18:30",
+  "sound": null,
+  "format_code": "R1",
+  "brand_mention": false
+}
