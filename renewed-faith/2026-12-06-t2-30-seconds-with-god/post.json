@@ -1,0 +1,41 @@
+{
+  "brand": "renewed-faith",
+  "slug": "t2-30-seconds-with-god",
+  "date": "2026-12-06",
+  "theme": "morning-habit",
+  "caption": "30 seconds with God can change your entire day. 🙏",
+  "hashtags": [
+    "#Faith",
+    "#PrayerLife",
+    "#Jesus",
+    "#Christian",
+    "#FaithTok"
+  ],
+  "templates": [
+    "rf-line"
+  ],
+  "photo": "candle-warm",
+  "photos": [
+    "candle-warm"
+  ],
+  "slides": [
+    {
+      "template": "rf-line",
+      "title": "30 seconds with God can change your entire day. 🙏",
+      "background": "candle-warm"
+    }
+  ],
+  "files": [
+    "slide-01.jpg"
+  ],
+  "format_tag": "T2",
+  "format_template": 2,
+  "format_name": "thirty-seconds-with-god",
+  "season": null,
+  "brand_mention": false,
+  "winner_id": "w02-thirty-seconds-with-god",
+  "slot": "13:00",
+  "brief": "v2-2026-12-04",
+  "rendered_at": "2026-12-06T12:24:45",
+  "buffer_text": "30 seconds with God can change your entire day. 🙏\n\n#Faith #PrayerLife #Jesus #Christian #FaithTok"
+}
