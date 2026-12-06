@@ -1,0 +1,71 @@
+{
+  "brand": "replypass",
+  "slug": "whats-in-a-creators-link-in-bio",
+  "date": "2026-12-06",
+  "theme": "whats-in-my-link-in-bio",
+  "caption": "most link-in-bio pages are a list of places to go. mine has one link where people can actually ask me something.\nfans pay a price i set for a guaranteed reply, and if i don't reply in time, they're not charged. it's ReplyPass, and you can make a free page at getreplypass.com.\nwhat's the first link in your bio?",
+  "hashtags": [
+    "#CreatorTok",
+    "#linkinbio",
+    "#smallcreator",
+    "#creatortips",
+    "#ReplyPass"
+  ],
+  "templates": [
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "reply-cream",
+      "role": "cover",
+      "title": "what's in a creator's\nlink in bio (and\nwhich link pays)"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "link 1: my latest video.\nthe one most people already watched."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "link 2: a free guide.\nit brings in more \"quick questions\" than it answers."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "link 3: my favorite gear.\nhandy, but it's just another list."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "link 4: a pay-link.\nfans ask the big question at a price i set, for a guaranteed reply."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "if i don't reply in time, they're not charged.\nand it sits right next to my other links."
+    },
+    {
+      "template": "reply-cream",
+      "role": "end",
+      "cta": "Create a free page at getreplypass.com"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ]
+}
