@@ -1,0 +1,76 @@
+{
+  "brand": "debriefher",
+  "slug": "swipe-fatigue-save-this",
+  "date": "2026-12-07",
+  "theme": "dating-app-fatigue",
+  "caption": "6 signs the swiping is draining you more than the dating is (save this for your next Sunday scroll)\nwhich one is you right now? Debra, an AI, will hear the whole rant, zero judgment",
+  "hashtags": [
+    "#datingapps",
+    "#datingadvice",
+    "#hinge",
+    "#girltalk",
+    "#datingtips"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "6 signs the apps are draining you (save this)"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "1. you open Hinge, swipe twice, and close it"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "2. your \"so what do you do?\" answer sounds rehearsed"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "3. a new match feels like homework, not a spark"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "4. you stopped reading prompts past the first photo"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "5. you keep the app \"for later\" and never open it"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "6. you secretly hope to meet someone at Friendsgiving instead"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ],
+  "format": "D3",
+  "format_name": "save-this-list",
+  "cover_style": "pink",
+  "end_card": false,
+  "app_mention": false
+}
