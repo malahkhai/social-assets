@@ -1,0 +1,93 @@
+{
+  "type": "video",
+  "format": "video",
+  "brand": "replypass",
+  "slug": "holiday-cookie-fix-what-would-you-charge-video",
+  "date": "2026-12-07",
+  "caption": "baking creators: it's cookie season, and the \"why did mine spread?\" DMs are already here.\nfiguring out someone else's bake takes real time.\nwhich option would you pick, or what's your price?",
+  "theme": "setting-a-price-for-your-time",
+  "hashtags": [
+    "#CreatorTok",
+    "#bakingtok",
+    "#smallcreator",
+    "#creatortips"
+  ],
+  "templates": [
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream"
+  ],
+  "transitions": [
+    "cut",
+    "cut",
+    "cut",
+    "cut",
+    "cut",
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "reply-cream",
+      "role": "cover",
+      "title": "a follower asks why\ntheir holiday cookies\nkeep spreading flat"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "\"i followed your recipe exactly and they came out like pancakes. what did i do wrong?\""
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "$5: one quick fix for the step they asked about"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "$15: a look at their photo and recipe, with a step-by-step fix"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "$40: the full fix, plus answers to their follow-ups before the cookie swap"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "your recipe, your time.\nwhat's your price?"
+    },
+    {
+      "template": "reply-cream",
+      "role": "end",
+      "cta": "Create a free page at getreplypass.com"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 20.67,
+    "size_bytes": 1217404
+  },
+  "music": {
+    "id": "holiznacc0-walking-away-lofi-peaceful-motivating",
+    "title": "Walking Away ( Lofi , Peaceful , Motivating )",
+    "artist": "HoliznaCC0",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/walking-away-lofi-peaceful-motivating/"
+  },
+  "photo": "",
+  "photos": [],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ]
+}
