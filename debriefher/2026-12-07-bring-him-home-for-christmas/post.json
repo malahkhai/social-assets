@@ -1,0 +1,78 @@
+{
+  "brand": "debriefher",
+  "slug": "bring-him-home-for-christmas",
+  "date": "2026-12-07",
+  "theme": "bringing-him-home-for-christmas",
+  "caption": "3 months in and my mom just asked if he's coming home for Christmas 🎄😅\nI haven't even booked my flight yet. these are the questions I'm sitting with before I answer her.\nI've been talking it through with Debra (she's an AI). she doesn't tell me what to do, she just asks the questions I skip.\nwould you bring him home this year?",
+  "hashtags": [
+    "#datingtok",
+    "#cuffingseason",
+    "#holidaydating",
+    "#christmas"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "woman-phone-in-bed",
+  "photos": [
+    "woman-phone-in-bed"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "should he come home for christmas?",
+      "background": "woman-phone-in-bed"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "my mom asked if he's coming. he doesn't even know my family's names yet."
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "do i want him there, or do i just not want to explain why he isn't?"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "would i feel calm sitting next to him at the table, or on edge the whole time?"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "has he ever mentioned his own holiday plans, or only asked about mine?"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "if i picture christmas morning without him, what do i actually feel?"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "what feels right for me this year, not for the family group chat?"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ],
+  "format": "D4",
+  "format_name": "december-dating",
+  "cover_style": "photo",
+  "end_card": false,
+  "app_mention": false
+}
