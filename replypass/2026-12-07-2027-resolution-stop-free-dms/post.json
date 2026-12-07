@@ -1,0 +1,70 @@
+{
+  "brand": "replypass",
+  "slug": "2027-resolution-stop-free-dms",
+  "date": "2026-12-07",
+  "theme": "flooded-with-free-advice-dms",
+  "caption": "my 2027 creator resolution: stop working for free in my DMs.\nfree tips stay on my page. one-on-one help gets a price.\nwhat's the first DM you'd stop answering for free?",
+  "hashtags": [
+    "#CreatorTok",
+    "#smallcreator",
+    "#creatortips",
+    "#contentcreator"
+  ],
+  "templates": [
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "reply-cream",
+      "role": "cover",
+      "title": "my 2027 creator\nresolution: stop working\nfor free in my DMs"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "december hit, and my inbox filled up with \"new year, new me\" questions."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "\"can you check my résumé before january?\"\n\"what should my workout plan be?\""
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "i answered every one for free. by friday, i had no time left for my own videos."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "so for 2027: free tips stay on my page. one-on-one answers get a price i set."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "what's the first DM you'd stop answering for free?"
+    },
+    {
+      "template": "reply-cream",
+      "role": "end",
+      "cta": "Create a free page at getreplypass.com"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ]
+}
