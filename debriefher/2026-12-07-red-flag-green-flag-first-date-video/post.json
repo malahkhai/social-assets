@@ -74,7 +74,8 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 20.67,
-    "size_bytes": 1393994
+    "size_bytes": 1393994,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@c4cb5c207625a5c6b368dc77f84acd40a21c7232/debriefher/2026-12-07-red-flag-green-flag-first-date-video/video.mp4"
   },
   "music": {
     "id": "holiznacc0-bubbles-lofi-bright-relaxed",
