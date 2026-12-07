@@ -32,7 +32,8 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 10.0,
-    "size_bytes": 2722975
+    "size_bytes": 2722975,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@b7687b54ab34a041028e7189f4223fbd2db1eca0/renewed-faith/2026-12-07-t1-advent-god-is-never-late-video/video.mp4"
   },
   "music": {
     "id": "holiznacc0-into-the-mist-lofi-calm-relaxed",
