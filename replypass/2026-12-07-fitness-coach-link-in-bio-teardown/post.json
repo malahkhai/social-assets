@@ -1,0 +1,71 @@
+{
+  "brand": "replypass",
+  "slug": "fitness-coach-link-in-bio-teardown",
+  "date": "2026-12-07",
+  "theme": "coaches-answering-for-free",
+  "caption": "a fitness coach's link in bio usually has a free workout, a program and \"DM me with questions.\" that last link is where the free form checks pile up.\na pay-link lets followers ask at a price she sets, for a guaranteed reply. if she doesn't reply in time, they're not charged. it's ReplyPass, and you can make a free page at getreplypass.com.\nwhat's the first link on your page?",
+  "hashtags": [
+    "#CreatorTok",
+    "#linkinbio",
+    "#fittok",
+    "#fitnesscoach",
+    "#ReplyPass"
+  ],
+  "templates": [
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "reply-cream",
+      "role": "cover",
+      "title": "a fitness coach's\nlink in bio,\nopened link by link"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "link 1: a free workout of the week.\ngreat for everyone, personal to no one."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "link 2: a 12-week program.\nsolid, but it can't check your squat form."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "link 3: \"DM me with questions!\"\nthat's where the free form checks pile up."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "link 4: a pay-link.\nfollowers send their form check at a price she sets, for a guaranteed reply."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "if she doesn't reply in time, they're not charged.\nand it sits right next to her other links."
+    },
+    {
+      "template": "reply-cream",
+      "role": "end",
+      "cta": "Create a free page at getreplypass.com"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ]
+}
