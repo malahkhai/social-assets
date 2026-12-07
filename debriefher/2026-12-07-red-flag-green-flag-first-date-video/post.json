@@ -1,0 +1,97 @@
+{
+  "type": "video",
+  "format": "D1",
+  "brand": "debriefher",
+  "slug": "red-flag-green-flag-first-date-video",
+  "date": "2026-12-07",
+  "caption": "red flag or green flag? 🚩💚 first date edition. the Venmo one is living in my head rent-free.\nafter a date like that I talk it out with Debra in DebriefHer (she's an AI). no judgment, she just helps me notice how it actually felt. link in bio.\nwhich one would you call a red flag?",
+  "theme": "first-date-nerves",
+  "hashtags": [
+    "#datingadvice",
+    "#redflags",
+    "#datingtips",
+    "#girltalk"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "transitions": [
+    "cut",
+    "cut",
+    "cut",
+    "cut",
+    "cut",
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "Red flag or green flag? 🚩💚"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "he texted the address of the place before you even asked"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "he talked about his ex for the whole first drink"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "he texted \"did you get home ok?\" before you got home"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "he Venmo-requested you for half the fries"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "what would you call it?"
+    },
+    {
+      "template": "debra-pink",
+      "role": "end",
+      "cta": "Talk to Debra in DebriefHer"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 20.67,
+    "size_bytes": 1393994
+  },
+  "music": {
+    "id": "holiznacc0-bubbles-lofi-bright-relaxed",
+    "title": "Bubbles ( Lofi , Bright , Relaxed )",
+    "artist": "HoliznaCC0",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/bubbles-lofi-bright-relaxed/"
+  },
+  "photo": "",
+  "photos": [],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "format_name": "red-flag-or-green-flag",
+  "cover_style": "pink",
+  "end_card": true,
+  "app_mention": true
+}
