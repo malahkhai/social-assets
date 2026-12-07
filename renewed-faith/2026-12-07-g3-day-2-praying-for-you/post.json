@@ -1,0 +1,50 @@
+{
+  "brand": "renewed-faith",
+  "slug": "g3-day-2-praying-for-you",
+  "date": "2026-12-07",
+  "theme": "series-until-2027",
+  "caption": "Day 2 of praying for you until 2027. 🙏",
+  "hashtags": [
+    "#Faith",
+    "#PrayerLife",
+    "#Jesus",
+    "#Christian",
+    "#FaithTok"
+  ],
+  "templates": [
+    "rf-line",
+    "rf-prayer"
+  ],
+  "photo": "snowy-cabin",
+  "photos": [
+    "snowy-cabin"
+  ],
+  "slides": [
+    {
+      "template": "rf-line",
+      "title": "Day 2 of praying for you until 2027 🙏",
+      "background": "snowy-cabin"
+    },
+    {
+      "template": "rf-prayer",
+      "title": "Father, I pray for the one\nwho is tired tonight.\nGive them rest\nand a quiet heart.\nAmen.",
+      "background": "snowy-cabin"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg"
+  ],
+  "format_tag": "G3",
+  "format_template": null,
+  "format_name": "series-praying-for-you",
+  "season": null,
+  "series_day": 2,
+  "prayer_id": "p02",
+  "brand_mention": false,
+  "winner_id": null,
+  "slot": "18:30",
+  "brief": "v2-2026-12-04",
+  "rendered_at": "2026-12-07T17:51:35",
+  "buffer_text": "Day 2 of praying for you until 2027. 🙏\n\n#Faith #PrayerLife #Jesus #Christian #FaithTok"
+}
