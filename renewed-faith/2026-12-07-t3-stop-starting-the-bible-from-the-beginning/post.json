@@ -1,0 +1,71 @@
+{
+  "brand": "renewed-faith",
+  "slug": "t3-stop-starting-the-bible-from-the-beginning",
+  "date": "2026-12-07",
+  "theme": "bible-reading-habit",
+  "caption": "STOP starting the Bible from the very beginning. Try this instead 👉",
+  "hashtags": [
+    "#Faith",
+    "#Jesus",
+    "#Christian",
+    "#FaithTok",
+    "#PrayerLife"
+  ],
+  "templates": [
+    "rf-line",
+    "rf-tip",
+    "rf-tip",
+    "rf-tip"
+  ],
+  "photo": "hands-resting-on-bible",
+  "photos": [
+    "hands-resting-on-bible"
+  ],
+  "slides": [
+    {
+      "template": "rf-line",
+      "title": "STOP starting the Bible from the very beginning.\nTry this instead 👉",
+      "background": "hands-resting-on-bible"
+    },
+    {
+      "template": "rf-tip",
+      "number": 1,
+      "title": "Open the Gospel of John.",
+      "sub": "Meet Jesus first, and the rest of the story falls into place.",
+      "number_total": 3,
+      "background": "hands-resting-on-bible"
+    },
+    {
+      "template": "rf-tip",
+      "number": 2,
+      "title": "Read just one chapter.",
+      "sub": "Short and steady beats long and rare.",
+      "number_total": 3,
+      "background": "hands-resting-on-bible"
+    },
+    {
+      "template": "rf-tip",
+      "number": 3,
+      "title": "Pause on one verse.",
+      "sub": "Write it down and carry it through your day.",
+      "number_total": 3,
+      "background": "hands-resting-on-bible"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg"
+  ],
+  "format_tag": "T3",
+  "format_template": 3,
+  "format_name": "bible-habit-hook",
+  "season": null,
+  "brand_mention": false,
+  "winner_id": "c02-stop-starting-the-bible",
+  "slot": "13:00",
+  "brief": "v2-2026-12-04",
+  "rendered_at": "2026-12-07T12:27:43",
+  "buffer_text": "STOP starting the Bible from the very beginning. Try this instead 👉\n\n#Faith #Jesus #Christian #FaithTok #PrayerLife"
+}
