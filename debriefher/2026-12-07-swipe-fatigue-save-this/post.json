@@ -72,5 +72,7 @@
   "format_name": "save-this-list",
   "cover_style": "pink",
   "end_card": false,
-  "app_mention": false
+  "app_mention": false,
+  "slot": "13:00",
+  "buffer_post_id": "6b1694ad3564661f451f6841"
 }
