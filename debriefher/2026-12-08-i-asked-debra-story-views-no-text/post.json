@@ -1,0 +1,89 @@
+{
+  "brand": "debriefher",
+  "slug": "i-asked-debra-story-views-no-text",
+  "date": "2026-12-08",
+  "theme": "being-ghosted",
+  "caption": "asked Debra (she's an AI) why it stings that he still watches my stories but hasn't texted since Thanksgiving. she didn't tell me what to do. illustrated chat, not a real one.\nwhat's the quiet thing that gets to you most?",
+  "hashtags": [
+    "#situationship",
+    "#girltalk",
+    "#datingadvice",
+    "#redflags"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "woman-rainy-cafe-phone",
+  "photos": [
+    "woman-rainy-cafe-phone"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "I asked Debra why his story views still get me…",
+      "background": "woman-rainy-cafe-phone"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "chat": [
+        {
+          "from": "you",
+          "text": "we went out four times before Thanksgiving"
+        },
+        {
+          "from": "you",
+          "text": "then nothing. no text, no call"
+        }
+      ]
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "chat": [
+        {
+          "from": "you",
+          "text": "but he watches every single story i post"
+        }
+      ]
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "chat": [
+        {
+          "from": "you",
+          "text": "is it dumb that i check who viewed it first thing every morning?"
+        }
+      ]
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "chat": [
+        {
+          "from": "debra",
+          "text": "Not dumb at all. Silence plus little signs of attention is confusing, and it makes sense you keep looking for an answer. What do you feel when you see his name there?"
+        }
+      ],
+      "ai_note": true
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+  ],
+  "format": "D2",
+  "format_name": "debras-verdict",
+  "cover_style": "photo",
+  "end_card": false,
+  "app_mention": false
+}
