@@ -1,0 +1,93 @@
+{
+  "type": "video",
+  "format": "D4",
+  "brand": "debriefher",
+  "slug": "cuffing-season-or-the-real-thing-video",
+  "date": "2026-12-08",
+  "caption": "cuffing season kicked in right after Thanksgiving and suddenly I'm texting the October Hinge guy back 🫠\nthese are the questions I'm asking myself before I call it anything. I talk it through with Debra (she's an AI). she doesn't tell me what to do, she just helps me notice how I actually feel.\nbe honest: cuffing season crush or the real thing?",
+  "theme": "cuffing-season",
+  "hashtags": [
+    "#cuffingseason",
+    "#situationship",
+    "#datingadvice",
+    "#girltalk"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "transitions": [
+    "cut",
+    "cut",
+    "cut",
+    "cut",
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "cuffing season, or do i actually like him?",
+      "background": "woman-glasses-evening"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "it's 34 degrees out and the guy i left on read in october suddenly looks really good"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "do i like him, or do i like having someone to text when it's dark at 4:30?"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "am i excited about our plans, or just relieved i have plans?"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "would i still be texting him back in april?"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "no wrong answer. i just want to know which one it is."
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 18.87,
+    "size_bytes": 2223640
+  },
+  "music": {
+    "id": "holiznacc0-tranquil-mindscape-lofi-happy-reflection",
+    "title": "Tranquil Mindscape ( Lofi , Happy , Reflection )",
+    "artist": "HoliznaCC0",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/tranquil-mindscape-lofi-happy-reflection/"
+  },
+  "photo": "woman-glasses-evening",
+  "photos": [
+    "woman-glasses-evening"
+  ],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "format_name": "december-dating",
+  "cover_style": "photo",
+  "end_card": false,
+  "app_mention": false
+}
