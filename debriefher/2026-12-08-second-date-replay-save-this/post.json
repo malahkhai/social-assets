@@ -71,5 +71,6 @@
   "format_name": "save-this-list",
   "cover_style": "pink",
   "end_card": false,
-  "app_mention": false
+  "app_mention": false,
+  "slot": "18:30"
 }
