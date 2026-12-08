@@ -1,0 +1,70 @@
+{
+  "brand": "replypass",
+  "slug": "beauty-what-shade-is-that-dm-save-this",
+  "date": "2026-12-08",
+  "theme": "same-question-every-day",
+  "caption": "beauty creators, save this for the next \"what shade is that?\" DM.\nthe products from your video can live in a pinned comment. matching someone's skin tone one-on-one is real work.\nwhich fix would you try first?",
+  "hashtags": [
+    "#CreatorTok",
+    "#beautytok",
+    "#smallcreator",
+    "#creatortips"
+  ],
+  "templates": [
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "reply-cream",
+      "role": "cover",
+      "title": "beauty creators: 5 fixes\nfor the \"what shade\nis that?\" DM (save this)"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "1. pin a comment with the exact products and shades from the video."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "2. film one video that answers it, then reply with the link to that video."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "3. keep a saved reply ready for the tenth time it lands today."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "4. add a \"what i'm wearing\" product list to your link in bio."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "5. a personal shade match for someone's skin is one-on-one work. it can have a price you set."
+    },
+    {
+      "template": "reply-cream",
+      "role": "end",
+      "cta": "Create a free page at getreplypass.com"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ]
+}
