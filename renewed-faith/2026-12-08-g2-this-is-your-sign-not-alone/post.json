@@ -1,0 +1,62 @@
+{
+  "brand": "renewed-faith",
+  "slug": "g2-this-is-your-sign-not-alone",
+  "date": "2026-12-08",
+  "theme": "reassurance",
+  "caption": "Let this be the reminder you needed today. 🤍",
+  "hashtags": [
+    "#Faith",
+    "#PrayerLife",
+    "#Jesus",
+    "#Christian",
+    "#FaithTok"
+  ],
+  "templates": [
+    "rf-line",
+    "rf-line",
+    "rf-line",
+    "rf-line"
+  ],
+  "photo": "starry-mountains",
+  "photos": [
+    "starry-mountains"
+  ],
+  "slides": [
+    {
+      "template": "rf-line",
+      "title": "If this showed up on your feed, God wants you to know…",
+      "background": "starry-mountains"
+    },
+    {
+      "template": "rf-line",
+      "title": "You are not alone in what you're carrying.",
+      "background": "starry-mountains"
+    },
+    {
+      "template": "rf-line",
+      "title": "His love for you has not changed.",
+      "background": "starry-mountains"
+    },
+    {
+      "template": "rf-line",
+      "title": "Stay close to Him today. 🤍",
+      "background": "starry-mountains"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg"
+  ],
+  "format_tag": "G2",
+  "format_template": null,
+  "format_name": "this-is-your-sign",
+  "season": null,
+  "brand_mention": false,
+  "winner_id": null,
+  "slot": "18:30",
+  "brief": "v2-2026-12-04",
+  "rendered_at": "2026-12-08T17:52:36",
+  "buffer_text": "Let this be the reminder you needed today. 🤍\n\n#Faith #PrayerLife #Jesus #Christian #FaithTok"
+}
