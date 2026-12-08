@@ -90,5 +90,6 @@
   "format_name": "december-dating",
   "cover_style": "photo",
   "end_card": false,
-  "app_mention": false
+  "app_mention": false,
+  "slot": "22:45"
 }
