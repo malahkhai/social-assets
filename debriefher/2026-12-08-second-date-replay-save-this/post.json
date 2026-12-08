@@ -1,0 +1,75 @@
+{
+  "brand": "debriefher",
+  "slug": "second-date-replay-save-this",
+  "date": "2026-12-08",
+  "theme": "second-date-overthinking",
+  "caption": "6 things you replay after the second date (save this for the ride home)\nwhich one is still looping? Debra, an AI, will listen while you sort out how it actually felt",
+  "hashtags": [
+    "#datingadvice",
+    "#situationship",
+    "#girltalk",
+    "#datingtips"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "6 things you replay\nafter the second date\n(save this)"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "1. the pause before he texted \"had a good time\""
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "2. whether you laughed too hard at a joke that wasn't funny"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "3. the second he checked his phone under the table"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "4. if \"we should do this again\" came with a day"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "5. the Uber home, deciding if it was butterflies or nerves"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "6. what you'd tell your best friend if you weren't editing it"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ],
+  "format": "D3",
+  "format_name": "save-this-list",
+  "cover_style": "pink",
+  "end_card": false,
+  "app_mention": false
+}
