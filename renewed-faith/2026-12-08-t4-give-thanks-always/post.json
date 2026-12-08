@@ -1,0 +1,40 @@
+{
+  "brand": "renewed-faith",
+  "slug": "t4-give-thanks-always",
+  "date": "2026-12-08",
+  "theme": "declaration",
+  "caption": "Give Thanks Always 🔥",
+  "hashtags": [
+    "#Faith",
+    "#Jesus",
+    "#Christian",
+    "#FaithTok",
+    "#PrayerLife"
+  ],
+  "templates": [
+    "rf-serif"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "rf-serif",
+      "title": "Give Thanks\nAlways 🔥",
+      "background": "",
+      "bg_dark": true
+    }
+  ],
+  "files": [
+    "slide-01.jpg"
+  ],
+  "format_tag": "T4",
+  "format_template": 4,
+  "format_name": "serif-declaration",
+  "season": null,
+  "brand_mention": false,
+  "winner_id": "w03-give-thanks-always",
+  "slot": "13:00",
+  "brief": "v2-2026-12-04",
+  "rendered_at": "2026-12-08T12:32:56",
+  "buffer_text": "Give Thanks Always 🔥\n\n#Faith #Jesus #Christian #FaithTok #PrayerLife"
+}
