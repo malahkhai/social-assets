@@ -1,0 +1,94 @@
+{
+  "type": "video",
+  "format": "video",
+  "brand": "replypass",
+  "slug": "travel-creator-link-in-bio-teardown-video",
+  "date": "2026-12-08",
+  "caption": "a travel creator's link in bio usually has a packing list, a booking link and \"DM me for trip help.\" guess which one fills her evenings.\nthe one she can add: a ReplyPass pay-link, where followers ask at a price she sets for a guaranteed reply. no reply in time, no charge. make a free page at getreplypass.com.\nwhich link in your bio gets the most taps?",
+  "theme": "travel-creator",
+  "hashtags": [
+    "#CreatorTok",
+    "#linkinbio",
+    "#traveltok",
+    "#smallcreator",
+    "#ReplyPass"
+  ],
+  "templates": [
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream"
+  ],
+  "transitions": [
+    "cut",
+    "cut",
+    "cut",
+    "cut",
+    "cut",
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "reply-cream",
+      "role": "cover",
+      "title": "the 4 links in a\ntravel creator's bio\n(and the one that pays)"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "link 1: a free packing list.\nsaved thousands of times, and it should be."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "link 2: a hotel booking link.\nit can book the room. it can't plan the week."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "link 3: \"DM me for trip help!\"\nthat's where \"5 days: Lisbon or Porto?\" lands every night."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "link 4: a pay-link.\nfollowers ask their trip question at a price she sets, for a guaranteed reply."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "no reply in time? the hold is released and they're not charged.\nthe packing list stays free."
+    },
+    {
+      "template": "reply-cream",
+      "role": "end",
+      "cta": "Create a free page at getreplypass.com"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 21.67,
+    "size_bytes": 1285542
+  },
+  "music": {
+    "id": "holiznacc0-bouncing",
+    "title": "Bouncing",
+    "artist": "HoliznaCC0",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/holiznacc0/power-pop/bouncing/"
+  },
+  "photo": "",
+  "photos": [],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ]
+}
