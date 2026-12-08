@@ -1,0 +1,70 @@
+{
+  "brand": "replypass",
+  "slug": "holiday-break-career-dms-piled-up",
+  "date": "2026-12-08",
+  "theme": "weekend-inbox",
+  "caption": "career creators: what does your inbox look like after a few days off?\nrésumé checks, cover letters and offer questions don't take a holiday break.\nwhich one would you answer first?",
+  "hashtags": [
+    "#CreatorTok",
+    "#careertok",
+    "#smallcreator",
+    "#creatortips"
+  ],
+  "templates": [
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "reply-cream",
+      "role": "cover",
+      "title": "i logged off for\nthree days in december.\nhere's what piled up"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "day 1: \"quick q, is a one-page résumé still a thing?\""
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "day 2: \"can you look over my cover letter before friday?\"\ntwo files attached."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "day 3: \"i got an offer. how do i negotiate? need to answer by tonight.\""
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "every one deserved a real answer.\nnone of them were quick."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "logging off shouldn't mean coming back to a second job.\nwhich DM would you answer first?"
+    },
+    {
+      "template": "reply-cream",
+      "role": "end",
+      "cta": "Create a free page at getreplypass.com"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ]
+}
