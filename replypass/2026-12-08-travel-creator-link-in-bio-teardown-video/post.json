@@ -91,5 +91,9 @@
   "files": [
     "video.mp4",
     "cover.jpg"
-  ]
+  ],
+  "format_code": "R2",
+  "slot": "22:45",
+  "media_type": "video",
+  "brand_mention": true
 }
