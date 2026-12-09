@@ -1,0 +1,50 @@
+{
+  "brand": "renewed-faith",
+  "slug": "g3-day-3-praying-for-you",
+  "date": "2026-12-09",
+  "theme": "series-until-2027",
+  "caption": "Day 3 of praying for you until 2027. 🙏",
+  "hashtags": [
+    "#Faith",
+    "#PrayerLife",
+    "#Jesus",
+    "#Christian",
+    "#FaithTok"
+  ],
+  "templates": [
+    "rf-line",
+    "rf-prayer"
+  ],
+  "photo": "night-sky",
+  "photos": [
+    "night-sky"
+  ],
+  "slides": [
+    {
+      "template": "rf-line",
+      "title": "Day 3 of praying for you until 2027 🙏",
+      "background": "night-sky"
+    },
+    {
+      "template": "rf-prayer",
+      "title": "God, I lift up the one\nwho feels forgotten.\nLet them know\nthey are seen and loved by You.\nAmen.",
+      "background": "night-sky"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg"
+  ],
+  "format_tag": "G3",
+  "format_template": null,
+  "format_name": "series-praying-for-you",
+  "season": null,
+  "series_day": 3,
+  "prayer_id": "p03",
+  "brand_mention": false,
+  "winner_id": null,
+  "slot": "18:30",
+  "brief": "v2-2026-12-04",
+  "rendered_at": "2026-12-09T17:56:49",
+  "buffer_text": "Day 3 of praying for you until 2027. 🙏\n\n#Faith #PrayerLife #Jesus #Christian #FaithTok"
+}
