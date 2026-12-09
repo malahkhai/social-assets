@@ -1,0 +1,41 @@
+{
+  "brand": "renewed-faith",
+  "slug": "t5-private-battles",
+  "date": "2026-12-09",
+  "theme": "private-battles",
+  "caption": "No one talks about the battles that happen in private. If you're trying to grow closer to God one day at a time, this app has helped me stay consistent. Just 30 seconds of prayer every day. 🙏❤️",
+  "hashtags": [
+    "#faith",
+    "#christian",
+    "#jesus",
+    "#prayer",
+    "#god"
+  ],
+  "templates": [
+    "rf-line"
+  ],
+  "photo": "clasped-hands-bible",
+  "photos": [
+    "clasped-hands-bible"
+  ],
+  "slides": [
+    {
+      "template": "rf-line",
+      "title": "No one talks about the battles that happen in private…",
+      "background": "clasped-hands-bible"
+    }
+  ],
+  "files": [
+    "slide-01.jpg"
+  ],
+  "format_tag": "T5",
+  "format_template": 5,
+  "format_name": "private-battles",
+  "season": null,
+  "brand_mention": "soft",
+  "winner_id": "w04-private-battles",
+  "slot": "13:00",
+  "brief": "v2-2026-12-04",
+  "rendered_at": "2026-12-09T12:33:12",
+  "buffer_text": "No one talks about the battles that happen in private. If you're trying to grow closer to God one day at a time, this app has helped me stay consistent. Just 30 seconds of prayer every day. 🙏❤️\n\n#faith #christian #jesus #prayer #god"
+}
