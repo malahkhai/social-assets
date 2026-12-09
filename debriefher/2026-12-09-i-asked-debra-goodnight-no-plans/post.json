@@ -90,5 +90,6 @@
   "cover_style": "pink",
   "end_card": true,
   "app_mention": true,
-  "slot": "18:30"
+  "slot": "18:30",
+  "buffer_post_id": "6b1986180a32f4c1c04c7537"
 }
