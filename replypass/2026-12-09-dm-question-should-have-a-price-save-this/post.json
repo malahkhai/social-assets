@@ -73,5 +73,7 @@
   "slot": "18:30",
   "sound": null,
   "format_code": "R3",
-  "brand_mention": false
+  "brand_mention": false,
+  "buffer_post_id": "6b1980dbd3bc4fc2a603c1b4",
+  "scheduled_at": "2026-12-09T18:30:00+01:00"
 }
