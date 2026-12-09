@@ -1,0 +1,70 @@
+{
+  "brand": "replypass",
+  "slug": "squat-form-check-what-would-you-charge",
+  "date": "2026-12-09",
+  "theme": "fitness-creator",
+  "caption": "fitness creators: a follower sends their squat video and asks \"is my form ok?\"\nwatching it properly and writing real cues takes time.\nwhich option would you pick, or what's your price?",
+  "hashtags": [
+    "#CreatorTok",
+    "#fittok",
+    "#fitnesscreator",
+    "#smallcreator"
+  ],
+  "templates": [
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "reply-cream",
+      "role": "cover",
+      "title": "a follower sends\ntheir squat video:\n\"is my form ok?\""
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "\"my knees cave in a little at the bottom. can you watch it and tell me what to fix?\""
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "$5: one quick note on the biggest thing to fix"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "$15: a full form check with two cues and one drill"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "$40: the form check, plus a second look after they film it again"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "your eye, your time.\nwhat's your price?"
+    },
+    {
+      "template": "reply-cream",
+      "role": "end",
+      "cta": "Create a free page at getreplypass.com"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ]
+}
