@@ -1,0 +1,70 @@
+{
+  "brand": "replypass",
+  "slug": "dm-question-should-have-a-price-save-this",
+  "date": "2026-12-09",
+  "theme": "first-time-charging",
+  "caption": "small creators, save this for the next DM that's really a consultation.\nfree tips on your page help everyone. one-on-one answers are real work, and it's okay to put a price on them.\nwhich sign shows up in your inbox the most?",
+  "hashtags": [
+    "#CreatorTok",
+    "#smallcreator",
+    "#creatortips",
+    "#contentcreator"
+  ],
+  "templates": [
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "reply-cream",
+      "role": "cover",
+      "title": "5 signs a DM question\nshould have a price\n(save this)"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "1. it needs your full attention, not a quick look between posts."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "2. you'd need three follow-up questions before you could answer it."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "3. the answer only fits them: their résumé, their visa, their plan."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "4. a coach or consultant would charge for the exact same answer."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "5. you keep putting it off because doing it properly takes an hour."
+    },
+    {
+      "template": "reply-cream",
+      "role": "end",
+      "cta": "Create a free page at getreplypass.com"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ]
+}
