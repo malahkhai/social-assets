@@ -1,0 +1,78 @@
+{
+  "brand": "debriefher",
+  "slug": "red-flag-green-flag-his-texts",
+  "date": "2026-12-09",
+  "theme": "rereading-his-texts",
+  "caption": "red flag or green flag? 🚩💚 be honest, which one would you screenshot for the group chat?\nDebra, an AI, is just here for the debate. what would you call the Venmo one?",
+  "hashtags": [
+    "#redflags",
+    "#datingadvice",
+    "#girltalk",
+    "#datingtips"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "woman-window-phone",
+  "photos": [
+    "woman-window-phone"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "Red flag or green flag? 🚩💚",
+      "background": "woman-window-phone"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "he replies \"lol\" to your whole paragraph"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "he texts \"home safe?\" after every date"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "he left you on read but watched your story"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "he Venmo requested you for half the Uber home"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "he remembered your big Thursday meeting and asked how it went"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "what would you call it?"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ],
+  "format": "D1",
+  "format_name": "red-flag-or-green-flag",
+  "cover_style": "photo",
+  "end_card": false,
+  "app_mention": false
+}
