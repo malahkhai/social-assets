@@ -94,5 +94,7 @@
   "format_code": "R4",
   "slot": "22:45",
   "media_type": "video",
-  "brand_mention": false
+  "brand_mention": false,
+  "buffer_post_id": "6b19bd02a7edc30928c3c1c7",
+  "scheduled_at": "2026-12-09T22:45:00+01:00"
 }
