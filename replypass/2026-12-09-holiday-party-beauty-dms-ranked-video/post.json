@@ -1,0 +1,93 @@
+{
+  "type": "video",
+  "format": "video",
+  "brand": "replypass",
+  "slug": "holiday-party-beauty-dms-ranked-video",
+  "date": "2026-12-09",
+  "caption": "beauty creators: holiday party season is here, and so are the DMs.\nwhich one lands in your inbox first?",
+  "theme": "beauty-creator",
+  "hashtags": [
+    "#CreatorTok",
+    "#beautytok",
+    "#holidaymakeup",
+    "#smallcreator"
+  ],
+  "templates": [
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream"
+  ],
+  "transitions": [
+    "cut",
+    "cut",
+    "cut",
+    "cut",
+    "cut",
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "reply-cream",
+      "role": "cover",
+      "title": "holiday party season\nin a beauty creator's DMs,\nranked"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "#4: \"what lipstick was that?\"\neasy. it's already in your pinned comment."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "#3: \"can you do a NYE look for hooded eyes?\"\nthat's a whole tutorial."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "#2: \"which foundation for my skin tone? selfie attached\"\nthat's a one-on-one consult."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "#1: \"can you plan my whole holiday party look?\"\nthat's a client booking, not a DM."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "free tips stay on your page.\npersonal help deserves a price."
+    },
+    {
+      "template": "reply-cream",
+      "role": "end",
+      "cta": "Create a free page at getreplypass.com"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 20.67,
+    "size_bytes": 1217637
+  },
+  "music": {
+    "id": "loyaltyfreakmusic-high-technologic-beat-explosion",
+    "title": "High Technologic Beat Explosion",
+    "artist": "Loyalty Freak Music",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/Loyalty_Freak_Music/ROBOT_DANCE_/Loyalty_Freak_Music_-_ROBOT_DANCE__-_02_High_Technologic_Beat_Explosion/"
+  },
+  "photo": "",
+  "photos": [],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ]
+}
