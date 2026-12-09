@@ -1,0 +1,93 @@
+{
+  "type": "video",
+  "format": "D3",
+  "brand": "debriefher",
+  "slug": "mixed-signals-save-this-video",
+  "date": "2026-12-09",
+  "caption": "save this for the next time he double-texts on Monday and goes quiet by Wednesday 📌\nnone of these mean he's a bad guy. they just mean it's worth noticing how you feel. I talk the confusing ones through with Debra (she's an AI) and she helps me spot the pattern instead of spiraling.\nwhich one is living in your head rent free right now?",
+  "theme": "mixed-signals",
+  "hashtags": [
+    "#mixedsignals",
+    "#datingadvice",
+    "#situationship",
+    "#girltalk"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "transitions": [
+    "cut",
+    "cut",
+    "cut",
+    "cut",
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "5 mixed signals nobody warns you about (save this)",
+      "background": "woman-phone-street-night"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "1. good morning texts all week, then nothing all weekend"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "2. \"we should do Friendsgiving together\" and then no plans ever"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "3. he watches every story but leaves your text on delivered"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "4. he calls you \"his person\" but won't call it dating"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "5. you feel calm with him in person and anxious the second he leaves"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 17.67,
+    "size_bytes": 1803377
+  },
+  "music": {
+    "id": "holiznacc0-day-dreams",
+    "title": "Day Dreams",
+    "artist": "HoliznaCC0",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/holiznacc0/power-pop/day-dreams/"
+  },
+  "photo": "woman-phone-street-night",
+  "photos": [
+    "woman-phone-street-night"
+  ],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "format_name": "save-this-list",
+  "cover_style": "photo",
+  "end_card": false,
+  "app_mention": false
+}
