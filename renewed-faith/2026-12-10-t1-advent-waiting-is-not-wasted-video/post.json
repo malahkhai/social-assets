@@ -1,0 +1,64 @@
+{
+  "type": "video",
+  "format": "video",
+  "brand": "renewed-faith",
+  "slug": "t1-advent-waiting-is-not-wasted-video",
+  "date": "2026-12-10",
+  "caption": "Advent is a season of waiting, and He is worth the wait. 🕯️",
+  "theme": "advent-waiting",
+  "hashtags": [
+    "#Faith",
+    "#PrayerLife",
+    "#Jesus",
+    "#Christian",
+    "#FaithTok"
+  ],
+  "templates": [
+    "rf-line"
+  ],
+  "transitions": [],
+  "slides": [
+    {
+      "template": "rf-line",
+      "title": "Waiting is not wasted when God is the one you wait for.",
+      "background": "wooden-cross-dark"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 10.0,
+    "size_bytes": 1971178,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@2671b4a98cb7956cc43d3c3f3b571dcd79d708e3/renewed-faith/2026-12-10-t1-advent-waiting-is-not-wasted-video/video.mp4"
+  },
+  "music": {
+    "id": "trgbanks-great-aunt-henrietta",
+    "title": "Great Aunt Henrietta",
+    "artist": "TRG Banks",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/TRG_Banks/Dreamland/Great_Aunt_Henrietta/"
+  },
+  "photo": "wooden-cross-dark",
+  "photos": [
+    "wooden-cross-dark"
+  ],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "format_tag": "T1",
+  "format_template": 1,
+  "format_name": "keep-going-line",
+  "season": "advent",
+  "brand_mention": false,
+  "winner_id": null,
+  "slot": "20:00",
+  "brief": "v2-2026-12-04",
+  "rendered_at": "2026-12-10T19:34:27",
+  "buffer_text": "Advent is a season of waiting, and He is worth the wait. 🕯️\n\n#Faith #PrayerLife #Jesus #Christian #FaithTok"
+}
