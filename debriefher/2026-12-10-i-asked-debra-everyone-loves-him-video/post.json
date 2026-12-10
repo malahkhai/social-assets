@@ -1,0 +1,112 @@
+{
+  "type": "video",
+  "format": "D2",
+  "brand": "debriefher",
+  "slug": "i-asked-debra-everyone-loves-him-video",
+  "date": "2026-12-10",
+  "caption": "my whole group chat is obsessed with him after Friendsgiving and i'm over here feeling… quiet about it 🫠\ni asked Debra (she's an AI) about it. she didn't tell me what to do, she just asked the question i'd been avoiding. illustrated chat, not a real one.\nhas your gut ever disagreed with your friends?",
+  "theme": "friends-opinion-vs-gut",
+  "hashtags": [
+    "#girltalk",
+    "#datingadvice",
+    "#situationship",
+    "#datingtips"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "transitions": [
+    "fade",
+    "fade",
+    "fade",
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "I asked Debra why I feel nothing when everyone loves him…"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "chat": [
+        {
+          "from": "you",
+          "text": "brought him to Friendsgiving and literally everyone loved him"
+        },
+        {
+          "from": "you",
+          "text": "my best friend already called him husband material"
+        }
+      ]
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "chat": [
+        {
+          "from": "you",
+          "text": "he's kind, he plans the dates, he texts back fast"
+        }
+      ]
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "chat": [
+        {
+          "from": "you",
+          "text": "so why do i feel kinda flat on the drive home?"
+        },
+        {
+          "from": "you",
+          "text": "is something wrong with me?"
+        }
+      ]
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "ai_note": true,
+      "chat": [
+        {
+          "from": "debra",
+          "text": "Nothing's wrong with you for noticing that. Your friends see him from the outside, and you're the one feeling it from the inside. When you picture the next date, what comes up first?"
+        }
+      ]
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 17.5,
+    "size_bytes": 1349130
+  },
+  "music": {
+    "id": "holiznacc0-happy-dance",
+    "title": "Happy Dance",
+    "artist": "HoliznaCC0",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/holiznacc0/power-pop/happy-dance-2/"
+  },
+  "photo": "",
+  "photos": [],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "format_name": "debras-verdict",
+  "cover_style": "pink",
+  "end_card": false,
+  "app_mention": false
+}
