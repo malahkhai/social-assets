@@ -1,0 +1,78 @@
+{
+  "brand": "debriefher",
+  "slug": "red-flag-green-flag-hinge-bumble",
+  "date": "2026-12-10",
+  "theme": "dating-app-fatigue",
+  "caption": "red flag or green flag? 🚩💚 swipe through and tell me where you land.\nwhich one would you call it? (Debra, an AI, is just here for the debate)",
+  "hashtags": [
+    "#datingadvice",
+    "#redflags",
+    "#datingtips",
+    "#girltalk"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "nyc-night",
+  "photos": [
+    "nyc-night"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "Red flag or green flag? 🚩💚",
+      "background": "nyc-night"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "his Hinge prompt is \"just ask\""
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "he unmatched you after one date and then re-matched"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "he reads your whole bio before the first message"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "he says \"we should hang out sometime\" and never picks a day"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "he moves the chat to iMessage by day two"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "what would you call it?"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ],
+  "format": "D1",
+  "format_name": "red-flag-or-green-flag",
+  "cover_style": "photo",
+  "end_card": false,
+  "app_mention": false
+}
