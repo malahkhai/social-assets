@@ -32,7 +32,8 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 10.0,
-    "size_bytes": 1971178
+    "size_bytes": 1971178,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@2671b4a98cb7956cc43d3c3f3b571dcd79d708e3/renewed-faith/2026-12-10-t1-advent-waiting-is-not-wasted-video/video.mp4"
   },
   "music": {
     "id": "trgbanks-great-aunt-henrietta",
