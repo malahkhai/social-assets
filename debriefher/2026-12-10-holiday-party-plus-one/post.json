@@ -1,0 +1,75 @@
+{
+  "brand": "debriefher",
+  "slug": "holiday-party-plus-one",
+  "date": "2026-12-10",
+  "theme": "holiday-party-plus-one",
+  "caption": "the office holiday party invite said \"plus one\" and i've been staring at it for two days 🎄\nsix dates in, no label, and suddenly an ugly sweater party feels like a DTR talk.\ni talked it through with Debra (she's an AI). she didn't tell me what to do, she just asked the questions i kept skipping.\nwould you bring him?",
+  "hashtags": [
+    "#situationship",
+    "#girltalk",
+    "#datingadvice",
+    "#datingtips"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "do i bring him to the holiday party?"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "the invite says \"plus one.\" we've been on six dates and never said what this is."
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "do i want him there, or do i just want to stop hearing \"so are you seeing anyone?\" by the punch bowl?"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "would i actually relax with him there, or spend the whole night managing how it looks?"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "has he mentioned his own december plans, or does it only come up when i bring it up?"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "if i go solo, what am i afraid it says about us?"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "what do i want this december to feel like, for me?"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ],
+  "format": "D4",
+  "format_name": "december-dating",
+  "cover_style": "pink",
+  "end_card": false,
+  "app_mention": false
+}
