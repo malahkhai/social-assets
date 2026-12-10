@@ -71,5 +71,8 @@
   "format_name": "december-dating",
   "cover_style": "pink",
   "end_card": false,
-  "app_mention": false
+  "app_mention": false,
+  "slot": "13:00",
+  "buffer_post_id": "6b1a8a2afefc5be05b5a0355",
+  "scheduled_at": "2026-12-10T13:00:00+01:00"
 }
