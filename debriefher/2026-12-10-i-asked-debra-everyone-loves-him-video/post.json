@@ -89,7 +89,8 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 17.5,
-    "size_bytes": 1349130
+    "size_bytes": 1349130,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@9241c8daa305a8965d1c8b9e867cb7538859ff7c/debriefher/2026-12-10-i-asked-debra-everyone-loves-him-video/video.mp4"
   },
   "music": {
     "id": "holiznacc0-happy-dance",
