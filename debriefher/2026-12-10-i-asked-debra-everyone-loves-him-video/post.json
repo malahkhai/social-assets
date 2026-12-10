@@ -109,5 +109,6 @@
   "format_name": "debras-verdict",
   "cover_style": "pink",
   "end_card": false,
-  "app_mention": false
+  "app_mention": false,
+  "slot": "22:45"
 }
