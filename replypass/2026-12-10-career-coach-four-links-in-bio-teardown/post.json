@@ -1,0 +1,71 @@
+{
+  "brand": "replypass",
+  "slug": "career-coach-four-links-in-bio-teardown",
+  "date": "2026-12-10",
+  "theme": "career-creator",
+  "caption": "career coaches: the free résumé template in your bio is generous. the \"can you look at mine real quick?\" DMs are where your evenings go.\na pay-link lets followers send their résumé at a price you set, for a guaranteed reply. no reply in time, no charge. it's ReplyPass, and it sits next to the links you already have: getreplypass.com\nwhat's the first link in your bio?",
+  "hashtags": [
+    "#CreatorTok",
+    "#linkinbio",
+    "#careertok",
+    "#resumetips",
+    "#ReplyPass"
+  ],
+  "templates": [
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "reply-cream",
+      "role": "cover",
+      "title": "4 links in a career\ncoach's bio. only one\nrespects her time"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "link 1: a free résumé template.\nhelpful for everyone, tailored to no one."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "link 2: a LinkedIn course.\ngreat for the basics, but it can't read your résumé."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "link 3: \"DM me your résumé!\"\nthat's where her Sunday nights go."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "link 4: a pay-link.\nfollowers send their résumé at a price she sets, for a guaranteed reply."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "no reply in time? they're not charged.\nand her free template stays free."
+    },
+    {
+      "template": "reply-cream",
+      "role": "end",
+      "cta": "Create a free page at getreplypass.com"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ]
+}
