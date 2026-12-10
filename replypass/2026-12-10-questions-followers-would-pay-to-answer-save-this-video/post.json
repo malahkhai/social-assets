@@ -1,0 +1,93 @@
+{
+  "type": "video",
+  "format": "video",
+  "brand": "replypass",
+  "slug": "questions-followers-would-pay-to-answer-save-this-video",
+  "date": "2026-12-10",
+  "caption": "save this for the next DM that's really a one-on-one consult.\nfree tips on your page help everyone. a personal answer takes your time and your expertise.\nwhich one shows up in your DMs the most?",
+  "theme": "stop-giving-dms-away",
+  "hashtags": [
+    "#CreatorTok",
+    "#SmallCreator",
+    "#CreatorTips",
+    "#ContentCreator"
+  ],
+  "templates": [
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream"
+  ],
+  "transitions": [
+    "cut",
+    "cut",
+    "cut",
+    "cut",
+    "cut",
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "reply-cream",
+      "role": "cover",
+      "title": "questions your followers\nwould gladly pay you\nto answer (save this)"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "the career one\n\"would you hire me with this résumé?\""
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "the visa one\n\"which visa actually fits my situation?\""
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "the fitness one\n\"can you check my deadlift from the side?\""
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "the beauty one\n\"which brow shape suits my face?\""
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "each one needs your eyes, your time and what you know.\nthat's a consult, not a quick question."
+    },
+    {
+      "template": "reply-cream",
+      "role": "end",
+      "cta": "Create a free page at getreplypass.com"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 21.67,
+    "size_bytes": 1251137
+  },
+  "music": {
+    "id": "holiznacc0-warm-fuzz-lofi-retro",
+    "title": "Warm Fuzz ( LoFi , Retro )",
+    "artist": "HoliznaCC0",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/warm-fuzz-lofi-retro/"
+  },
+  "photo": "",
+  "photos": [],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ]
+}
