@@ -1,0 +1,71 @@
+{
+  "brand": "replypass",
+  "slug": "december-visa-voice-notes-arent-quick",
+  "date": "2026-12-10",
+  "theme": "voice-note-requests",
+  "caption": "visa and immigration creators: holiday travel season means long voice notes in your DMs.\nevery one deserves a careful answer, and careful answers take time.\nhow many \"quick\" voice notes are waiting in your inbox right now?",
+  "hashtags": [
+    "#CreatorTok",
+    "#immigration",
+    "#visatips",
+    "#smallcreator",
+    "#creatortips"
+  ],
+  "templates": [
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "reply-cream",
+      "role": "cover",
+      "title": "december DMs:\n\"can I send you a\nquick voice note?\""
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "a follower is flying home for the holidays and is nervous about getting back in."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "their voice note runs 7 minutes: visa type, travel dates, a new job, a lost letter."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "answering it properly means listening twice and checking the rules for their case."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "that's not a quick question. that's a consultation, sent at 11 p.m. on a Sunday."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "it's okay to answer one-on-one questions on your terms, not in a free voice note."
+    },
+    {
+      "template": "reply-cream",
+      "role": "end",
+      "cta": "Create a free page at getreplypass.com"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ]
+}
