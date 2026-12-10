@@ -1,0 +1,40 @@
+{
+  "brand": "renewed-faith",
+  "slug": "t4-jesus-is-king",
+  "date": "2026-12-10",
+  "theme": "declaration",
+  "caption": "Jesus is KING",
+  "hashtags": [
+    "#Faith",
+    "#Jesus",
+    "#Christian",
+    "#FaithTok",
+    "#PrayerLife"
+  ],
+  "templates": [
+    "rf-serif"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "rf-serif",
+      "title": "Jesus is\nKING",
+      "background": "",
+      "bg_dark": true
+    }
+  ],
+  "files": [
+    "slide-01.jpg"
+  ],
+  "format_tag": "T4",
+  "format_template": 4,
+  "format_name": "serif-declaration",
+  "season": null,
+  "brand_mention": false,
+  "winner_id": "c01-jesus-is-king",
+  "slot": "13:00",
+  "brief": "v2-2026-12-04",
+  "rendered_at": "2026-12-10T12:30:02",
+  "buffer_text": "Jesus is KING\n\n#Faith #Jesus #Christian #FaithTok #PrayerLife"
+}
