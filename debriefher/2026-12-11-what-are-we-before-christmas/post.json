@@ -1,0 +1,75 @@
+{
+  "brand": "debriefher",
+  "slug": "what-are-we-before-christmas",
+  "date": "2026-12-11",
+  "theme": "holiday-situationship-talk",
+  "caption": "four months in, he's flying home to ohio for the holidays and we still haven't said what this is 🎄\nis it time for the DTR talk, or am i just scared of two quiet weeks?\ni talked it through with Debra (she's an AI). no verdict, just the questions i kept dodging.\nwould you have the talk before christmas or wait till january?",
+  "hashtags": [
+    "#situationship",
+    "#datingadvice",
+    "#girltalk",
+    "#datingtips"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "do i have the \"what are we\" talk before christmas?"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "four months of dates. he flies home for two weeks, and nobody's said what this is."
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "do i want an answer, or do i just want to know i'll get a \"merry christmas\" text?"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "when he talks about next year, is it \"we should\" or \"i might\"?"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "if he says \"let's see after the holidays,\" what would that tell me?"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "if i wait until january, who am i protecting, him or me?"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "what do i need to feel okay over two weeks apart, whatever we call it?"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ],
+  "format": "D4",
+  "format_name": "december-dating",
+  "cover_style": "pink",
+  "end_card": false,
+  "app_mention": false
+}
