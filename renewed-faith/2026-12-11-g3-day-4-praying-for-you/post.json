@@ -1,0 +1,50 @@
+{
+  "brand": "renewed-faith",
+  "slug": "g3-day-4-praying-for-you",
+  "date": "2026-12-11",
+  "theme": "series-until-2027",
+  "caption": "Day 4 of praying for you until 2027. 🙏",
+  "hashtags": [
+    "#Faith",
+    "#PrayerLife",
+    "#Jesus",
+    "#Christian",
+    "#FaithTok"
+  ],
+  "templates": [
+    "rf-line",
+    "rf-prayer"
+  ],
+  "photo": "starry-mountains",
+  "photos": [
+    "starry-mountains"
+  ],
+  "slides": [
+    {
+      "template": "rf-line",
+      "title": "Day 4 of praying for you until 2027 🙏",
+      "background": "starry-mountains"
+    },
+    {
+      "template": "rf-prayer",
+      "title": "Lord, for the one carrying\nsomething they haven't told anyone:\nbe their peace and their strength.\nAmen.",
+      "background": "starry-mountains"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg"
+  ],
+  "format_tag": "G3",
+  "format_template": null,
+  "format_name": "series-praying-for-you",
+  "season": null,
+  "series_day": 4,
+  "prayer_id": "p04",
+  "brand_mention": false,
+  "winner_id": null,
+  "slot": "18:30",
+  "brief": "v2-2026-12-04",
+  "rendered_at": "2026-12-11T17:46:31",
+  "buffer_text": "Day 4 of praying for you until 2027. 🙏\n\n#Faith #PrayerLife #Jesus #Christian #FaithTok"
+}
