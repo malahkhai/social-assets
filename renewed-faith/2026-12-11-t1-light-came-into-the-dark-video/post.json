@@ -32,7 +32,8 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 10.0,
-    "size_bytes": 1893055
+    "size_bytes": 1893055,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@19d6ed581546bb2d3eb002f1c6cb4c02ed10bcc5/renewed-faith/2026-12-11-t1-light-came-into-the-dark-video/video.mp4"
   },
   "music": {
     "id": "holiznacc0-into-the-mist-lofi-calm-relaxed",
