@@ -66,5 +66,14 @@
     "slide-05.jpg",
     "slide-06.jpg",
     "slide-07.jpg"
-  ]
+  ],
+  "type": "slideshow",
+  "format": "photo-slideshow",
+  "media_type": "photo-slideshow",
+  "slot": "13:00",
+  "sound": null,
+  "format_code": "R1",
+  "brand_mention": false,
+  "buffer_post_id": "6b1bda07b3df1db4e3f6a8c2",
+  "scheduled_at": "2026-12-11T13:00:00+01:00"
 }
