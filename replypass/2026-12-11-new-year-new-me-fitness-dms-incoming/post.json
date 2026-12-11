@@ -1,0 +1,71 @@
+{
+  "brand": "replypass",
+  "slug": "new-year-new-me-fitness-dms-incoming",
+  "date": "2026-12-11",
+  "theme": "flooded-with-free-advice-dms",
+  "caption": "fitness coaches: the \"new year, new me\" DMs are about to land.\na custom plan is coaching, even when it's asked as a quick question.\nwhich one hits your inbox first?",
+  "hashtags": [
+    "#CreatorTok",
+    "#fitnesscoach",
+    "#newyearnewme",
+    "#smallcreator",
+    "#creatortips"
+  ],
+  "templates": [
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "reply-cream",
+      "role": "cover",
+      "title": "the \"new year, new me\"\nDMs start\nright about now"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "it's mid-December, and every fitness coach knows what's coming."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "\"can you write me a quick plan for January?\""
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "\"which program should I start on Jan 1? just point me in the right direction.\""
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "each one is a real plan for a real person: their schedule, their gym, their old injuries."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "that's coaching. it's okay to answer it on your terms, not for free at midnight."
+    },
+    {
+      "template": "reply-cream",
+      "role": "end",
+      "cta": "Create a free page at getreplypass.com"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ]
+}
