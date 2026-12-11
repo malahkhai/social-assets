@@ -1,0 +1,70 @@
+{
+  "brand": "replypass",
+  "slug": "plant-doctor-dm-what-would-you-charge",
+  "date": "2026-12-11",
+  "theme": "can-i-pick-your-brain",
+  "caption": "plant creators: a follower sends a photo of their yellow leaves and asks \"can I pick your brain?\"\nfiguring out light, water and soil from one photo takes real time.\nwhich option would you pick, or what's your price?",
+  "hashtags": [
+    "#CreatorTok",
+    "#planttok",
+    "#smallcreator",
+    "#creatortips"
+  ],
+  "templates": [
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "reply-cream",
+      "role": "cover",
+      "title": "a follower sends\na photo of their plant:\n\"can I pick your brain?\""
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "\"the leaves keep turning yellow and I've tried everything. what am I doing wrong?\""
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "$5: one quick tip on the most likely cause"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "$15: a full look at light, water and soil, with a fix plan"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "$40: the fix plan, plus a check-in on new photos two weeks later"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "your know-how, your time.\nwhat's your price?"
+    },
+    {
+      "template": "reply-cream",
+      "role": "end",
+      "cta": "Create a free page at getreplypass.com"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ]
+}
