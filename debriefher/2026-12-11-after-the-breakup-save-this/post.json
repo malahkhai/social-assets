@@ -74,5 +74,6 @@
   "format_name": "save-this-list",
   "cover_style": "photo",
   "end_card": true,
-  "app_mention": true
+  "app_mention": true,
+  "slot": "13:00"
 }
