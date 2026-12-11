@@ -1,0 +1,41 @@
+{
+  "brand": "renewed-faith",
+  "slug": "t1-god-is-working-when-you-cant-see-it",
+  "date": "2026-12-11",
+  "theme": "trust",
+  "caption": "God is still working, even when you can't see it. 🤍",
+  "hashtags": [
+    "#Faith",
+    "#PrayerLife",
+    "#Jesus",
+    "#Christian",
+    "#FaithTok"
+  ],
+  "templates": [
+    "rf-line"
+  ],
+  "photo": "golden-sunrise",
+  "photos": [
+    "golden-sunrise"
+  ],
+  "slides": [
+    {
+      "template": "rf-line",
+      "title": "God is still working, even when you can't see it. 🤍",
+      "background": "golden-sunrise"
+    }
+  ],
+  "files": [
+    "slide-01.jpg"
+  ],
+  "format_tag": "T1",
+  "format_template": 1,
+  "format_name": "keep-going-line",
+  "season": null,
+  "brand_mention": false,
+  "winner_id": null,
+  "slot": "13:00",
+  "brief": "v2-2026-12-04",
+  "rendered_at": "2026-12-11T12:34:11",
+  "buffer_text": "God is still working, even when you can't see it. 🤍\n\n#Faith #PrayerLife #Jesus #Christian #FaithTok"
+}
