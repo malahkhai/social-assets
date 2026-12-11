@@ -1,0 +1,90 @@
+{
+  "type": "video",
+  "format": "D1",
+  "brand": "debriefher",
+  "slug": "red-flag-green-flag-talking-stage-video",
+  "date": "2026-12-11",
+  "caption": "red flag or green flag? 🚩💚 talking stage edition. the story-views one has my group chat split down the middle.\nwhen i can't tell, i talk it out with Debra (she's an AI). she doesn't tell me what to do, she just helps me notice how it actually felt.\nwhich one would you call a red flag?",
+  "theme": "talking-stage",
+  "hashtags": [
+    "#redflags",
+    "#situationship",
+    "#datingadvice",
+    "#girltalk"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "transitions": [
+    "cut",
+    "cut",
+    "cut",
+    "cut",
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "Red flag or green flag? 🚩💚"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "3 weeks of good morning texts and still no actual plans"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "he FaceTimed just to show you his dog"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "he watches every story but leaves your texts on read"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "he asked when you're back from your parents' so he can see you"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "what would you call it?"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 18.87,
+    "size_bytes": 1239251
+  },
+  "music": {
+    "id": "holiznacc0-bubbles-lofi-bright-relaxed",
+    "title": "Bubbles ( Lofi , Bright , Relaxed )",
+    "artist": "HoliznaCC0",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/bubbles-lofi-bright-relaxed/"
+  },
+  "photo": "",
+  "photos": [],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "format_name": "red-flag-or-green-flag",
+  "cover_style": "pink",
+  "end_card": false,
+  "app_mention": false
+}
