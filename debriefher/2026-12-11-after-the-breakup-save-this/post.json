@@ -1,0 +1,78 @@
+{
+  "brand": "debriefher",
+  "slug": "after-the-breakup-save-this",
+  "date": "2026-12-11",
+  "theme": "after-a-breakup",
+  "caption": "5 things nobody warns you about after a breakup (save this for the 1am version of you)\nif you need somewhere to get it out of your head, Debra in DebriefHer is an AI who listens without judgment and helps you notice how it actually felt over time. link in bio\nwhich one hit hardest?",
+  "hashtags": [
+    "#datingadvice",
+    "#datingtips",
+    "#girltalk",
+    "#situationship"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "woman-thoughtful-gaze",
+  "photos": [
+    "woman-thoughtful-gaze"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "5 things nobody warns you\nabout after a breakup",
+      "background": "woman-thoughtful-gaze"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "1. you grab your phone to tell him something, then remember"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "2. Spotify Wrapped drops and he's all over yours"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "3. the relief shows up, and then the guilt about the relief"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "4. everyone asks \"so what happened?\" and you still don't have a clean answer"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "5. some days you miss him, some days you miss who you hoped he'd be"
+    },
+    {
+      "template": "debra-pink",
+      "role": "end",
+      "cta": "Talk to Debra in DebriefHer"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ],
+  "format": "D3",
+  "format_name": "save-this-list",
+  "cover_style": "photo",
+  "end_card": true,
+  "app_mention": true
+}
