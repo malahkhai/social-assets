@@ -1,0 +1,94 @@
+{
+  "type": "video",
+  "format": "video",
+  "brand": "replypass",
+  "slug": "spanish-tutor-link-in-bio-teardown-video",
+  "date": "2026-12-11",
+  "caption": "a Spanish tutor's link in bio usually has a free cheat sheet, a lesson booking page and \"DM me with questions.\" guess which one eats her evenings.\nthe link she can add next to them: a ReplyPass pay-link, where followers ask at a price she sets for a guaranteed reply. no reply in time, no charge. free page at getreplypass.com.\nwhat's the first link in your bio?",
+  "theme": "coaches-answering-for-free",
+  "hashtags": [
+    "#CreatorTok",
+    "#linkinbio",
+    "#languagelearning",
+    "#smallcreator",
+    "#ReplyPass"
+  ],
+  "templates": [
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream"
+  ],
+  "transitions": [
+    "cut",
+    "cut",
+    "cut",
+    "cut",
+    "cut",
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "reply-cream",
+      "role": "cover",
+      "title": "a Spanish tutor's\nlink in bio,\nrated link by link"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "link 1: a free verb cheat sheet.\nthe most-saved thing she's ever made."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "link 2: her booking page.\nperfect for students who want a full hour."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "link 3: \"DM me with any questions!\"\nwhere \"is this text to my boss rude?\" lands at 11pm."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "link 4: a pay-link.\nfollowers ask one question at a price she sets, for a guaranteed reply."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "no reply in time? they're not charged.\nand it sits right beside the links she already has."
+    },
+    {
+      "template": "reply-cream",
+      "role": "end",
+      "cta": "Create a free page at getreplypass.com"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 21.67,
+    "size_bytes": 1278600
+  },
+  "music": {
+    "id": "holiznacc0-funky-pop",
+    "title": "Funky Pop",
+    "artist": "HoliznaCC0",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/holiznacc0/power-pop/funky-pop/"
+  },
+  "photo": "",
+  "photos": [],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ]
+}
