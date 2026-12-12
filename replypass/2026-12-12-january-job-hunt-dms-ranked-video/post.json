@@ -91,5 +91,12 @@
   "files": [
     "video.mp4",
     "cover.jpg"
-  ]
+  ],
+  "slot": "22:45",
+  "media_type": "video",
+  "format_code": "R4",
+  "brand_mention": false,
+  "buffer_post_id": "6b1db186bc9ba00e328906a0",
+  "buffer_asset_id": "6b1db17f3f1677d0c95efa91",
+  "scheduled_at": "2026-12-12T22:45:00+01:00"
 }
