@@ -68,7 +68,8 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 18.87,
-    "size_bytes": 2104913
+    "size_bytes": 2104913,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@b3bc87c8ebf43a89be2beeb76c04b39887ccff0e/debriefher/2026-12-12-christmas-gift-six-weeks-in-video/video.mp4"
   },
   "music": {
     "id": "holiznacc0-love-love-love",
