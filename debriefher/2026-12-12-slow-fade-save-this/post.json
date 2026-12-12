@@ -79,5 +79,8 @@
   "format_name": "save-this-list",
   "cover_style": "pink",
   "end_card": true,
-  "app_mention": true
+  "app_mention": true,
+  "slot": "18:30",
+  "buffer_post_id": "6b1d7b25e4127730e17168b1",
+  "scheduled_at": "2026-12-12T18:30:00+01:00"
 }
