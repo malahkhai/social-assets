@@ -1,0 +1,71 @@
+{
+  "brand": "replypass",
+  "slug": "skincare-routine-what-should-i-cut-what-would-you-charge",
+  "date": "2026-12-12",
+  "theme": "beauty-creator",
+  "caption": "beauty creators: a follower sends their 9-step skincare routine and asks \"what should I cut?\"\nreading every label and spotting what's clashing takes real time.\nwhich option would you pick, or what's your price?",
+  "hashtags": [
+    "#CreatorTok",
+    "#skincaretok",
+    "#beautycreator",
+    "#smallcreator",
+    "#creatortips"
+  ],
+  "templates": [
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "reply-cream",
+      "role": "cover",
+      "title": "a follower sends\ntheir 9-step routine:\n\"what should I cut?\""
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "\"my skin's been breaking out since I added three new serums. which ones go?\""
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "$5: the one product to pause first"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "$15: a look at all nine steps, with what to keep and what to drop"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "$40: a rebuilt routine, plus a check-in on new photos a month later"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "your expertise, your time.\nwhat's your price?"
+    },
+    {
+      "template": "reply-cream",
+      "role": "end",
+      "cta": "Create a free page at getreplypass.com"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ]
+}
