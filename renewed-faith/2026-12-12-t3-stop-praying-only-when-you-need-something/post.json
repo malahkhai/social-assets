@@ -1,0 +1,71 @@
+{
+  "brand": "renewed-faith",
+  "slug": "t3-stop-praying-only-when-you-need-something",
+  "date": "2026-12-12",
+  "theme": "prayer-habit",
+  "caption": "Prayer doesn't need perfect words. Try this instead 👉",
+  "hashtags": [
+    "#Faith",
+    "#PrayerLife",
+    "#Jesus",
+    "#Christian",
+    "#FaithTok"
+  ],
+  "templates": [
+    "rf-line",
+    "rf-tip",
+    "rf-tip",
+    "rf-tip"
+  ],
+  "photo": "hands-resting-on-bible",
+  "photos": [
+    "hands-resting-on-bible"
+  ],
+  "slides": [
+    {
+      "template": "rf-line",
+      "title": "STOP saving prayer for your worst days.\nTry this instead 👉",
+      "background": "hands-resting-on-bible"
+    },
+    {
+      "template": "rf-tip",
+      "number": 1,
+      "title": "Pray in the morning.",
+      "sub": "Say good morning to God before you check your phone.",
+      "number_total": 3,
+      "background": "hands-resting-on-bible"
+    },
+    {
+      "template": "rf-tip",
+      "number": 2,
+      "title": "Keep it simple.",
+      "sub": "Plain words are enough. He already knows your heart.",
+      "number_total": 3,
+      "background": "hands-resting-on-bible"
+    },
+    {
+      "template": "rf-tip",
+      "number": 3,
+      "title": "Say thank you.",
+      "sub": "Name one thing you're grateful for today.",
+      "number_total": 3,
+      "background": "hands-resting-on-bible"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg"
+  ],
+  "format_tag": "T3",
+  "format_template": 3,
+  "format_name": "bible-habit-hook",
+  "season": null,
+  "brand_mention": false,
+  "winner_id": null,
+  "slot": "13:00",
+  "brief": "v2-2026-12-04",
+  "rendered_at": "2026-12-12T12:33:33",
+  "buffer_text": "Prayer doesn't need perfect words. Try this instead 👉\n\n#Faith #PrayerLife #Jesus #Christian #FaithTok"
+}
