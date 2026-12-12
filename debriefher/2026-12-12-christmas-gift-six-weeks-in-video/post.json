@@ -1,0 +1,93 @@
+{
+  "type": "video",
+  "format": "D4",
+  "brand": "debriefher",
+  "slug": "christmas-gift-six-weeks-in-video",
+  "date": "2026-12-12",
+  "caption": "six weeks in and there's been a gift sitting in my Target cart since sunday 🎁 sweet gesture, or way too much for something we haven't even named?\ni talked it out with Debra (she's an AI). no verdict, just the questions i kept dodging.\ngroup chat rules: gift at six weeks, or nah?",
+  "theme": "holiday-gift-dilemma",
+  "hashtags": [
+    "#situationship",
+    "#datingadvice",
+    "#girltalk",
+    "#datingtips"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "transitions": [
+    "cut",
+    "cut",
+    "cut",
+    "cut",
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "six weeks in. do i get him a christmas gift?",
+      "background": "woman-cafe-counter"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "six weeks of dates, christmas in 13 days, and a gift sitting in my cart since sunday."
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "if he shows up empty-handed, would i feel hurt, or kind of relieved?"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "am i shopping for him, or for proof that this is going somewhere?"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "a $20 candle or the jacket he mentioned once. what is the price tag hoping for?"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "what would feel good to give, even if nothing comes back?"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 18.87,
+    "size_bytes": 2104913
+  },
+  "music": {
+    "id": "holiznacc0-love-love-love",
+    "title": "Love Love Love",
+    "artist": "HoliznaCC0",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/holiznacc0/power-pop/love-love-love/"
+  },
+  "photo": "woman-cafe-counter",
+  "photos": [
+    "woman-cafe-counter"
+  ],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "format_name": "december-dating",
+  "cover_style": "photo",
+  "end_card": false,
+  "app_mention": false
+}
