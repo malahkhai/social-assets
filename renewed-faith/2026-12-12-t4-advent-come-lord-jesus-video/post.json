@@ -33,7 +33,8 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 10.0,
-    "size_bytes": 301316
+    "size_bytes": 301316,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@bd002426978b9fa64b3bc9ff969b81bf40cb61cb/renewed-faith/2026-12-12-t4-advent-come-lord-jesus-video/video.mp4"
   },
   "music": {
     "id": "patrickdavies-entering-autumn",
