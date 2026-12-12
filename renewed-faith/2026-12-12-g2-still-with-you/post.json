@@ -1,0 +1,62 @@
+{
+  "brand": "renewed-faith",
+  "slug": "g2-still-with-you",
+  "date": "2026-12-12",
+  "theme": "reassurance",
+  "caption": "Take this as your sign. 🤍",
+  "hashtags": [
+    "#Faith",
+    "#PrayerLife",
+    "#Jesus",
+    "#Christian",
+    "#FaithTok"
+  ],
+  "templates": [
+    "rf-line",
+    "rf-line",
+    "rf-line",
+    "rf-line"
+  ],
+  "photo": "pew-window-light",
+  "photos": [
+    "pew-window-light"
+  ],
+  "slides": [
+    {
+      "template": "rf-line",
+      "title": "If this found you today, God wants you to know…",
+      "background": "pew-window-light"
+    },
+    {
+      "template": "rf-line",
+      "title": "The prayer you whispered was heard.",
+      "background": "pew-window-light"
+    },
+    {
+      "template": "rf-line",
+      "title": "He is already working on what you can't see.",
+      "background": "pew-window-light"
+    },
+    {
+      "template": "rf-line",
+      "title": "Keep walking. He is with you. 🙏",
+      "background": "pew-window-light"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg"
+  ],
+  "format_tag": "G2",
+  "format_template": null,
+  "format_name": "this-is-your-sign",
+  "season": null,
+  "brand_mention": false,
+  "winner_id": null,
+  "slot": "18:30",
+  "brief": "v2-2026-12-04",
+  "rendered_at": "2026-12-12T17:53:24",
+  "buffer_text": "Take this as your sign. 🤍\n\n#Faith #PrayerLife #Jesus #Christian #FaithTok"
+}
