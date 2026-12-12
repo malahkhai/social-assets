@@ -1,0 +1,83 @@
+{
+  "brand": "debriefher",
+  "slug": "slow-fade-save-this",
+  "date": "2026-12-12",
+  "theme": "being-ghosted",
+  "caption": "6 quiet signs of the slow fade (save this for the next time your gut gets loud)\nnone of these make him a villain. they're just worth noticing.\nDebra in DebriefHer is an AI you can debrief with, so you see the pattern over time instead of one confusing week. link in bio\nwhich one did you notice first?",
+  "hashtags": [
+    "#datingadvice",
+    "#situationship",
+    "#redflags",
+    "#datingtips",
+    "#girltalk"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "6 quiet signs of the slow fade nobody warns you about (save this)"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "1. the good morning texts turn into \"haha\" by 3pm"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "2. weekend plans become \"let's see how this week goes\""
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "3. he watches every story but your text sits on delivered"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "4. the FaceTimes stop and he \"totally forgot\" to call back"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "5. you're the one starting every conversation now"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "6. your gut noticed weeks before your brain admitted it"
+    },
+    {
+      "template": "debra-pink",
+      "role": "end",
+      "cta": "Talk to Debra in DebriefHer"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg"
+  ],
+  "format": "D3",
+  "format_name": "save-this-list",
+  "cover_style": "pink",
+  "end_card": true,
+  "app_mention": true
+}
