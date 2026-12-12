@@ -1,0 +1,94 @@
+{
+  "type": "video",
+  "format": "video",
+  "brand": "replypass",
+  "slug": "january-job-hunt-dms-ranked-video",
+  "date": "2026-12-12",
+  "caption": "career coaches: January is peak job-hunt season, and the résumé DMs are already warming up.\nwhich one lands in your inbox first?",
+  "theme": "career-creator",
+  "hashtags": [
+    "#CreatorTok",
+    "#careertok",
+    "#resumetips",
+    "#jobsearch",
+    "#smallcreator"
+  ],
+  "templates": [
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream"
+  ],
+  "transitions": [
+    "cut",
+    "cut",
+    "cut",
+    "cut",
+    "cut",
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "reply-cream",
+      "role": "cover",
+      "title": "January job-hunt DMs\nin a career coach's inbox,\nranked"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "#4: \"is a one-page résumé still a thing?\" one line. answer it for free."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "#3: \"can you look at my LinkedIn headline real quick?\" five minutes, if you're honest."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "#2: \"what do I say when they ask my salary expectations?\" that depends on their whole situation."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "#1: \"can you rewrite my résumé for this job post?\" that's not a DM. that's a session."
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "keep the quick ones free. put the big ones on your terms before January hits."
+    },
+    {
+      "template": "reply-cream",
+      "role": "end",
+      "cta": "Create a free page at getreplypass.com"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 22.07,
+    "size_bytes": 1271210
+  },
+  "music": {
+    "id": "holiznacc0-walking-away-lofi-peaceful-motivating",
+    "title": "Walking Away ( Lofi , Peaceful , Motivating )",
+    "artist": "HoliznaCC0",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/walking-away-lofi-peaceful-motivating/"
+  },
+  "photo": "",
+  "photos": [],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ]
+}
