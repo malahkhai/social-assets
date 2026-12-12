@@ -93,5 +93,8 @@
   "format_name": "debras-verdict",
   "cover_style": "photo",
   "end_card": false,
-  "app_mention": false
+  "app_mention": false,
+  "slot": "13:00",
+  "buffer_post_id": "6b1d2bf7669944ad5fcc62a3",
+  "scheduled_paris": "2026-12-12T13:00:00+01:00"
 }
