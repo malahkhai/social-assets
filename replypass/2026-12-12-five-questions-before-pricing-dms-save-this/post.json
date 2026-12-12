@@ -1,0 +1,70 @@
+{
+  "brand": "replypass",
+  "slug": "five-questions-before-pricing-dms-save-this",
+  "date": "2026-12-12",
+  "theme": "setting-a-price-for-your-time",
+  "caption": "thinking about charging for DM questions? save this and answer it honestly first.\nfree tips on your page still help everyone. this is about the one-on-one stuff.\nwhich question is hardest for you?",
+  "hashtags": [
+    "#CreatorTok",
+    "#creatortips",
+    "#smallcreator",
+    "#contentcreator"
+  ],
+  "templates": [
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream",
+    "reply-cream"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "reply-cream",
+      "role": "cover",
+      "title": "before you put a price\non your DMs, answer\nthese 5 questions\n(save this)"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "1. which DM questions take you more than 10 minutes to answer well?"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "2. which ones only fit one person: their résumé, their visa case, their meal plan?"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "3. what do you already share for free on your page, and what stays one-on-one?"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "4. how fast can you realistically reply, even in your busiest week?"
+    },
+    {
+      "template": "reply-cream",
+      "role": "card",
+      "title": "5. what price would feel fair to you and to the person asking?"
+    },
+    {
+      "template": "reply-cream",
+      "role": "end",
+      "cta": "Create a free page at getreplypass.com"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ]
+}
