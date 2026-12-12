@@ -1,0 +1,62 @@
+{
+  "type": "video",
+  "format": "video",
+  "brand": "renewed-faith",
+  "slug": "t4-advent-come-lord-jesus-video",
+  "date": "2026-12-12",
+  "caption": "\"Even so, come, Lord Jesus.\" Revelation 22:20 (KJV) 🕯️",
+  "theme": "advent-longing",
+  "hashtags": [
+    "#Faith",
+    "#PrayerLife",
+    "#Jesus",
+    "#Christian",
+    "#FaithTok"
+  ],
+  "templates": [
+    "rf-serif"
+  ],
+  "transitions": [],
+  "slides": [
+    {
+      "template": "rf-serif",
+      "title": "Come,\nLord Jesus",
+      "background": "",
+      "bg_dark": true
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 10.0,
+    "size_bytes": 301316
+  },
+  "music": {
+    "id": "patrickdavies-entering-autumn",
+    "title": "Entering Autumn",
+    "artist": "Patrick Davies",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/patrick-davies/single/entering-autumn/"
+  },
+  "photo": "",
+  "photos": [],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "format_tag": "T4",
+  "format_template": 4,
+  "format_name": "serif-declaration",
+  "season": "advent",
+  "brand_mention": false,
+  "winner_id": null,
+  "slot": "20:00",
+  "brief": "v2-2026-12-04",
+  "rendered_at": "2026-12-12T19:34:17",
+  "buffer_text": "\"Even so, come, Lord Jesus.\" Revelation 22:20 (KJV) 🕯️\n\n#Faith #PrayerLife #Jesus #Christian #FaithTok"
+}
