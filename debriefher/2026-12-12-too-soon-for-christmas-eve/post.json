@@ -1,0 +1,97 @@
+{
+  "brand": "debriefher",
+  "slug": "too-soon-for-christmas-eve",
+  "date": "2026-12-12",
+  "theme": "moving-too-fast",
+  "caption": "four dates in and he invited me to his mom's for Christmas Eve 🎄 flattered? panicking? both??\ni asked Debra (she's an AI) about it. she didn't tell me what to do, she just asked what pace would actually feel good to me. illustrated chat, not a real one.\nhas anyone ever moved faster than you were ready for?",
+  "hashtags": [
+    "#situationship",
+    "#girltalk",
+    "#datingadvice",
+    "#datingtips"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "woman-phone-in-bed",
+  "photos": [
+    "woman-phone-in-bed"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "I asked Debra if it's too soon to meet his family…",
+      "background": "woman-phone-in-bed"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "chat": [
+        {
+          "from": "you",
+          "text": "we've been on four dates"
+        },
+        {
+          "from": "you",
+          "text": "and he just invited me to his mom's for Christmas Eve 🎄"
+        }
+      ]
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "chat": [
+        {
+          "from": "you",
+          "text": "he's already calling me his girlfriend in front of his friends"
+        },
+        {
+          "from": "you",
+          "text": "we haven't even had that talk yet"
+        }
+      ]
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "chat": [
+        {
+          "from": "you",
+          "text": "part of me is flattered. part of me wants to hide under a blanket until January"
+        },
+        {
+          "from": "you",
+          "text": "is it weird that i'm not just excited?"
+        }
+      ]
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "chat": [
+        {
+          "from": "debra",
+          "text": "Not weird at all. Feeling flattered and overwhelmed at the same time makes sense when things speed up before you've caught your breath. If the pace were completely up to you, what would it feel like?"
+        }
+      ],
+      "ai_note": true
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+  ],
+  "format": "D2",
+  "format_name": "debras-verdict",
+  "cover_style": "photo",
+  "end_card": false,
+  "app_mention": false
+}
