@@ -1,0 +1,91 @@
+{
+  "type": "video",
+  "format": "D3",
+  "brand": "debriefher",
+  "slug": "chemistry-not-a-plan-save-this-video",
+  "date": "2026-12-13",
+  "caption": "he can genuinely like you, have insane chemistry with you, and still not be building anything with you 📌 save this for the next time the butterflies make you forget the plans part.\nnone of these make him a bad guy. they're just worth noticing. (Debra, an AI, will hear the whole saga, zero judgment)\nwhich one hit a little too close?",
+  "theme": "situationship",
+  "hashtags": [
+    "#situationship",
+    "#datingadvice",
+    "#redflags",
+    "#girltalk",
+    "#datingtips"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "transitions": [
+    "cut",
+    "cut",
+    "cut",
+    "cut",
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "5 signs it's chemistry, not a plan (save this)"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "1. the chemistry is unreal. the plans are always \"we'll see.\""
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "2. sweet at 11pm, vague by noon."
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "3. you know his whole Spotify Wrapped, but not his holiday plans."
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "4. \"i'm not looking for anything serious,\" said with a smile. month three."
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "5. you're the one asking \"what are we?\" every single time."
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 17.67,
+    "size_bytes": 1230537
+  },
+  "music": {
+    "id": "holiznacc0-tranquil-mindscape-lofi-happy-reflection",
+    "title": "Tranquil Mindscape ( Lofi , Happy , Reflection )",
+    "artist": "HoliznaCC0",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/tranquil-mindscape-lofi-happy-reflection/"
+  },
+  "photo": "",
+  "photos": [],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "format_name": "save-this-list",
+  "cover_style": "pink",
+  "end_card": false,
+  "app_mention": false
+}
