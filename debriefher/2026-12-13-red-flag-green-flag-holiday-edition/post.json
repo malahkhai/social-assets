@@ -1,0 +1,75 @@
+{
+  "brand": "debriefher",
+  "slug": "red-flag-green-flag-holiday-edition",
+  "date": "2026-12-13",
+  "theme": "mixed-signals",
+  "caption": "ok i think i found a holiday red flag nobody talks about… or is it a green flag? slide 3 split my group chat 🎄\nbe honest, where do you land on each one?\n(Debra, an AI, is just here for the debate)",
+  "hashtags": [
+    "#datingadvice",
+    "#redflags",
+    "#situationship",
+    "#girltalk"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "Red flag or green flag? 🚩💚"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "he asked what you want for Christmas and actually wrote it down"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "he's \"not big on holidays\" but posts every party on his story"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "he brought you to his work holiday party and introduced you by name"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "he only says merry christmas in the group chat you're both in"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "he FaceTimes you from his hometown so you can meet his dog"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "what would you call it?"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ],
+  "format": "D1",
+  "format_name": "red-flag-or-green-flag",
+  "cover_style": "pink",
+  "end_card": false,
+  "app_mention": false
+}
