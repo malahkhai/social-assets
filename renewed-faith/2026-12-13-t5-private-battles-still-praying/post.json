@@ -1,0 +1,41 @@
+{
+  "brand": "renewed-faith",
+  "slug": "t5-private-battles-still-praying",
+  "date": "2026-12-13",
+  "theme": "private-battles",
+  "caption": "For the prayers you still whisper when no one's watching. 🤍",
+  "hashtags": [
+    "#Faith",
+    "#PrayerLife",
+    "#Jesus",
+    "#Christian",
+    "#FaithTok"
+  ],
+  "templates": [
+    "rf-line"
+  ],
+  "photo": "man-praying-church",
+  "photos": [
+    "man-praying-church"
+  ],
+  "slides": [
+    {
+      "template": "rf-line",
+      "title": "Some of your hardest prayers are the ones no one hears.",
+      "background": "man-praying-church"
+    }
+  ],
+  "files": [
+    "slide-01.jpg"
+  ],
+  "format_tag": "T5",
+  "format_template": 5,
+  "format_name": "private-battles",
+  "season": null,
+  "brand_mention": false,
+  "winner_id": null,
+  "slot": "13:00",
+  "brief": "v2-2026-12-04",
+  "rendered_at": "2026-12-13T12:33:32",
+  "buffer_text": "For the prayers you still whisper when no one's watching. 🤍\n\n#Faith #PrayerLife #Jesus #Christian #FaithTok"
+}
