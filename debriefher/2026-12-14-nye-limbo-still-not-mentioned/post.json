@@ -1,0 +1,78 @@
+{
+  "brand": "debriefher",
+  "slug": "nye-limbo-still-not-mentioned",
+  "date": "2026-12-14",
+  "theme": "new-years-eve-plans",
+  "caption": "it's december 14 and he still hasn't brought up new year's eve 🥂 am i overthinking or is this a whole thing?\ni talked it through with Debra in DebriefHer (she's an AI). no texting script, no \"just ask him,\" she just helped me figure out what i'm actually worried about. link in bio.\nwho else is stuck in NYE limbo right now?",
+  "hashtags": [
+    "#situationship",
+    "#datingadvice",
+    "#girltalk",
+    "#datingtips"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "woman-phone-street-night",
+  "photos": [
+    "woman-phone-street-night"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "it's mid-december and he still hasn't mentioned new year's eve",
+      "background": "woman-phone-street-night"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "we've been seeing each other since right before Halloween."
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "he's asked about my Christmas plans. twice. but midnight on the 31st? not a word."
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "my friends already booked a rooftop thing. i keep saying \"i'll let you know.\""
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "i don't need a big NYE kiss. i just want to know if i'm in the picture."
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "so i told Debra the whole thing instead of drafting the text for the fourth time."
+    },
+    {
+      "template": "debra-pink",
+      "role": "end",
+      "cta": "Talk to Debra in DebriefHer"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ],
+  "format": "D4",
+  "format_name": "december-dating",
+  "cover_style": "photo",
+  "end_card": true,
+  "app_mention": true
+}
