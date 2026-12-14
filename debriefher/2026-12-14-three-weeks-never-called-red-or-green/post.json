@@ -1,0 +1,79 @@
+{
+  "brand": "debriefher",
+  "slug": "three-weeks-never-called-red-or-green",
+  "date": "2026-12-14",
+  "theme": "talking-stage",
+  "caption": "three weeks of texting and he's never once called. red flag or green flag? 🚩💚\nno judgment here, i just want to know where you land on each one.\nDebra (she's an AI) is just here to listen. what would you call the last one?",
+  "hashtags": [
+    "#datingadvice",
+    "#redflags",
+    "#datingtips",
+    "#girltalk"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "woman-headwrap-portrait",
+  "photos": [
+    "woman-headwrap-portrait"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "3 weeks of texting and he's never once called. Red flag or green flag? 🚩💚",
+      "background": "woman-headwrap-portrait"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "he sends \"good morning beautiful\" every day but still hasn't asked you out"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "he says he's \"not big on texting\" but posts on his story all day"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "he picked a real plan: Saturday, 7pm, and he booked the table"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "his Hinge profile is still up \"because he forgot to delete it\""
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "he asked how your mom's surgery went, a week later, without a reminder"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "what would you call it? no judgment, i just want to hear where you land"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg"
+  ],
+  "format": "D1",
+  "format_name": "red-flag-or-green-flag",
+  "cover_style": "photo",
+  "end_card": false,
+  "app_mention": false,
+  "cover_hook": "woman-provocative"
+}
