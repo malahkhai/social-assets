@@ -74,5 +74,8 @@
   "format_name": "december-dating",
   "cover_style": "photo",
   "end_card": true,
-  "app_mention": true
+  "app_mention": true,
+  "slot": "13:00",
+  "buffer_post_id": "6b1fcffd276a44646a624351",
+  "scheduled_paris": "2026-12-14T13:00:00+01:00"
 }
