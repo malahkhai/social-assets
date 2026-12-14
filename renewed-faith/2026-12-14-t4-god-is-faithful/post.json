@@ -1,0 +1,40 @@
+{
+  "brand": "renewed-faith",
+  "slug": "t4-god-is-faithful",
+  "date": "2026-12-14",
+  "theme": "declaration",
+  "caption": "God is still faithful. 🤍",
+  "hashtags": [
+    "#Faith",
+    "#Jesus",
+    "#Christian",
+    "#FaithTok",
+    "#PrayerLife"
+  ],
+  "templates": [
+    "rf-serif"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "rf-serif",
+      "title": "God is\nFAITHFUL",
+      "background": "",
+      "bg_dark": true
+    }
+  ],
+  "files": [
+    "slide-01.jpg"
+  ],
+  "format_tag": "T4",
+  "format_template": 4,
+  "format_name": "serif-declaration",
+  "season": null,
+  "brand_mention": false,
+  "winner_id": null,
+  "slot": "13:00",
+  "brief": "v2-2026-12-04",
+  "rendered_at": "2026-12-14T12:28:19",
+  "buffer_text": "God is still faithful. 🤍\n\n#Faith #Jesus #Christian #FaithTok #PrayerLife"
+}
