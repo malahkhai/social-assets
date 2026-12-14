@@ -105,7 +105,8 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 17.17,
-    "size_bytes": 1956806
+    "size_bytes": 1956806,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@dfef3f68cb2be93e1486df6a8c82d3238640227e/debriefher/2026-12-14-is-it-the-apps-or-me-video/video.mp4"
   },
   "music": {
     "id": "holiznacc0-day-dreams",
