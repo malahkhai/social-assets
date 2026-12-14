@@ -1,0 +1,131 @@
+{
+  "type": "video",
+  "format": "D2",
+  "brand": "debriefher",
+  "slug": "is-it-the-apps-or-me-video",
+  "date": "2026-12-14",
+  "caption": "deleted Hinge, redownloaded Hinge at 1am, repeat 🫠 i told Debra (she's an AI who listens with zero judgment) and she didn't tell me to log off or \"just put yourself out there.\" she asked me one question instead.\nwhat would your answer be?",
+  "theme": "dating-app-fatigue",
+  "hashtags": [
+    "#datingadvice",
+    "#girltalk",
+    "#datingtips"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "transitions": [
+    "cut",
+    "cut",
+    "cut",
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "Be honest: are you tired of dating, or just tired of the apps?",
+      "background": "woman-curly-glasses"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "chat": [
+        {
+          "from": "you",
+          "text": "deleted Hinge again. third time since Labor Day"
+        },
+        {
+          "from": "you",
+          "text": "redownloaded it last night at 1am lol"
+        }
+      ],
+      "_chat_pos": 1,
+      "_chat_total": 4,
+      "_chat_style": "pink"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "chat": [
+        {
+          "from": "you",
+          "text": "same \"two truths and a lie\" prompts. same \"so what do you do for fun?\""
+        },
+        {
+          "from": "you",
+          "text": "i can't tell if i'm picky or just numb"
+        }
+      ],
+      "_chat_pos": 2,
+      "_chat_total": 4,
+      "_chat_style": "pink"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "chat": [
+        {
+          "from": "you",
+          "text": "everyone keeps saying \"it'll happen when you stop looking\""
+        },
+        {
+          "from": "you",
+          "text": "is it bad that i'm this over it?"
+        }
+      ],
+      "_chat_pos": 3,
+      "_chat_total": 4,
+      "_chat_style": "pink"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "ai_note": true,
+      "chat": [
+        {
+          "from": "debra",
+          "text": "Being over it isn't a flaw, babe. Months of small talk with strangers is a lot to carry. When you open the app now, what are you actually hoping to feel?"
+        }
+      ],
+      "_chat_pos": 4,
+      "_chat_total": 4,
+      "_chat_style": "pink"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 17.17,
+    "size_bytes": 1956806
+  },
+  "music": {
+    "id": "holiznacc0-day-dreams",
+    "title": "Day Dreams",
+    "artist": "HoliznaCC0",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/holiznacc0/power-pop/day-dreams/"
+  },
+  "photo": "woman-curly-glasses",
+  "photos": [
+    "woman-curly-glasses"
+  ],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "format_name": "debras-verdict",
+  "cover_style": "photo",
+  "end_card": false,
+  "app_mention": false,
+  "cover_hook": "woman-provocative"
+}
