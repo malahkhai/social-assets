@@ -32,7 +32,8 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 10.0,
-    "size_bytes": 3072234
+    "size_bytes": 3072234,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@810e571f582570a2cf275d8f9d39070830a7f62e/renewed-faith/2026-12-15-t1-advent-jesus-came-quietly-video/video.mp4"
   },
   "music": {
     "id": "holiznacc0-into-the-mist-lofi-calm-relaxed",
