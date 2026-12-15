@@ -1,0 +1,90 @@
+{
+  "type": "video",
+  "format": "D4",
+  "brand": "debriefher",
+  "slug": "into-you-or-into-cuffing-season-video",
+  "date": "2026-12-15",
+  "caption": "cuffing season is real and so is the 10:40pm \"it's freezing, come over\" text 🥶 is he into you, or into having someone to text until Valentine's Day? Debra (the AI in DebriefHer) asks the question your group chat won't. what would you answer? 👇",
+  "theme": "cuffing-season",
+  "hashtags": [
+    "#cuffingseason",
+    "#situationship",
+    "#datingadvice",
+    "#girltalk"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "transitions": [
+    "cut",
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "Is he into you, or just into having someone until Valentine's Day?"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "app_screen": "step",
+      "seconds": 6.5,
+      "chat": [
+        {
+          "from": "debra",
+          "text": "When he asks to hang out, does it feel like he's choosing you, or just choosing not to be alone this winter?"
+        },
+        {
+          "from": "you",
+          "text": "he texted \"come over, it's freezing\" at 10:40pm on a Tuesday. sir, i also own a space heater 😭 we've never been to dinner but he DID ask what i'm doing for Christmas so…??"
+        }
+      ],
+      "_chat_pos": 1,
+      "_chat_total": 1,
+      "_chat_style": "app",
+      "ai_note": true
+    },
+    {
+      "template": "debra-pink",
+      "role": "end"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 14.17,
+    "size_bytes": 1116044
+  },
+  "music": {
+    "id": "holiznacc0-happy-dance",
+    "title": "Happy Dance",
+    "artist": "HoliznaCC0",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/holiznacc0/power-pop/happy-dance-2/"
+  },
+  "photo": "",
+  "photos": [],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 3,
+  "chat_style": "app",
+  "screens": [
+    "step"
+  ],
+  "format_name": "december-dating",
+  "cover_style": "pink",
+  "end_card": true,
+  "app_mention": true,
+  "cover_hook": "text-hook"
+}
