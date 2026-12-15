@@ -1,0 +1,50 @@
+{
+  "brand": "renewed-faith",
+  "slug": "g3-day-6-praying-for-you",
+  "date": "2026-12-15",
+  "theme": "series-until-2027",
+  "caption": "Day 6 of praying for you until 2027. 🙏",
+  "hashtags": [
+    "#Faith",
+    "#PrayerLife",
+    "#Jesus",
+    "#Christian",
+    "#FaithTok"
+  ],
+  "templates": [
+    "rf-line",
+    "rf-prayer"
+  ],
+  "photo": "quiet-pew-light",
+  "photos": [
+    "quiet-pew-light"
+  ],
+  "slides": [
+    {
+      "template": "rf-line",
+      "title": "Day 6 of praying for you until 2027 🙏",
+      "background": "quiet-pew-light"
+    },
+    {
+      "template": "rf-prayer",
+      "title": "Lord, I pray for the one\nwho has stopped praying.\nDraw them back\nwith Your kindness.\nAmen.",
+      "background": "quiet-pew-light"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg"
+  ],
+  "format_tag": "G3",
+  "format_template": null,
+  "format_name": "series-praying-for-you",
+  "season": null,
+  "series_day": 6,
+  "prayer_id": "p06",
+  "brand_mention": false,
+  "winner_id": null,
+  "slot": "18:30",
+  "brief": "v2-2026-12-04",
+  "rendered_at": "2026-12-15T17:50:40",
+  "buffer_text": "Day 6 of praying for you until 2027. 🙏\n\n#Faith #PrayerLife #Jesus #Christian #FaithTok"
+}
