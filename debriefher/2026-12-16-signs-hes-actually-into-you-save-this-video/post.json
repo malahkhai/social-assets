@@ -1,0 +1,76 @@
+{
+  "type": "video",
+  "format": "D3",
+  "brand": "debriefher",
+  "slug": "signs-hes-actually-into-you-save-this-video",
+  "date": "2026-12-16",
+  "caption": "save this for the next time you're reading his texts like a detective at 1am 🔍 which one does your guy actually do? if you can't tell what you're feeling yet, Debra (she's an AI) will hear the whole story with zero judgment 💗",
+  "theme": "signs-hes-actually-into-you",
+  "hashtags": [
+    "#datingadvice",
+    "#greenflags",
+    "#dating",
+    "#girltalk"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink"
+  ],
+  "transitions": [
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "Signs he's actually into you, not just bored (save this)"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "He's into you if…",
+      "items": [
+        "He remembers the tiny stuff, like your sister's name or your coffee order",
+        "He makes real plans: day, time, place. Not \"we should hang sometime\"",
+        "He texts first, and not only after 11pm",
+        "He asks follow-up questions instead of waiting for his turn to talk",
+        "You leave the date feeling calm, not confused"
+      ]
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 9.0,
+    "size_bytes": 750092
+  },
+  "music": {
+    "id": "holiznacc0-bubbles-lofi-bright-relaxed",
+    "title": "Bubbles ( Lofi , Bright , Relaxed )",
+    "artist": "HoliznaCC0",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/bubbles-lofi-bright-relaxed/"
+  },
+  "photo": "",
+  "photos": [],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 2,
+  "chat_style": "app",
+  "screens": [
+    "list"
+  ],
+  "format_name": "save-this-list",
+  "cover_style": "pink",
+  "end_card": false,
+  "app_mention": false,
+  "cover_hook": "text-hook"
+}
