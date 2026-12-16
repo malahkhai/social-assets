@@ -1,0 +1,48 @@
+{
+  "brand": "renewed-faith",
+  "slug": "t2-lord-i-bring-you-everything-ive-been-carrying",
+  "date": "2026-12-16",
+  "theme": "surrender-prayer",
+  "caption": "Whatever you've been carrying into this week, you don't have to hold it alone. Take a quiet moment and pray this. 🤍",
+  "hashtags": [
+    "#Faith",
+    "#PrayerLife",
+    "#Jesus",
+    "#Christian",
+    "#FaithTok"
+  ],
+  "templates": [
+    "rf-line",
+    "rf-prayer"
+  ],
+  "photo": "pew-window-light",
+  "photos": [
+    "pew-window-light"
+  ],
+  "slides": [
+    {
+      "template": "rf-line",
+      "title": "Lord, I bring You everything I've been carrying. 🤍",
+      "background": "pew-window-light"
+    },
+    {
+      "template": "rf-prayer",
+      "title": "Jesus,\nI lay down the worries\nI've held onto all week.\nMeet me in this quiet moment\nand steady my heart.\nAmen.",
+      "background": "pew-window-light"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg"
+  ],
+  "format_tag": "T2",
+  "format_template": 2,
+  "format_name": "thirty-seconds-with-god",
+  "season": null,
+  "brand_mention": false,
+  "winner_id": null,
+  "slot": "13:00",
+  "brief": "v2-2026-12-04",
+  "rendered_at": "2026-12-16T12:35:37",
+  "buffer_text": "Whatever you've been carrying into this week, you don't have to hold it alone. Take a quiet moment and pray this. 🤍\n\n#Faith #PrayerLife #Jesus #Christian #FaithTok"
+}
