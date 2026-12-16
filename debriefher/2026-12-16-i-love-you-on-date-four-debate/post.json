@@ -1,0 +1,71 @@
+{
+  "brand": "debriefher",
+  "slug": "i-love-you-on-date-four-debate",
+  "date": "2026-12-16",
+  "theme": "moving-too-fast",
+  "caption": "he said \"i love you\" on date four 🫣 romantic, or way too fast? are you team \"when you know, you know\" or team \"sir, we've had three dinners\"? pick a side and tell us why in the comments 👇 (Debra is an AI. she listens, she doesn't pick sides)",
+  "hashtags": [
+    "#datingdebate",
+    "#dating",
+    "#girltalk",
+    "#redflags",
+    "#relationships"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "woman-beaded-headpiece",
+  "photos": [
+    "woman-beaded-headpiece"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "He said \"I love you\" on date four. Romantic, or run?",
+      "background": "woman-beaded-headpiece"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "app_screen": "verdict",
+      "chat_step": [
+        7,
+        7
+      ],
+      "chat": [
+        {
+          "from": "debra",
+          "text": "Date four and he said the L word. What did you feel before your brain caught up?"
+        },
+        {
+          "from": "you",
+          "text": "I said \"aww\" like he'd shown me a puppy. Then I called my group chat from the Target parking lot 😭"
+        },
+        {
+          "from": "debra",
+          "text": "Both of those reactions are allowed. There's no right speed, just the one that feels good to you. 💜"
+        }
+      ],
+      "tip": "Fast or slow, your pace counts.",
+      "ai_note": true
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 2,
+  "chat_style": "app",
+  "screens": [
+    "verdict"
+  ],
+  "format": "D5",
+  "format_name": "debate-comment-bait",
+  "cover_style": "photo",
+  "end_card": false,
+  "app_mention": false,
+  "cover_hook": "woman-provocative"
+}
