@@ -1,0 +1,63 @@
+{
+  "type": "video",
+  "format": "video",
+  "brand": "renewed-faith",
+  "slug": "t1-advent-make-room-savior-on-his-way-video",
+  "date": "2026-12-17",
+  "caption": "Advent is a season of making room for Jesus. 🕯️",
+  "theme": "advent-make-room",
+  "hashtags": [
+    "#Faith",
+    "#PrayerLife",
+    "#Jesus",
+    "#Christian",
+    "#FaithTok"
+  ],
+  "templates": [
+    "rf-line"
+  ],
+  "transitions": [],
+  "slides": [
+    {
+      "template": "rf-line",
+      "title": "Make room in your heart. The Savior is on His way.",
+      "background": "wooden-church-aisle"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 10.0,
+    "size_bytes": 2480796
+  },
+  "music": {
+    "id": "pabloperez-beyond-piano-edit",
+    "title": "Beyond (Piano Edit)",
+    "artist": "Pablo Perez",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/pablo-perez/single/beyond-piano-edit/"
+  },
+  "photo": "wooden-church-aisle",
+  "photos": [
+    "wooden-church-aisle"
+  ],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "format_tag": "T1",
+  "format_template": 1,
+  "format_name": "keep-going-line",
+  "season": "advent",
+  "brand_mention": false,
+  "winner_id": null,
+  "slot": "20:00",
+  "brief": "v2-2026-12-04",
+  "rendered_at": "2026-12-17T19:30:17",
+  "buffer_text": "Advent is a season of making room for Jesus. 🕯️\n\n#Faith #PrayerLife #Jesus #Christian #FaithTok"
+}
