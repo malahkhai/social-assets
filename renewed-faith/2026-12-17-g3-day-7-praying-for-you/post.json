@@ -1,0 +1,50 @@
+{
+  "brand": "renewed-faith",
+  "slug": "g3-day-7-praying-for-you",
+  "date": "2026-12-17",
+  "theme": "series-until-2027",
+  "caption": "Day 7 of praying for you until 2027. 🙏",
+  "hashtags": [
+    "#Faith",
+    "#PrayerLife",
+    "#Jesus",
+    "#Christian",
+    "#FaithTok"
+  ],
+  "templates": [
+    "rf-line",
+    "rf-prayer"
+  ],
+  "photo": "night-sky",
+  "photos": [
+    "night-sky"
+  ],
+  "slides": [
+    {
+      "template": "rf-line",
+      "title": "Day 7 of praying for you until 2027 🙏",
+      "background": "night-sky"
+    },
+    {
+      "template": "rf-prayer",
+      "title": "God, for the one\nwho feels far from You tonight:\nyou are nearer than they think.\nAmen.",
+      "background": "night-sky"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg"
+  ],
+  "format_tag": "G3",
+  "format_template": null,
+  "format_name": "series-praying-for-you",
+  "season": null,
+  "series_day": 7,
+  "prayer_id": "p07",
+  "brand_mention": false,
+  "winner_id": null,
+  "slot": "18:30",
+  "brief": "v2-2026-12-04",
+  "rendered_at": "2026-12-17T17:48:27",
+  "buffer_text": "Day 7 of praying for you until 2027. 🙏\n\n#Faith #PrayerLife #Jesus #Christian #FaithTok"
+}
