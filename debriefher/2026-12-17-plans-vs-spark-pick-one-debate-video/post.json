@@ -67,7 +67,8 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 10.67,
-    "size_bytes": 1892348
+    "size_bytes": 1892348,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@94064b7ff46392fd0d6453ce1931b5bd87844d2a/debriefher/2026-12-17-plans-vs-spark-pick-one-debate-video/video.mp4"
   },
   "music": {
     "id": "holiznacc0-love-love-love",
