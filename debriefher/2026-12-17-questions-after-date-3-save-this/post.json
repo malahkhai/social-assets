@@ -58,5 +58,6 @@
   "cover_style": "pink",
   "end_card": true,
   "app_mention": true,
-  "cover_hook": "text-hook"
+  "cover_hook": "text-hook",
+  "slot": "18:30"
 }
