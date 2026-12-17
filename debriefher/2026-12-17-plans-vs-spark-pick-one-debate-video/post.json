@@ -1,0 +1,99 @@
+{
+  "type": "video",
+  "format": "D5",
+  "brand": "debriefher",
+  "slug": "plans-vs-spark-pick-one-debate-video",
+  "date": "2026-12-17",
+  "caption": "Jake plans every date and remembers my oat milk order. Tyler texts \"wyd\" at 9:40pm and I laugh till my face hurts 😭 who are you picking and why? tell us in the comments, and tag the girlie who's dating two guys right now 👇 (Debra is an AI. she listens with zero judgment and doesn't pick sides 💜)",
+  "theme": "pick-one-dilemma",
+  "hashtags": [
+    "#datingdebate",
+    "#dating",
+    "#girltalk",
+    "#datingadvice"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink"
+  ],
+  "transitions": [
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "Jake plans every date, zero spark. Tyler never plans, but I laugh till I cry. Who wins?",
+      "background": "woman-bob-thinking"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "app_screen": "thread",
+      "chat_step": [
+        3,
+        7
+      ],
+      "seconds": 7,
+      "chat": [
+        {
+          "from": "debra",
+          "text": "Two guys, zero judgment. 💜 When you picture Friday night, whose text are you hoping lights up your phone?"
+        },
+        {
+          "from": "you",
+          "text": "Tyler's. Which is so annoying, because Tyler's idea of a plan is \"wyd\" at 9:40pm 😭"
+        },
+        {
+          "from": "debra",
+          "text": "Noted! And with Jake, is it \"no spark yet\" or \"no spark, period\"?"
+        },
+        {
+          "from": "you",
+          "text": "He booked the table, remembered my oat milk, and I still checked my phone under it. So... period?"
+        }
+      ],
+      "_chat_pos": 1,
+      "_chat_total": 1,
+      "_chat_style": "app",
+      "ai_note": true
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 10.67,
+    "size_bytes": 1892348
+  },
+  "music": {
+    "id": "holiznacc0-love-love-love",
+    "title": "Love Love Love",
+    "artist": "HoliznaCC0",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/holiznacc0/power-pop/love-love-love/"
+  },
+  "photo": "woman-bob-thinking",
+  "photos": [
+    "woman-bob-thinking"
+  ],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 2,
+  "chat_style": "app",
+  "screens": [
+    "thread"
+  ],
+  "format_name": "debate-comment-bait",
+  "cover_style": "photo",
+  "end_card": false,
+  "app_mention": false,
+  "cover_hook": "woman-provocative"
+}
