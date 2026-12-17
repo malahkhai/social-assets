@@ -32,7 +32,8 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 10.0,
-    "size_bytes": 2480796
+    "size_bytes": 2480796,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@350afa7aca7fb0b5781df0a8f1e572908f5c5e39/renewed-faith/2026-12-17-t1-advent-make-room-savior-on-his-way-video/video.mp4"
   },
   "music": {
     "id": "pabloperez-beyond-piano-edit",
