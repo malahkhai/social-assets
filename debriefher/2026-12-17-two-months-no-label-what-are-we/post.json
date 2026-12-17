@@ -1,0 +1,58 @@
+{
+  "brand": "debriefher",
+  "slug": "two-months-no-label-what-are-we",
+  "date": "2026-12-17",
+  "theme": "what-are-we-timing",
+  "caption": "two months of tacos, Target runs and \"good morning beautiful\" texts... and still zero label 🫠 is it too soon to ask \"what are we,\" or are we overdue? when did you ask (or are you still waiting)? tell me in the comments 👇 (Debra is an AI. she listens to the whole saga with zero judgment and helps you figure out what YOU want first 💗)",
+  "hashtags": [
+    "#whatarewe",
+    "#datingadvice",
+    "#dating",
+    "#girltalk"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "woman-blonde-pink",
+  "photos": [
+    "woman-blonde-pink"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "Two months of dates, zero labels. Is it time to ask \"what are we\"?",
+      "background": "woman-blonde-pink"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "app_screen": "home",
+      "chat": [
+        {
+          "from": "you",
+          "text": "Update a situation"
+        }
+      ],
+      "tip": "Before you ask him, ask yourself: what do YOU want this to be?",
+      "ai_note": true
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 2,
+  "chat_style": "app",
+  "screens": [
+    "home"
+  ],
+  "format": "D2",
+  "format_name": "debras-verdict",
+  "cover_style": "photo",
+  "end_card": false,
+  "app_mention": false,
+  "cover_hook": "woman-provocative"
+}
