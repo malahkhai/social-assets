@@ -55,5 +55,7 @@
   "end_card": false,
   "app_mention": false,
   "cover_hook": "woman-provocative",
-  "slot": "13:00"
+  "slot": "13:00",
+  "buffer_post_id": "6b23c4d86c3e598857374150",
+  "buffer_due_at": "2026-12-17T13:00:00+01:00"
 }
