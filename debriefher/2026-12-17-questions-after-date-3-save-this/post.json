@@ -1,0 +1,62 @@
+{
+  "brand": "debriefher",
+  "slug": "questions-after-date-3-save-this",
+  "date": "2026-12-17",
+  "theme": "questions-after-date-3",
+  "caption": "save this for the Uber ride home after date 3 📌 date 3 is when the butterflies start talking louder than your gut, so check in with you before you check in with him. no wrong answers, just honest ones. if you'd rather not get the group chat's opinions yet, Debra in DebriefHer is an AI who listens with zero judgment and helps you get clear on what you actually feel. which question hits hardest?",
+  "hashtags": [
+    "#datingadvice",
+    "#dating",
+    "#girltalk",
+    "#datingtips"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "Ask yourself these after date 3, before you ask him anything (save this)"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "After date 3, check in with you",
+      "items": [
+        "Do I feel calmer or more anxious after I see him?",
+        "Does he ask about my life, or just wait for his turn?",
+        "Am I into him, or into not being single in December?",
+        "Have I been fully me, or the 'super chill' version?",
+        "Do plans just happen, or am I always texting first?",
+        "If my best friend dated him, would I be happy for her?"
+      ]
+    },
+    {
+      "template": "debra-pink",
+      "role": "end",
+      "cta": "Talk to Debra in DebriefHer"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 3,
+  "chat_style": "app",
+  "screens": [
+    "list"
+  ],
+  "format": "D3",
+  "format_name": "save-this-list",
+  "cover_style": "pink",
+  "end_card": true,
+  "app_mention": true,
+  "cover_hook": "text-hook"
+}
