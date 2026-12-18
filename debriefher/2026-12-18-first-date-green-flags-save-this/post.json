@@ -1,0 +1,55 @@
+{
+  "brand": "debriefher",
+  "slug": "first-date-green-flags-save-this",
+  "date": "2026-12-18",
+  "theme": "green-flags-first-date",
+  "caption": "save this for your next first date 📌 butterflies are cute, but they're not data. the quiet stuff is: how he treats the server, whether he actually listens, and if you walk out feeling like YOU. which one has a guy actually done for you? 👇 and if you want to replay the date with someone who won't judge (or screenshot it to the group chat), Debra is an AI who listens and helps you figure out how you really felt 💗",
+  "hashtags": [
+    "#firstdate",
+    "#greenflags",
+    "#datingadvice",
+    "#girltalk"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "6 quiet green flags on a first date that matter more than butterflies (save this)"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "First-date green flags",
+      "items": [
+        "He asks a follow-up question, not just \"haha nice\"",
+        "He picked the spot and checked it works for you",
+        "His phone stays face down the whole time",
+        "He's sweet to the server, even when the order's wrong",
+        "You laugh without thinking about how you look",
+        "He texts \"home safe?\" before your shoes are even off"
+      ]
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 2,
+  "chat_style": "app",
+  "screens": [
+    "list"
+  ],
+  "format": "D3",
+  "format_name": "save-this-list",
+  "cover_style": "pink",
+  "end_card": false,
+  "app_mention": false,
+  "cover_hook": "text-hook"
+}
