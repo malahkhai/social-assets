@@ -1,0 +1,61 @@
+{
+  "brand": "debriefher",
+  "slug": "replaying-the-date-true-crime",
+  "date": "2026-12-18",
+  "theme": "replaying-the-date",
+  "caption": "be honest, how many times have you replayed the date in your head on the drive home? 🙋‍♀️ we analyze his every word like a true crime podcast and forget the one question that matters: how did YOU feel? relaxed, giggly, like yourself... or performing? tell me the moment you keep rewinding 👇 (Debra is an AI who listens to the whole replay with zero judgment and helps you get clear on what you actually felt 💗)",
+  "hashtags": [
+    "#datingadvice",
+    "#dating",
+    "#girltalk",
+    "#datingtips"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "woman-burgundy-woods",
+  "photos": [
+    "woman-burgundy-woods"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "Replaying our date like it's a true crime podcast. Did he like me, or did I?",
+      "background": "woman-burgundy-woods"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "app_screen": "step",
+      "chat": [
+        {
+          "from": "debra",
+          "text": "Pause the replay for a sec. Forget what he thought. How did YOU feel sitting across from him?"
+        },
+        {
+          "from": "you",
+          "text": "ok honestly? I snort-laughed into my margarita and he just laughed too. I wasn't doing my 'chill girl' voice once. but then he said 'this was fun' and I've been decoding 'fun' for 3 days 😭"
+        }
+      ],
+      "ai_note": true
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 2,
+  "chat_style": "app",
+  "screens": [
+    "step"
+  ],
+  "format": "D4",
+  "format_name": "december-dating",
+  "cover_style": "photo",
+  "end_card": false,
+  "app_mention": false,
+  "cover_hook": "woman-provocative"
+}
