@@ -1,0 +1,78 @@
+{
+  "type": "video",
+  "format": "D3",
+  "brand": "debriefher",
+  "slug": "slow-fade-signs-save-this-video",
+  "date": "2026-12-18",
+  "caption": "save this for the next time your gut gets loud 📌 the slow fade never announces itself. it's the \"we should hang soon\" with no actual date, and the stories he watches while your text sits on delivered. which one is he doing right now? 👇 and if you'd rather figure out what it means without the group chat weighing in, Debra is an AI who listens with zero judgment and helps you get clear on what you actually want 💗",
+  "theme": "slow-fade-current",
+  "hashtags": [
+    "#datingadvice",
+    "#situationship",
+    "#girltalk",
+    "#datingtips"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink"
+  ],
+  "transitions": [
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "seconds": 4,
+      "title": "5 quiet signs the guy you're seeing is slowly fading (save this before you overthink)"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "seconds": 8,
+      "title": "Slow-fade signs",
+      "items": [
+        "Real plans turned into \"we should hang soon\"",
+        "His paragraphs shrank to \"lol\" and \"haha true\"",
+        "He watches your stories but skips your texts",
+        "You're always the one asking \"when are you free?\"",
+        "The canceled date never got rescheduled"
+      ]
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 11.67,
+    "size_bytes": 887476
+  },
+  "music": {
+    "id": "holiznacc0-tranquil-mindscape-lofi-happy-reflection",
+    "title": "Tranquil Mindscape ( Lofi , Happy , Reflection )",
+    "artist": "HoliznaCC0",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/tranquil-mindscape-lofi-happy-reflection/"
+  },
+  "photo": "",
+  "photos": [],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 2,
+  "chat_style": "app",
+  "screens": [
+    "list"
+  ],
+  "format_name": "save-this-list",
+  "cover_style": "pink",
+  "end_card": false,
+  "app_mention": false,
+  "cover_hook": "text-hook"
+}
