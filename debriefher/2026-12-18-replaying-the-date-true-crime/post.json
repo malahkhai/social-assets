@@ -57,5 +57,8 @@
   "cover_style": "photo",
   "end_card": false,
   "app_mention": false,
-  "cover_hook": "woman-provocative"
+  "cover_hook": "woman-provocative",
+  "slot": "18:30",
+  "buffer_post_id": "6b2563c2b0080467bdb8f51b",
+  "buffer_due_at": "2026-12-18T18:30:00+01:00"
 }
