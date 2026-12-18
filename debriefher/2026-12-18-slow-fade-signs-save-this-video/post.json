@@ -48,7 +48,8 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 11.67,
-    "size_bytes": 887476
+    "size_bytes": 887476,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@4be61f5fd2ee8529a64e19b627f570b21d2a0884/debriefher/2026-12-18-slow-fade-signs-save-this-video/video.mp4"
   },
   "music": {
     "id": "holiznacc0-tranquil-mindscape-lofi-happy-reflection",
