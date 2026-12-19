@@ -1,0 +1,82 @@
+{
+  "type": "video",
+  "format": "D3",
+  "brand": "debriefher",
+  "slug": "signs-hes-actually-into-you-save-this-video",
+  "date": "2026-12-19",
+  "caption": "save this for the next time you're decoding his texts at 1am 📌 real interest is honestly kind of boring: a plan with an actual day and time, a text that isn't just \"wyd\" at 11pm, and remembering the thing you mentioned once. how many is your guy hitting? drop your number 👇 and if you'd rather talk it through without the group chat's opinions, Debra is an AI who listens with zero judgment and helps you get clear on how YOU feel 💗",
+  "theme": "signs-hes-actually-into-you",
+  "hashtags": [
+    "#datingadvice",
+    "#datingtips",
+    "#girltalk",
+    "#talkingstage"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink"
+  ],
+  "transitions": [
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "seconds": 4,
+      "title": "6 signs he's actually into you, not just bored on a Tuesday (save this)",
+      "background": "woman-covering-face"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "seconds": 8,
+      "title": "He's actually into you",
+      "items": [
+        "He makes plans with a real day and time",
+        "He remembers the tiny thing you said once",
+        "He texts first, and not only after 11pm",
+        "He asks questions and listens to the answers",
+        "You never have to guess if he's showing up",
+        "You feel calm around him, not on edge"
+      ]
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 11.67,
+    "size_bytes": 1351597
+  },
+  "music": {
+    "id": "holiznacc0-day-dreams",
+    "title": "Day Dreams",
+    "artist": "HoliznaCC0",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/holiznacc0/power-pop/day-dreams/"
+  },
+  "photo": "woman-covering-face",
+  "photos": [
+    "woman-covering-face"
+  ],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 2,
+  "chat_style": "app",
+  "screens": [
+    "list"
+  ],
+  "format_name": "save-this-list",
+  "cover_style": "photo",
+  "end_card": false,
+  "app_mention": false,
+  "cover_hook": "woman-provocative"
+}
