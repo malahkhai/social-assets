@@ -1,0 +1,59 @@
+{
+  "brand": "debriefher",
+  "slug": "planned-the-date-talked-crypto-flag",
+  "date": "2026-12-19",
+  "theme": "kind-attentive",
+  "caption": "he booked the table, opened the door, paid the check... and spent two hours explaining Bitcoin without asking you one single question 🫠 green flag for the effort, or red flag for the listening? tell me your verdict below 👇 and if you just need to talk the date through without anyone judging, Debra is an AI who listens and helps you figure out how you actually felt 💗",
+  "hashtags": [
+    "#dating",
+    "#redflags",
+    "#greenflags",
+    "#datingadvice",
+    "#girltalk"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "He planned the whole date, then talked about crypto for 2 hours. Green flag or red flag?"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "app_screen": "score",
+      "chat": [
+        {
+          "from": "debra",
+          "text": "He picked the spot, made the reservation, then walked you through his \"portfolio\" until dessert. 😅 Did you feel listened to tonight?"
+        }
+      ],
+      "score": {
+        "value": 4,
+        "selected": "Not Sure"
+      },
+      "ai_note": true
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 2,
+  "chat_style": "app",
+  "screens": [
+    "score"
+  ],
+  "format": "D1",
+  "format_name": "red-flag-or-green-flag",
+  "cover_style": "pink",
+  "end_card": false,
+  "app_mention": false,
+  "cover_hook": "text-hook"
+}
