@@ -1,0 +1,50 @@
+{
+  "brand": "renewed-faith",
+  "slug": "g3-day-8-praying-for-you",
+  "date": "2026-12-19",
+  "theme": "series-until-2027",
+  "caption": "Day 8 of praying for you until 2027. 🙏",
+  "hashtags": [
+    "#Faith",
+    "#PrayerLife",
+    "#Jesus",
+    "#Christian",
+    "#FaithTok"
+  ],
+  "templates": [
+    "rf-line",
+    "rf-prayer"
+  ],
+  "photo": "cross-sunset-silhouette",
+  "photos": [
+    "cross-sunset-silhouette"
+  ],
+  "slides": [
+    {
+      "template": "rf-line",
+      "title": "Day 8 of praying for you until 2027 🙏",
+      "background": "cross-sunset-silhouette"
+    },
+    {
+      "template": "rf-prayer",
+      "title": "Father, I pray for the one\nwho is missing someone this season.\nComfort them in a way\nonly You can.\nAmen.",
+      "background": "cross-sunset-silhouette"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg"
+  ],
+  "format_tag": "G3",
+  "format_template": null,
+  "format_name": "series-praying-for-you",
+  "season": null,
+  "series_day": 8,
+  "prayer_id": "p08",
+  "brand_mention": false,
+  "winner_id": null,
+  "slot": "18:30",
+  "brief": "v2-2026-12-04",
+  "rendered_at": "2026-12-19T17:44:46",
+  "buffer_text": "Day 8 of praying for you until 2027. 🙏\n\n#Faith #PrayerLife #Jesus #Christian #FaithTok"
+}
