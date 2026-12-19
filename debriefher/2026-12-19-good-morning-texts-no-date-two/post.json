@@ -1,0 +1,72 @@
+{
+  "brand": "debriefher",
+  "slug": "good-morning-texts-no-date-two",
+  "date": "2026-12-19",
+  "theme": "mixed-signals-current",
+  "caption": "good morning texts every single day... but date two is still \"we should totally grab dinner sometime\" 🫠 slow burn, or just keeping you on standby? what would you do: wait, ask him, or plan it yourself? tell me below 👇 Debra (the AI in DebriefHer) listens with zero judgment and helps you figure out what YOU actually want 💗",
+  "hashtags": [
+    "#mixedsignals",
+    "#datingadvice",
+    "#situationship",
+    "#girltalk"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "woman-cafe-laugh",
+  "photos": [
+    "woman-cafe-laugh"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "He texts \"good morning gorgeous\" every day but can't plan date two. Mixed signals?",
+      "background": "woman-cafe-laugh"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "app_screen": "verdict",
+      "chat_step": [
+        7,
+        7
+      ],
+      "chat": [
+        {
+          "from": "debra",
+          "text": "So: a 7:02am \"good morning gorgeous\" daily, story likes in 30 seconds, \"we should totally grab dinner\" pending since Thanksgiving, and you've planned the outfit twice. 😭"
+        },
+        {
+          "from": "debra",
+          "text": "You're allowed to want plans, not just pings. How do YOU feel when date two stays \"sometime\"? 💗"
+        }
+      ],
+      "tip": "Sweet texts are nice. Plans are the answer.",
+      "ai_note": true
+    },
+    {
+      "template": "debra-pink",
+      "role": "end"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 3,
+  "chat_style": "app",
+  "screens": [
+    "verdict"
+  ],
+  "format": "D2",
+  "format_name": "debras-verdict",
+  "cover_style": "photo",
+  "end_card": true,
+  "app_mention": true,
+  "cover_hook": "woman-provocative"
+}
