@@ -1,0 +1,81 @@
+{
+  "brand": "debriefher",
+  "slug": "calm-on-the-date-green-flag-or-no-spark-debate",
+  "date": "2026-12-20",
+  "theme": "how-you-felt-on-the-date",
+  "caption": "date two with him: zero nerves, zero overthinking, I laughed at his terrible parallel parking and slept like a baby after 😌 is that the green flag everyone talks about, or is calm just code for no spark? pick a side in the comments and tag the girlie who only falls for chaos 👇 (Debra is an AI who listens without judgment while you figure out how you actually felt)",
+  "hashtags": [
+    "#datingdebate",
+    "#dating",
+    "#girltalk",
+    "#firstdate",
+    "#datingadvice"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "You felt totally calm on the date with him. Green flag, or zero spark?"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "app_screen": "poll",
+      "chat_step": [
+        5,
+        7
+      ],
+      "chat": [
+        {
+          "from": "debra",
+          "text": "So: no nervous sweating, no 2am replay, just tacos and laughing at his terrible parallel parking. 🚗"
+        },
+        {
+          "from": "debra",
+          "text": "No wrong answers here. Calm on a date feels like…"
+        }
+      ],
+      "sides": [
+        {
+          "label": "Green flag",
+          "emoji": "💚",
+          "sub": "calm is the point"
+        },
+        {
+          "label": "No spark",
+          "emoji": "😐",
+          "sub": "where are the butterflies?"
+        },
+        {
+          "label": "Too soon",
+          "emoji": "🤔",
+          "sub": "ask me after date 3"
+        }
+      ],
+      "button": "Comment your side",
+      "ai_note": true
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 2,
+  "chat_style": "app",
+  "screens": [
+    "poll"
+  ],
+  "format": "D5",
+  "format_name": "debate-comment-bait",
+  "cover_style": "pink",
+  "end_card": false,
+  "app_mention": false,
+  "cover_hook": "text-hook"
+}
