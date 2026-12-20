@@ -72,7 +72,8 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 13.67,
-    "size_bytes": 1136306
+    "size_bytes": 1136306,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@6441a6223415d344c06c69d825a8539417c35981/debriefher/2026-12-20-what-are-we-timing-clarity-video/video.mp4"
   },
   "music": {
     "id": "holiznacc0-happy-dance",
