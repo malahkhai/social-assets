@@ -1,0 +1,91 @@
+{
+  "brand": "renewed-faith",
+  "slug": "g4-read-the-bible-in-2027-without-quitting",
+  "date": "2026-12-20",
+  "theme": "new-year-plan",
+  "caption": "A simple plan for the new year. 📖",
+  "hashtags": [
+    "#Faith",
+    "#PrayerLife",
+    "#Jesus",
+    "#Christian",
+    "#FaithTok"
+  ],
+  "templates": [
+    "rf-line",
+    "rf-tip",
+    "rf-tip",
+    "rf-tip",
+    "rf-tip",
+    "rf-tip"
+  ],
+  "photo": "man-with-open-bible",
+  "photos": [
+    "man-with-open-bible"
+  ],
+  "slides": [
+    {
+      "template": "rf-line",
+      "title": "Read the Bible in 2027 without quitting 📖",
+      "background": "man-with-open-bible"
+    },
+    {
+      "template": "rf-tip",
+      "number": 1,
+      "title": "Begin in the Gospel of John.",
+      "sub": "Meet Jesus first.",
+      "number_total": 5,
+      "background": "man-with-open-bible"
+    },
+    {
+      "template": "rf-tip",
+      "number": 2,
+      "title": "One chapter a day.",
+      "sub": "Ten minutes is plenty.",
+      "number_total": 5,
+      "background": "man-with-open-bible"
+    },
+    {
+      "template": "rf-tip",
+      "number": 3,
+      "title": "Read a Psalm on Sundays.",
+      "sub": "Let it become your prayer.",
+      "number_total": 5,
+      "background": "man-with-open-bible"
+    },
+    {
+      "template": "rf-tip",
+      "number": 4,
+      "title": "Missed a day? Start with today.",
+      "sub": "Grace, not guilt.",
+      "number_total": 5,
+      "background": "man-with-open-bible"
+    },
+    {
+      "template": "rf-tip",
+      "number": 5,
+      "title": "Pray before you read.",
+      "sub": "Ask Him to show you one thing.",
+      "number_total": 5,
+      "background": "man-with-open-bible"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg"
+  ],
+  "format_tag": "G4",
+  "format_template": null,
+  "format_name": "new-year-bible-plan",
+  "season": null,
+  "brand_mention": false,
+  "winner_id": null,
+  "slot": "18:30",
+  "brief": "v2-2026-12-04",
+  "rendered_at": "2026-12-20T17:53:33",
+  "buffer_text": "A simple plan for the new year. 📖\n\n#Faith #PrayerLife #Jesus #Christian #FaithTok"
+}
