@@ -1,0 +1,58 @@
+{
+  "brand": "debriefher",
+  "slug": "chemistry-or-trying-hard-save-this",
+  "date": "2026-12-20",
+  "theme": "chemistry-check",
+  "caption": "chemistry with him, or are you just trying really, really hard to feel it? 🫠 📌 save this for the drive home after your next date. if half of these are a no, that's not a verdict, it's information. want to talk through how it actually felt? Debra is an AI who listens with zero judgment and helps you get clarity on the guy you're seeing. which one hit a little too close? 👇",
+  "hashtags": [
+    "#dating",
+    "#datingadvice",
+    "#chemistry",
+    "#girltalk",
+    "#situationship"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "woman-flower-in-hair",
+  "photos": [
+    "woman-flower-in-hair"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "Is it chemistry with him, or are you just trying really hard to feel it? (save this)",
+      "background": "woman-flower-in-hair"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "Real chemistry check",
+      "items": [
+        "Conversation flows. You forgot your phone existed",
+        "You laugh because he's funny, not to be polite",
+        "Quiet moments feel cozy, not like a job interview",
+        "You're not drafting texts to him in your Notes app",
+        "You want date 4 for him, not for the group chat recap"
+      ]
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 2,
+  "chat_style": "app",
+  "screens": [
+    "list"
+  ],
+  "format": "D3",
+  "format_name": "save-this-list",
+  "cover_style": "photo",
+  "end_card": false,
+  "app_mention": false,
+  "cover_hook": "woman-provocative"
+}
