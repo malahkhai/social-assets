@@ -1,0 +1,40 @@
+{
+  "brand": "renewed-faith",
+  "slug": "t4-still-faithful-t4",
+  "date": "2026-12-20",
+  "theme": "",
+  "caption": "He has not changed. 🤍",
+  "hashtags": [
+    "#Faith",
+    "#PrayerLife",
+    "#Jesus",
+    "#Christian",
+    "#FaithTok"
+  ],
+  "templates": [
+    "rf-serif"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "rf-serif",
+      "title": "God is still\nFAITHFUL",
+      "background": "",
+      "bg_dark": true
+    }
+  ],
+  "files": [
+    "slide-01.jpg"
+  ],
+  "format_tag": "T4",
+  "format_template": 4,
+  "format_name": "serif-declaration",
+  "season": null,
+  "brand_mention": false,
+  "winner_id": null,
+  "slot": "13:00",
+  "brief": "v2-2026-12-04",
+  "rendered_at": "2026-12-20T12:31:10",
+  "buffer_text": "He has not changed. 🤍\n\n#Faith #PrayerLife #Jesus #Christian #FaithTok"
+}
