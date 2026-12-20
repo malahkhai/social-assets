@@ -1,0 +1,102 @@
+{
+  "type": "video",
+  "format": "D4",
+  "brand": "debriefher",
+  "slug": "what-are-we-timing-clarity-video",
+  "date": "2026-12-20",
+  "caption": "six weeks of dates, he met your roommate, still zero label 🫠 is it too soon to ask \"what are we,\" or are you overdue? tell us your rule in the comments 👇 if you want to figure out what YOU actually want first, Debra is an AI in the DebriefHer app who listens with zero judgment and helps you get clarity on the guy you're seeing 💗",
+  "theme": "what-are-we-timing",
+  "hashtags": [
+    "#situationship",
+    "#datingadvice",
+    "#girltalk",
+    "#dating"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "transitions": [
+    "cut",
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "seconds": 4,
+      "title": "He met my roommate, we have a Taco Tuesday spot... but we're NOT a thing?"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "seconds": 7,
+      "app_screen": "thread",
+      "chat_step": false,
+      "chat": [
+        {
+          "from": "debra",
+          "text": "Okay, six weeks in. When you picture asking him \"what are we,\" what's the scariest part?"
+        },
+        {
+          "from": "you",
+          "text": "That he says \"let's not put a label on it\" while holding MY leftovers 😭"
+        },
+        {
+          "from": "you",
+          "text": "Also I'm pretty sure I already like him. Like, a lot."
+        },
+        {
+          "from": "debra",
+          "text": "That's real clarity. So what would you want him to say?"
+        }
+      ],
+      "_chat_pos": 1,
+      "_chat_total": 1,
+      "_chat_style": "app",
+      "ai_note": true
+    },
+    {
+      "template": "debra-pink",
+      "role": "end",
+      "seconds": 3,
+      "cta": "Talk to Debra in DebriefHer"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 13.67,
+    "size_bytes": 1136306
+  },
+  "music": {
+    "id": "holiznacc0-happy-dance",
+    "title": "Happy Dance",
+    "artist": "HoliznaCC0",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/holiznacc0/power-pop/happy-dance-2/"
+  },
+  "photo": "",
+  "photos": [],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 3,
+  "chat_style": "app",
+  "screens": [
+    "thread"
+  ],
+  "format_name": "december-dating",
+  "cover_style": "pink",
+  "end_card": true,
+  "app_mention": true,
+  "cover_hook": "text-hook"
+}
