@@ -1,0 +1,58 @@
+{
+  "brand": "debriefher",
+  "slug": "like-him-or-like-being-liked-save-this",
+  "date": "2026-12-21",
+  "theme": "who-do-i-actually-like",
+  "caption": "be honest: do you like HIM, or do you like that someone finally texts back fast? 🫣 📌 save this for the next time you're lying in bed trying to figure it out. no judgment either way, the attention is nice! but your feelings deserve real data. if you want to talk it through without the group chat weighing in, Debra is an AI who listens with zero judgment and helps you get clarity on the guy you're seeing 💗 which one made you go \"oh\"? 👇",
+  "hashtags": [
+    "#dating",
+    "#datingadvice",
+    "#girltalk",
+    "#talkingstage",
+    "#situationship"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "woman-freckles-brunette",
+  "photos": [
+    "woman-freckles-brunette"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "Do you actually like him, or do you just like being liked? (save this)",
+      "background": "woman-freckles-brunette"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "You actually like HIM if…",
+      "items": [
+        "You'd still go on the date if nobody ever asked how it went",
+        "You remember what he said, not just that he texted",
+        "A slow reply day doesn't wreck your whole mood",
+        "You picture a regular Tuesday with him, not just the Instagram story",
+        "You like who you are around him, too"
+      ]
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 2,
+  "chat_style": "app",
+  "screens": [
+    "list"
+  ],
+  "format": "D3",
+  "format_name": "save-this-list",
+  "cover_style": "photo",
+  "end_card": false,
+  "app_mention": false,
+  "cover_hook": "woman-provocative"
+}
