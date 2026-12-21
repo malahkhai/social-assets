@@ -32,7 +32,8 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 10.0,
-    "size_bytes": 2802725
+    "size_bytes": 2802725,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@927f199291fa24b7851d1da1f6741e5bce5518b9/renewed-faith/2026-12-21-t1-advent-god-is-not-asking-you-to-hurry-video/video.mp4"
   },
   "music": {
     "id": "pabloperez-beyond-piano-edit",
