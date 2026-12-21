@@ -1,0 +1,100 @@
+{
+  "brand": "debriefher",
+  "slug": "dating-two-guys-research-or-mess-debate",
+  "date": "2026-12-21",
+  "theme": "dating-two-guys",
+  "caption": "dating two guys at once: smart research, or a whole mess waiting to happen? 👀 pick a side in the comments and tag the girlie who has a Marcus AND a Danny in her phone right now (no judgment, we love her). and if you're trying to figure out who you actually like, Debra is an AI who listens without judgment and helps you get clarity 💗",
+  "hashtags": [
+    "#datingdebate",
+    "#dating",
+    "#girltalk",
+    "#datingadvice",
+    "#talkingstage"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "Dating two guys at once isn't messy. It's research. Agree or disagree?"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "app_screen": "step",
+      "chat_step": [
+        2,
+        7
+      ],
+      "ai_note": true,
+      "chat": [
+        {
+          "from": "debra",
+          "text": "Seeing two people is allowed. Quick gut check: when your phone buzzes, whose name are you hoping to see?"
+        },
+        {
+          "from": "you",
+          "text": "Marcus. Instantly. But Danny brought me soup when I had a cold, so now I feel like a villain 🥲"
+        }
+      ]
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "app_screen": "poll",
+      "chat_step": [
+        4,
+        7
+      ],
+      "ai_note": true,
+      "chat": [
+        {
+          "from": "debra",
+          "text": "No wrong answers here. Dating two guys at once is…"
+        }
+      ],
+      "sides": [
+        {
+          "label": "Smart research",
+          "emoji": "📋",
+          "sub": "nothing's official yet"
+        },
+        {
+          "label": "Too messy",
+          "emoji": "🌀",
+          "sub": "pick a lane, bestie"
+        },
+        {
+          "label": "Depends",
+          "emoji": "🤔",
+          "sub": "are you being honest?"
+        }
+      ],
+      "button": "Comment your side"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 3,
+  "chat_style": "app",
+  "screens": [
+    "step",
+    "poll"
+  ],
+  "format": "D5",
+  "format_name": "debate-comment-bait",
+  "cover_style": "pink",
+  "end_card": false,
+  "app_mention": false,
+  "cover_hook": "text-hook"
+}
