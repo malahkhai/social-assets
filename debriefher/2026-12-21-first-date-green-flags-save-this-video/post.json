@@ -1,0 +1,82 @@
+{
+  "type": "video",
+  "format": "D3",
+  "brand": "debriefher",
+  "slug": "first-date-green-flags-save-this-video",
+  "date": "2026-12-21",
+  "caption": "butterflies are cute, but they're not the whole report card 🦋 📌 save this before your next first date, because the real green flags are the quiet ones. which one would make you say yes to date 2? 👇 and if you want to replay the date with someone who won't judge, Debra is an AI who listens and helps you get clarity on the guy you're seeing now 💗",
+  "theme": "green-flags-first-date",
+  "hashtags": [
+    "#firstdate",
+    "#datingadvice",
+    "#greenflags",
+    "#girltalk",
+    "#dating"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink"
+  ],
+  "transitions": [
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "seconds": 5,
+      "title": "No butterflies on the first date... but he did THIS? (save this)",
+      "background": "woman-freckles-close"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "seconds": 9,
+      "title": "Quiet first-date green flags",
+      "items": [
+        "He asks a follow-up question, not just \"cool\"",
+        "He remembers the name of your coworker you vented about",
+        "He's nice to the server, even when the order's wrong",
+        "He checks you got home okay without making it weird",
+        "You felt like yourself the whole time"
+      ]
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 13.67,
+    "size_bytes": 2069936
+  },
+  "music": {
+    "id": "holiznacc0-bubbles-lofi-bright-relaxed",
+    "title": "Bubbles ( Lofi , Bright , Relaxed )",
+    "artist": "HoliznaCC0",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/bubbles-lofi-bright-relaxed/"
+  },
+  "photo": "woman-freckles-close",
+  "photos": [
+    "woman-freckles-close"
+  ],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 2,
+  "chat_style": "app",
+  "screens": [
+    "list"
+  ],
+  "format_name": "save-this-list",
+  "cover_style": "photo",
+  "end_card": false,
+  "app_mention": false,
+  "cover_hook": "woman-provocative"
+}
