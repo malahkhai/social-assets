@@ -1,0 +1,74 @@
+{
+  "brand": "debriefher",
+  "slug": "venmo-brunch-soup-delivery-flag",
+  "date": "2026-12-22",
+  "theme": "kind-attentive",
+  "caption": "he sent a $14 Venmo request for half of brunch... then drove 30 minutes in traffic to drop off chicken noodle soup when you sneezed once 🫠 green flag for showing up, or red flag for the itemized receipt? drop your verdict below 👇 if you want to talk a confusing date through without the group chat judging, Debra (the AI in DebriefHer) listens with zero judgment and helps you get clarity on how you actually feel 💗",
+  "hashtags": [
+    "#dating",
+    "#redflags",
+    "#greenflags",
+    "#datingadvice",
+    "#girltalk"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "woman-freckles-natural",
+  "photos": [
+    "woman-freckles-natural"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "He Venmo-requested $14 for brunch, then drove 30 mins to bring me soup. Green or red?",
+      "background": "woman-freckles-natural"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "app_screen": "verdict",
+      "chat_step": [
+        7,
+        7
+      ],
+      "chat": [
+        {
+          "from": "debra",
+          "text": "So he sent a $14 Venmo request for half of brunch with a waffle emoji... then drove 30 minutes in traffic to drop off soup when you sneezed once. 😭"
+        },
+        {
+          "from": "debra",
+          "text": "Two things can be true at once: real effort AND an awkward split. How did YOU actually feel when both happened? 💗"
+        }
+      ],
+      "tip": "Sweet effort matters. So does how the little stuff feels.",
+      "ai_note": true
+    },
+    {
+      "template": "debra-pink",
+      "role": "end"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 3,
+  "chat_style": "app",
+  "screens": [
+    "verdict"
+  ],
+  "format": "D1",
+  "format_name": "red-flag-or-green-flag",
+  "cover_style": "photo",
+  "end_card": true,
+  "app_mention": true,
+  "cover_hook": "woman-provocative",
+  "slot": "18:30"
+}
