@@ -32,7 +32,8 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 10.0,
-    "size_bytes": 1868556
+    "size_bytes": 1868556,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@7051c56c716caea71965be4a062773bfc0d316b1/renewed-faith/2026-12-22-t1-advent-stillness-god-is-here-video/video.mp4"
   },
   "music": {
     "id": "trgbanks-great-aunt-henrietta",
