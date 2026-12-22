@@ -48,7 +48,8 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 13.67,
-    "size_bytes": 1047513
+    "size_bytes": 1047513,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@f9c78f06fd61b27138057760281bf797d8a7eb0c/debriefher/2026-12-22-questions-after-date-3-save-this-video/video.mp4"
   },
   "music": {
     "id": "holiznacc0-love-love-love",
@@ -75,5 +76,7 @@
   "end_card": false,
   "app_mention": false,
   "cover_hook": "text-hook",
-  "slot": "22:45"
+  "slot": "22:45",
+  "buffer_post_id": "6b2ae501e4cc67a486bbcde9",
+  "scheduled_at": "2026-12-22T22:45:00+01:00"
 }
