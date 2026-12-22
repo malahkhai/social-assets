@@ -1,0 +1,79 @@
+{
+  "type": "video",
+  "format": "D3",
+  "brand": "debriefher",
+  "slug": "questions-after-date-3-save-this-video",
+  "date": "2026-12-22",
+  "caption": "save this for the ride home after date 3 \ud83d\udccc by date 3 you're past the polite small talk and actually figuring out if you like this guy \u2014 not just the idea of him. which question hit a little too close? drop the number below \ud83d\udc47 and if you want to talk it out without the group chat judging your dating life, Debra is an AI who listens and helps you get real clarity on the guy you're seeing now \ud83d\udc97",
+  "theme": "questions-after-date-3",
+  "hashtags": [
+    "#datingadvice",
+    "#datingtips",
+    "#girltalk",
+    "#dating"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink"
+  ],
+  "transitions": [
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "seconds": 5,
+      "title": "5 honest questions to ask yourself after date 3 (save this before date 4)"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "seconds": 9,
+      "title": "Ask yourself after date 3",
+      "items": [
+        "Do I actually like him, or just that he picked me?",
+        "Did I feel like myself, or like I was performing?",
+        "When he texts, do I smile or instantly overthink?",
+        "Would I brag about how he treats me to my bestie?",
+        "Am I excited for date 4, or just scared to start over?"
+      ]
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 13.67,
+    "size_bytes": 1047513
+  },
+  "music": {
+    "id": "holiznacc0-love-love-love",
+    "title": "Love Love Love",
+    "artist": "HoliznaCC0",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/holiznacc0/power-pop/love-love-love/"
+  },
+  "photo": "",
+  "photos": [],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 2,
+  "chat_style": "app",
+  "screens": [
+    "list"
+  ],
+  "format_name": "save-this-list",
+  "cover_style": "pink",
+  "end_card": false,
+  "app_mention": false,
+  "cover_hook": "text-hook",
+  "slot": "22:45"
+}
