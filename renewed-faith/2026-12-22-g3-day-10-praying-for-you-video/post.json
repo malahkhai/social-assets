@@ -40,7 +40,8 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 9.0,
-    "size_bytes": 2526147
+    "size_bytes": 2526147,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@b4f26a8aa3206292551f871f0db0b77c979c2623/renewed-faith/2026-12-22-g3-day-10-praying-for-you-video/video.mp4"
   },
   "music": null,
   "photo": "night-sky",
