@@ -1,0 +1,87 @@
+{
+  "type": "video",
+  "format": "slideshow-video",
+  "brand": "renewed-faith",
+  "slug": "t3-stop-starting-the-bible-repost-video",
+  "date": "2026-12-22",
+  "caption": "STOP starting the Bible from the very beginning. Try this instead 👉",
+  "theme": "bible-reading-habit",
+  "hashtags": [
+    "#Faith",
+    "#Jesus",
+    "#Christian",
+    "#FaithTok",
+    "#PrayerLife"
+  ],
+  "templates": [
+    "rf-line",
+    "rf-tip",
+    "rf-tip",
+    "rf-tip"
+  ],
+  "transitions": [
+    "fade",
+    "fade",
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "rf-line",
+      "title": "STOP starting the Bible from the very beginning.\nTry this instead 👉",
+      "background": "scripture-pages"
+    },
+    {
+      "template": "rf-tip",
+      "number": 1,
+      "title": "Begin in the Book of Mark.",
+      "sub": "It's short, fast-moving, and puts Jesus right in front of you.",
+      "number_total": 3,
+      "background": "scripture-pages"
+    },
+    {
+      "template": "rf-tip",
+      "number": 2,
+      "title": "Read one Psalm with it.",
+      "sub": "The Psalms give you honest words when you don't know how to pray.",
+      "number_total": 3,
+      "background": "scripture-pages"
+    },
+    {
+      "template": "rf-tip",
+      "number": 3,
+      "title": "Write down one verse.",
+      "sub": "Carry a single line into your day instead of rushing through ten pages.",
+      "number_total": 3,
+      "background": "scripture-pages"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 12.57,
+    "size_bytes": 4658055
+  },
+  "music": null,
+  "photo": "scripture-pages",
+  "photos": [
+    "scripture-pages"
+  ],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "format_tag": "T3",
+  "format_template": 3,
+  "format_name": "bible-habit-hook",
+  "season": null,
+  "brand_mention": false,
+  "winner_id": "c02-stop-starting-the-bible",
+  "slot": "13:00",
+  "brief": "v2-2026-12-04",
+  "rendered_at": "2026-12-22T12:27:40",
+  "buffer_text": "STOP starting the Bible from the very beginning. Try this instead 👉\n\n#Faith #Jesus #Christian #FaithTok #PrayerLife"
+}
