@@ -1,0 +1,56 @@
+{
+  "brand": "debriefher",
+  "slug": "saturday-boyfriend-tuesday-silence",
+  "date": "2026-12-22",
+  "theme": "mixed-signals-current",
+  "caption": "acts like your boyfriend all Saturday night — forehead kisses, picking your brunch spot, texting when he gets home — and then Tuesday rolls around and it's crickets 🫠 is he actually just busy with work, or are you on weekend-only standby? tell me your rule in the comments 👇 (and if you don't want to hear \"just block him\" from your group chat, Debra is an AI who listens with zero judgment and helps you get clear on how the whole week actually feels 💗)",
+  "hashtags": [
+    "#mixedsignals",
+    "#whatarewe",
+    "#datingadvice",
+    "#girltalk",
+    "#situationship"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "He acts like your boyfriend on Saturday, then goes dry all week. What are we doing?"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "app_screen": "home",
+      "chat": [
+        {
+          "from": "you",
+          "text": "I just feel off"
+        }
+      ],
+      "tip": "Saturday charm doesn't erase Tuesday silence. Check how the whole week feels.",
+      "ai_note": true
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 2,
+  "chat_style": "app",
+  "screens": [
+    "home"
+  ],
+  "format": "D2",
+  "format_name": "debras-verdict",
+  "cover_style": "pink",
+  "end_card": false,
+  "app_mention": false,
+  "cover_hook": "text-hook"
+}
