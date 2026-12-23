@@ -1,0 +1,58 @@
+{
+  "brand": "debriefher",
+  "slug": "chemistry-daily-texts-still-no-label",
+  "date": "2026-12-23",
+  "theme": "what-are-we-timing",
+  "caption": "insane chemistry plus daily good-morning texts will really have you acting like his girlfriend without the title 😭 if he's giving boyfriend energy with zero clarity, how long do you wait before asking \"what are we\"? drop your cutoff below 👇 (and if you want to talk it through without the group chat judging, Debra is an AI who listens with zero judgment and helps you get clarity on how you actually feel 💗)",
+  "hashtags": [
+    "#situationship",
+    "#dating",
+    "#datingadvice",
+    "#girltalk"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "Insane chemistry, daily texts, and you still have no idea what you are."
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "app_screen": "score",
+      "ai_note": true,
+      "chat": [
+        {
+          "from": "debra",
+          "text": "He texts you every morning, makes you laugh, and still dodges the label talk. Honest gut check: if nothing changes in 30 days, are you still excited to see him?"
+        }
+      ],
+      "score": {
+        "value": 5,
+        "selected": "Not Sure"
+      }
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 2,
+  "chat_style": "app",
+  "screens": [
+    "score"
+  ],
+  "format": "D2",
+  "format_name": "debras-verdict",
+  "cover_style": "pink",
+  "end_card": false,
+  "app_mention": false,
+  "cover_hook": "text-hook"
+}
