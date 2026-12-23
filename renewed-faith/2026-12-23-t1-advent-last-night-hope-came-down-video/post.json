@@ -1,0 +1,63 @@
+{
+  "type": "video",
+  "format": "video",
+  "brand": "renewed-faith",
+  "slug": "t1-advent-last-night-hope-came-down-video",
+  "date": "2026-12-23",
+  "caption": "One last Advent night before Christmas Eve. Hope is almost here. 🕯️",
+  "theme": "advent-last-night",
+  "hashtags": [
+    "#Faith",
+    "#PrayerLife",
+    "#Jesus",
+    "#Christian",
+    "#FaithTok"
+  ],
+  "templates": [
+    "rf-line"
+  ],
+  "transitions": [],
+  "slides": [
+    {
+      "template": "rf-line",
+      "title": "The last night of Advent. Hope is almost here.",
+      "background": "quiet-pew-light"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 10.0,
+    "size_bytes": 1039306
+  },
+  "music": {
+    "id": "holiznacc0-into-the-mist-lofi-calm-relaxed",
+    "title": "Into The Mist ( Lofi , Calm , Relaxed )",
+    "artist": "HoliznaCC0",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/into-the-mist-lofi-calm-relaxed/"
+  },
+  "photo": "quiet-pew-light",
+  "photos": [
+    "quiet-pew-light"
+  ],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "format_tag": "T1",
+  "format_template": 1,
+  "format_name": "keep-going-line",
+  "season": "advent",
+  "brand_mention": false,
+  "winner_id": null,
+  "slot": "20:00",
+  "brief": "v2-2026-12-04",
+  "rendered_at": "2026-12-23T19:28:19",
+  "buffer_text": "One last Advent night before Christmas Eve. Hope is almost here. 🕯️\n\n#Faith #PrayerLife #Jesus #Christian #FaithTok"
+}
