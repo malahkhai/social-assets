@@ -1,0 +1,112 @@
+{
+  "brand": "debriefher",
+  "slug": "effort-vs-chemistry-pick-one-debate",
+  "date": "2026-12-23",
+  "theme": "pick-one-dilemma",
+  "caption": "Sam books the dinner reservation a week ahead and walks you to your car, zero butterflies. Noah sends a \"you free tonight?\" text and has you kicking your feet 👀 who gets date four? drop Team Sam, Team Noah, or Neither in the comments and tag the girlie stuck in this exact dilemma 👇 (and if you want to talk it out without the group chat judging, Debra is an AI who listens with zero judgment and helps you figure out who you actually like 💗)",
+  "hashtags": [
+    "#datingdebate",
+    "#dating",
+    "#girltalk",
+    "#datingadvice",
+    "#situationship"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "woman-freckles-smile",
+  "photos": [
+    "woman-freckles-smile"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "Sam plans cute dates, zero spark. Noah texts at 8pm, insane chemistry. Who do I pick?",
+      "background": "woman-freckles-smile"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "app_screen": "thread",
+      "chat_step": [
+        2,
+        7
+      ],
+      "ai_note": true,
+      "chat": [
+        {
+          "from": "debra",
+          "text": "Two very different guys. Quick gut check: after a date with each of them, how does your body actually feel?"
+        },
+        {
+          "from": "you",
+          "text": "With Sam I feel safe... and weirdly ready for bed by 9pm 😭"
+        },
+        {
+          "from": "you",
+          "text": "With Noah my heart races, mostly because I'm 50% excited and 50% stressed."
+        },
+        {
+          "from": "debra",
+          "text": "Okay, that's real clarity. Are you craving peace or adrenaline right now?"
+        }
+      ]
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "app_screen": "poll",
+      "chat_step": [
+        4,
+        7
+      ],
+      "ai_note": true,
+      "chat": [
+        {
+          "from": "debra",
+          "text": "No wrong answers here. Who gets date four?"
+        }
+      ],
+      "sides": [
+        {
+          "label": "Team Sam",
+          "emoji": "🌿",
+          "sub": "effort + peace wins"
+        },
+        {
+          "label": "Team Noah",
+          "emoji": "⚡",
+          "sub": "you can't fake spark"
+        },
+        {
+          "label": "Neither",
+          "emoji": "🚪",
+          "sub": "keep looking, bestie"
+        }
+      ],
+      "button": "Comment your pick"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 3,
+  "chat_style": "app",
+  "screens": [
+    "thread",
+    "poll"
+  ],
+  "format": "D5",
+  "format_name": "debate-comment-bait",
+  "cover_style": "photo",
+  "end_card": false,
+  "app_mention": false,
+  "cover_hook": "woman-provocative",
+  "slot": "13:00"
+}
