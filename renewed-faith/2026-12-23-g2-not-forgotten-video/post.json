@@ -54,7 +54,8 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 12.97,
-    "size_bytes": 3287879
+    "size_bytes": 3287879,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@3c32ea2895d6b8f5e0a6ac25ca8295acf26c7dd5/renewed-faith/2026-12-23-g2-not-forgotten-video/video.mp4"
   },
   "music": null,
   "photo": "wooden-church-aisle",
