@@ -1,0 +1,78 @@
+{
+  "type": "video",
+  "format": "slideshow-video",
+  "brand": "renewed-faith",
+  "slug": "g2-not-forgotten-video",
+  "date": "2026-12-23",
+  "caption": "A little reminder before the holidays. 🤍",
+  "theme": "reassurance",
+  "hashtags": [
+    "#Faith",
+    "#PrayerLife",
+    "#Jesus",
+    "#Christian",
+    "#FaithTok"
+  ],
+  "templates": [
+    "rf-line",
+    "rf-line",
+    "rf-line",
+    "rf-line"
+  ],
+  "transitions": [
+    "fade",
+    "fade",
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "rf-line",
+      "title": "If this showed up on your feed, God wants you to know…",
+      "background": "wooden-church-aisle"
+    },
+    {
+      "template": "rf-line",
+      "title": "He has not forgotten you.",
+      "background": "wooden-church-aisle"
+    },
+    {
+      "template": "rf-line",
+      "title": "Every quiet prayer still reaches Him.",
+      "background": "wooden-church-aisle"
+    },
+    {
+      "template": "rf-line",
+      "title": "You can rest. He is still holding it all. 🙏",
+      "background": "wooden-church-aisle"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 12.97,
+    "size_bytes": 3287879
+  },
+  "music": null,
+  "photo": "wooden-church-aisle",
+  "photos": [
+    "wooden-church-aisle"
+  ],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "format_tag": "G2",
+  "format_template": null,
+  "format_name": "this-is-your-sign",
+  "season": null,
+  "brand_mention": false,
+  "winner_id": null,
+  "slot": "18:30",
+  "brief": "v2-2026-12-04",
+  "rendered_at": "2026-12-23T17:53:26",
+  "buffer_text": "A little reminder before the holidays. 🤍\n\n#Faith #PrayerLife #Jesus #Christian #FaithTok"
+}
