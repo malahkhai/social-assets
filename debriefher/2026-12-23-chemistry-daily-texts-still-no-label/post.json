@@ -54,5 +54,8 @@
   "cover_style": "pink",
   "end_card": false,
   "app_mention": false,
-  "cover_hook": "text-hook"
+  "cover_hook": "text-hook",
+  "slot": "18:30",
+  "scheduled_at": "2026-12-23T18:30:00+01:00",
+  "buffer_post_id": "6b2bfb8fc2a283d4c665680e"
 }
