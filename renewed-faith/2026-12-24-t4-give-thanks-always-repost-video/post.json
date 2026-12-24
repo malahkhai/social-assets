@@ -1,0 +1,55 @@
+{
+  "type": "video",
+  "format": "slideshow-video",
+  "brand": "renewed-faith",
+  "slug": "t4-give-thanks-always-repost-video",
+  "date": "2026-12-24",
+  "caption": "Give Thanks Always 🔥",
+  "theme": "gratitude-declaration",
+  "hashtags": [
+    "#Faith",
+    "#Jesus",
+    "#Christian",
+    "#FaithTok",
+    "#PrayerLife"
+  ],
+  "templates": [
+    "rf-serif"
+  ],
+  "transitions": [],
+  "slides": [
+    {
+      "template": "rf-serif",
+      "title": "Give Thanks Always 🔥",
+      "background": "",
+      "bg_dark": true
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 9.0,
+    "size_bytes": 127396
+  },
+  "music": null,
+  "photo": "",
+  "photos": [],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "format_tag": "T4",
+  "format_template": 4,
+  "format_name": "serif-declaration",
+  "season": null,
+  "brand_mention": false,
+  "winner_id": "w03-give-thanks-always",
+  "slot": "13:00",
+  "brief": "v2-2026-12-04",
+  "rendered_at": "2026-12-24T12:31:16",
+  "buffer_text": "Give Thanks Always 🔥\n\n#Faith #Jesus #Christian #FaithTok #PrayerLife"
+}
