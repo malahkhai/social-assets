@@ -40,7 +40,8 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 9.0,
-    "size_bytes": 1531889
+    "size_bytes": 1531889,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@15b3abc1931b37d916303780a7126c65c5ccbcc0/renewed-faith/2026-12-24-g3-day-11-praying-for-you-video/video.mp4"
   },
   "music": null,
   "photo": "hands-praying-on-bible",
