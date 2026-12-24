@@ -1,0 +1,132 @@
+{
+  "type": "video",
+  "format": "D5",
+  "brand": "debriefher",
+  "slug": "no-butterflies-by-date-3-slow-burn-debate-video",
+  "date": "2026-12-24",
+  "caption": "great conversation, walked you to your car, zero games… and still zero butterflies by date 3 😭 healthy slow burn, or are you politely forcing it? drop your pick below and tag your girlie who is currently overthinking date 3 with a nice guy 👇 (and if you want to unpack how a date actually felt without the group chat judging you, Debra is an AI who listens with zero judgment and helps you get clarity 💗)",
+  "theme": "chemistry-check",
+  "hashtags": [
+    "#datingdebate",
+    "#datingadvice",
+    "#girltalk",
+    "#dating"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "transitions": [
+    "cut",
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "seconds": 4,
+      "title": "No butterflies by date 3: healthy slow burn, or are you forcing it?"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "seconds": 8,
+      "app_screen": "verdict",
+      "chat_step": [
+        5,
+        7
+      ],
+      "ai_note": true,
+      "chat": [
+        {
+          "from": "debra",
+          "text": "So: easy 3-hour dinner, zero awkward silences, walks you to your car, texts to make sure you got home… and you're low-key panicked because you felt calm instead of butterflies. 😭"
+        },
+        {
+          "from": "debra",
+          "text": "You're allowed to take a breath and figure this out. Are you missing real spark, or just missing the roller coaster? 💗"
+        }
+      ],
+      "tip": "Calm can be green-flag peace — or polite friend vibes. Only you feel the difference.",
+      "_chat_pos": 1,
+      "_chat_total": 2,
+      "_chat_style": "app"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "seconds": 5,
+      "app_screen": "poll",
+      "chat_step": [
+        6,
+        7
+      ],
+      "ai_note": true,
+      "chat": [
+        {
+          "from": "debra",
+          "text": "No judgment here. No butterflies by date 3 — what's your move?"
+        }
+      ],
+      "sides": [
+        {
+          "label": "Give it date 4",
+          "emoji": "🕯️",
+          "sub": "slow burn is real"
+        },
+        {
+          "label": "Trust the gut",
+          "emoji": "🚪",
+          "sub": "spark matters too"
+        },
+        {
+          "label": "Depends on the kiss",
+          "emoji": "👀",
+          "sub": "one test settles it"
+        }
+      ],
+      "button": "Comment your pick",
+      "_chat_pos": 2,
+      "_chat_total": 2,
+      "_chat_style": "app"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 16.67,
+    "size_bytes": 1488229
+  },
+  "music": {
+    "id": "holiznacc0-day-dreams",
+    "title": "Day Dreams",
+    "artist": "HoliznaCC0",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/holiznacc0/power-pop/day-dreams/"
+  },
+  "photo": "",
+  "photos": [],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 3,
+  "chat_style": "app",
+  "screens": [
+    "verdict",
+    "poll"
+  ],
+  "format_name": "debate-comment-bait",
+  "cover_style": "pink",
+  "end_card": false,
+  "app_mention": false,
+  "cover_hook": "text-hook",
+  "slot": "22:45"
+}
