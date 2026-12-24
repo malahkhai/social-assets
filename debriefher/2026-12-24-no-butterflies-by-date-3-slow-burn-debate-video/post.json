@@ -100,7 +100,8 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 16.67,
-    "size_bytes": 1488229
+    "size_bytes": 1488229,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@a62e0a0c2984aa23f4f4be728f74480ad4a28198/debriefher/2026-12-24-no-butterflies-by-date-3-slow-burn-debate-video/video.mp4"
   },
   "music": {
     "id": "holiznacc0-day-dreams",
@@ -128,5 +129,7 @@
   "end_card": false,
   "app_mention": false,
   "cover_hook": "text-hook",
-  "slot": "22:45"
+  "slot": "22:45",
+  "scheduled_at": "2026-12-24T22:45:00+01:00",
+  "buffer_post_id": "6b2d883a17c09749fe1e5748"
 }
