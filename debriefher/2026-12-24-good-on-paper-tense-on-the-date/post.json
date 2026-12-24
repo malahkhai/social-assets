@@ -1,0 +1,65 @@
+{
+  "brand": "debriefher",
+  "slug": "good-on-paper-tense-on-the-date",
+  "date": "2026-12-24",
+  "theme": "how-you-felt-on-the-date",
+  "caption": "he picked a great spot, paid the check, and walked you to your Uber… so why did you feel like you just finished a job interview? 😭 sometimes the clearest sign isn't what he did on the date, it's how your shoulders felt the second you got in the car. have you ever talked yourself into a second date with a guy who looked great on paper? tell me below 👇 (and if you want to unpack how a date actually felt without the group chat judging you, Debra is an AI in the DebriefHer app who listens and helps you get clarity 💗)",
+  "hashtags": [
+    "#datingadvice",
+    "#firstdate",
+    "#datingtips",
+    "#girltalk"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "He checked every box on the date, so why did I feel exhausted in the Uber home?"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "app_screen": "step",
+      "ai_note": true,
+      "chat": [
+        {
+          "from": "debra",
+          "text": "Forget how he looks on paper for a second. When you were sitting across from him, did you feel like yourself, or like you were auditioning?"
+        },
+        {
+          "from": "you",
+          "text": "oh no… i laughed at two jokes that weren't even funny and checked my lipstick in my phone twice 😭 my group chat is gonna say he's a catch, so i couldn't even say it out loud."
+        }
+      ]
+    },
+    {
+      "template": "debra-pink",
+      "role": "end",
+      "cta": "Talk to Debra in DebriefHer"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 3,
+  "chat_style": "app",
+  "screens": [
+    "step"
+  ],
+  "format": "D4",
+  "format_name": "december-dating",
+  "cover_style": "pink",
+  "end_card": true,
+  "app_mention": true,
+  "cover_hook": "text-hook"
+}
