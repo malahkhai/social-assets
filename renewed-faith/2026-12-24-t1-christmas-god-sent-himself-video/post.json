@@ -1,0 +1,63 @@
+{
+  "type": "video",
+  "format": "video",
+  "brand": "renewed-faith",
+  "slug": "t1-christmas-god-sent-himself-video",
+  "date": "2026-12-24",
+  "caption": "Christmas Eve is here. God didn't stay far away. He came close. 🎄",
+  "theme": "christmas-eve-god-sent-himself",
+  "hashtags": [
+    "#Faith",
+    "#PrayerLife",
+    "#Jesus",
+    "#Christian",
+    "#FaithTok"
+  ],
+  "templates": [
+    "rf-line"
+  ],
+  "transitions": [],
+  "slides": [
+    {
+      "template": "rf-line",
+      "title": "God didn't send a message. He sent Himself.",
+      "background": "starry-mountains"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 10.0,
+    "size_bytes": 3638626
+  },
+  "music": {
+    "id": "patrickdavies-entering-autumn",
+    "title": "Entering Autumn",
+    "artist": "Patrick Davies",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/patrick-davies/single/entering-autumn/"
+  },
+  "photo": "starry-mountains",
+  "photos": [
+    "starry-mountains"
+  ],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "format_tag": "T1",
+  "format_template": 1,
+  "format_name": "keep-going-line",
+  "season": "christmas",
+  "brand_mention": false,
+  "winner_id": null,
+  "slot": "20:00",
+  "brief": "v2-2026-12-04",
+  "rendered_at": "2026-12-24T19:33:45",
+  "buffer_text": "Christmas Eve is here. God didn't stay far away. He came close. 🎄\n\n#Faith #PrayerLife #Jesus #Christian #FaithTok"
+}
