@@ -1,0 +1,57 @@
+{
+  "brand": "debriefher",
+  "slug": "quiet-signs-hes-actually-into-you-save-this",
+  "date": "2026-12-24",
+  "theme": "signs-hes-actually-into-you",
+  "caption": "you shouldn't need a forensic team and three group chats to tell if a guy likes you 😭 📌 save this for the next time you're overthinking a text from the guy you're seeing. when a man is genuinely into you, it usually feels way quieter and calmer than the roller coaster. if you ever want to talk through how a date felt without friends judging you, Debra is an AI who listens with zero judgment and helps you get clarity 💗 which one on this list hits hardest right now? 👇",
+  "hashtags": [
+    "#datingadvice",
+    "#datingtips",
+    "#girltalk",
+    "#talkingstage"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "woman-glasses-smile",
+  "photos": [
+    "woman-glasses-smile"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "5 quiet signs the guy you're seeing is actually into you (save this)",
+      "background": "woman-glasses-smile"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "No decoding needed when…",
+      "items": [
+        "He brings up something tiny you mentioned three days ago",
+        "He suggests the next plan before the current date is even over",
+        "His texts match how warm he is in person — no 48-hour vanish",
+        "He checks you got home safe and actually stays up for the text",
+        "You leave the date feeling calm, not spiraling over a screenshot"
+      ]
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 2,
+  "chat_style": "app",
+  "screens": [
+    "list"
+  ],
+  "format": "D3",
+  "format_name": "save-this-list",
+  "cover_style": "photo",
+  "end_card": false,
+  "app_mention": false,
+  "cover_hook": "woman-provocative"
+}
