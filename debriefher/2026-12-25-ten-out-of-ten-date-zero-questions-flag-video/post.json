@@ -1,0 +1,101 @@
+{
+  "type": "video",
+  "format": "D1",
+  "brand": "debriefher",
+  "slug": "ten-out-of-ten-date-zero-questions-flag-video",
+  "date": "2026-12-25",
+  "caption": "he booked the cute Italian spot, picked up the check, and walked you to your car… and somehow never asked you a single question about yourself for two straight hours 😭 green flag for the effort, or red flag for the one-man podcast? drop your verdict below 👇 if you're replaying a date in your head and don't want the group chat judging you, Debra (the AI in DebriefHer) listens with zero judgment and helps you get clarity on how you actually feel 💗",
+  "theme": "replaying-the-date",
+  "hashtags": [
+    "#dating",
+    "#redflags",
+    "#greenflags",
+    "#datingadvice",
+    "#girltalk"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "transitions": [
+    "cut",
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "seconds": 4,
+      "title": "He planned a 10/10 date, paid the check, and never asked you one question. Green or red?",
+      "background": "woman-grey-turtleneck"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "seconds": 8,
+      "app_screen": "score",
+      "chat_step": [
+        6,
+        7
+      ],
+      "ai_note": true,
+      "chat": [
+        {
+          "from": "debra",
+          "text": "Cute spot, paid the check, zero questions about you for two hours. 😭 Honestly, how excited are you for date two?"
+        }
+      ],
+      "score": {
+        "value": 4,
+        "selected": "Not Sure"
+      },
+      "_chat_pos": 1,
+      "_chat_total": 1,
+      "_chat_style": "app"
+    },
+    {
+      "template": "debra-pink",
+      "role": "end",
+      "seconds": 3
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 14.67,
+    "size_bytes": 2333875
+  },
+  "music": {
+    "id": "holiznacc0-happy-dance",
+    "title": "Happy Dance",
+    "artist": "HoliznaCC0",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/holiznacc0/power-pop/happy-dance-2/"
+  },
+  "photo": "woman-grey-turtleneck",
+  "photos": [
+    "woman-grey-turtleneck"
+  ],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 3,
+  "chat_style": "app",
+  "screens": [
+    "score"
+  ],
+  "format_name": "red-flag-or-green-flag",
+  "cover_style": "photo",
+  "end_card": true,
+  "app_mention": true,
+  "cover_hook": "woman-provocative",
+  "slot": "22:45"
+}
