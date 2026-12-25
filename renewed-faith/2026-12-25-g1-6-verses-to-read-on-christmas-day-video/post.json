@@ -1,0 +1,119 @@
+{
+  "type": "video",
+  "format": "slideshow-video",
+  "brand": "renewed-faith",
+  "slug": "g1-6-verses-to-read-on-christmas-day-video",
+  "date": "2026-12-25",
+  "caption": "Six Christmas verses to read slowly today. Save this for a quiet moment. 🤍",
+  "theme": "christmas-verses",
+  "hashtags": [
+    "#Faith",
+    "#PrayerLife",
+    "#Jesus",
+    "#Christian",
+    "#FaithTok"
+  ],
+  "templates": [
+    "rf-line",
+    "rf-verse",
+    "rf-verse",
+    "rf-verse",
+    "rf-verse",
+    "rf-verse",
+    "rf-verse",
+    "rf-line"
+  ],
+  "transitions": [
+    "fade",
+    "fade",
+    "fade",
+    "fade",
+    "fade",
+    "fade",
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "rf-line",
+      "title": "6 verses to read on Christmas Day (save this)",
+      "background": "church-altar-candles"
+    },
+    {
+      "template": "rf-verse",
+      "quote": "And the angel said unto them, Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people.",
+      "reference": "Luke 2:10",
+      "translation": "KJV",
+      "background": "church-altar-candles"
+    },
+    {
+      "template": "rf-verse",
+      "quote": "For unto you is born this day in the city of David a Saviour, which is Christ the Lord.",
+      "reference": "Luke 2:11",
+      "translation": "KJV",
+      "background": "church-altar-candles"
+    },
+    {
+      "template": "rf-verse",
+      "quote": "Glory to God in the highest, and on earth peace, good will toward men.",
+      "reference": "Luke 2:14",
+      "translation": "KJV",
+      "background": "church-altar-candles"
+    },
+    {
+      "template": "rf-verse",
+      "quote": "For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.",
+      "reference": "Isaiah 9:6",
+      "translation": "KJV",
+      "background": "church-altar-candles"
+    },
+    {
+      "template": "rf-verse",
+      "quote": "Behold, a virgin shall be with child, and shall bring forth a son, and they shall call his name Emmanuel, which being interpreted is, God with us.",
+      "reference": "Matthew 1:23",
+      "translation": "KJV",
+      "background": "church-altar-candles"
+    },
+    {
+      "template": "rf-verse",
+      "quote": "And the Word was made flesh, and dwelt among us, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth.",
+      "reference": "John 1:14",
+      "translation": "KJV",
+      "background": "church-altar-candles"
+    },
+    {
+      "template": "rf-line",
+      "title": "Save this for later 🤍",
+      "sub": "Read one of these again before the day ends.",
+      "background": "church-altar-candles"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 31.57,
+    "size_bytes": 7414135
+  },
+  "music": null,
+  "photo": "church-altar-candles",
+  "photos": [
+    "church-altar-candles"
+  ],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "format_tag": "G1",
+  "format_template": null,
+  "format_name": "save-this-list",
+  "season": null,
+  "brand_mention": false,
+  "winner_id": null,
+  "slot": "18:30",
+  "brief": "v2-2026-12-04",
+  "rendered_at": "2026-12-25T17:46:41",
+  "buffer_text": "Six Christmas verses to read slowly today. Save this for a quiet moment. 🤍\n\n#Faith #PrayerLife #Jesus #Christian #FaithTok"
+}
