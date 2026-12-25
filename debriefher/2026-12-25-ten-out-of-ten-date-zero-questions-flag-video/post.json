@@ -68,7 +68,8 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 14.67,
-    "size_bytes": 2333875
+    "size_bytes": 2333875,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@283a780436436ad65f7a9cbd52fc227770bc1181/debriefher/2026-12-25-ten-out-of-ten-date-zero-questions-flag-video/video.mp4"
   },
   "music": {
     "id": "holiznacc0-happy-dance",
@@ -97,5 +98,7 @@
   "end_card": true,
   "app_mention": true,
   "cover_hook": "woman-provocative",
-  "slot": "22:45"
+  "slot": "22:45",
+  "scheduled_at": "2026-12-25T22:45:00+01:00",
+  "buffer_post_id": "6b2ed88373b72b98a4d46523"
 }
