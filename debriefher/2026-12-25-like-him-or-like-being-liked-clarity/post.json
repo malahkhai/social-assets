@@ -1,0 +1,55 @@
+{
+  "brand": "debriefher",
+  "slug": "like-him-or-like-being-liked-clarity",
+  "date": "2026-12-25",
+  "theme": "who-do-i-actually-like",
+  "caption": "be so honest with yourself for five seconds 😭 when he's sweet, texting first, and hyping you up, it's SO easy to confuse feeling wanted with actually wanting him. if you took away the attention tomorrow, would you genuinely miss him — or just the ego boost? tell me I'm not the only one who's caught herself doing this 👇 (and if you don't want your group chat's brutal takes while you sort it out, Debra is an AI who listens with zero judgment and helps you get clarity on who you actually like 💗)",
+  "hashtags": [
+    "#datingadvice",
+    "#dating",
+    "#modernlove",
+    "#girltalk"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "Wait — do you actually like him, or do you just like how much he likes you?"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "app_screen": "home",
+      "ai_note": true,
+      "chat": [
+        {
+          "from": "you",
+          "text": "I just feel off"
+        }
+      ],
+      "tip": "Strip away the compliments for a second. Do you actually miss him when he's quiet?"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 2,
+  "chat_style": "app",
+  "screens": [
+    "home"
+  ],
+  "format": "D4",
+  "format_name": "december-dating",
+  "cover_style": "pink",
+  "end_card": false,
+  "app_mention": false,
+  "cover_hook": "text-hook"
+}
