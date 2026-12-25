@@ -1,0 +1,63 @@
+{
+  "type": "video",
+  "format": "video",
+  "brand": "renewed-faith",
+  "slug": "t1-christmas-born-in-a-manger-video",
+  "date": "2026-12-25",
+  "caption": "Merry Christmas. He came small, so no one would be too small for God. 🎄",
+  "theme": "christmas-born-in-a-manger",
+  "hashtags": [
+    "#Faith",
+    "#PrayerLife",
+    "#Jesus",
+    "#Christian",
+    "#FaithTok"
+  ],
+  "templates": [
+    "rf-line"
+  ],
+  "transitions": [],
+  "slides": [
+    {
+      "template": "rf-line",
+      "title": "Born in a manger, so no one is too small for God.",
+      "background": "snowy-cabin"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 10.0,
+    "size_bytes": 3075435
+  },
+  "music": {
+    "id": "pabloperez-beyond-piano-edit",
+    "title": "Beyond (Piano Edit)",
+    "artist": "Pablo Perez",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/pablo-perez/single/beyond-piano-edit/"
+  },
+  "photo": "snowy-cabin",
+  "photos": [
+    "snowy-cabin"
+  ],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "format_tag": "T1",
+  "format_template": 1,
+  "format_name": "keep-going-line",
+  "season": "christmas",
+  "brand_mention": false,
+  "winner_id": null,
+  "slot": "20:00",
+  "brief": "v2-2026-12-04",
+  "rendered_at": "2026-12-25T19:31:22",
+  "buffer_text": "Merry Christmas. He came small, so no one would be too small for God. 🎄\n\n#Faith #PrayerLife #Jesus #Christian #FaithTok"
+}
