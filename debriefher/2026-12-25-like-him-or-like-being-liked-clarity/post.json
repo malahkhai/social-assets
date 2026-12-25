@@ -51,5 +51,7 @@
   "cover_style": "pink",
   "end_card": false,
   "app_mention": false,
-  "cover_hook": "text-hook"
+  "cover_hook": "text-hook",
+  "buffer_post_id": "6b2e9fd16a8dfd2bf7da0644",
+  "buffer_due_at": "2026-12-25T18:30:00+01:00"
 }
