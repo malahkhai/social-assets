@@ -32,7 +32,8 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 10.0,
-    "size_bytes": 3075435
+    "size_bytes": 3075435,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@8ea0c83025844343cfc365ccc4e7949bf4787737/renewed-faith/2026-12-25-t1-christmas-born-in-a-manger-video/video.mp4"
   },
   "music": {
     "id": "pabloperez-beyond-piano-edit",
