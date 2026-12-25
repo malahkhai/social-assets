@@ -1,0 +1,57 @@
+{
+  "brand": "debriefher",
+  "slug": "green-flags-first-date-beat-butterflies-save-this",
+  "date": "2026-12-25",
+  "theme": "green-flags-first-date",
+  "caption": "we spend so much time chasing first-date sparks we almost miss the guy who actually makes us feel safe and heard 😭 📌 save this before your next first date so you remember what good energy actually feels like. if you're replaying a date in your head and don't want your group chat's hot takes, Debra is an AI who listens with zero judgment and helps you get clarity 💗 which green flag is non-negotiable for you? 👇",
+  "hashtags": [
+    "#datingadvice",
+    "#firstdate",
+    "#greenflags",
+    "#girltalk"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "woman-green-shirt-smile",
+  "photos": [
+    "woman-green-shirt-smile"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "5 green flags on a first date that beat butterflies every time (save this)",
+      "background": "woman-green-shirt-smile"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "Green flags worth a second date…",
+      "items": [
+        "He's warm to the server and doesn't perform when they walk away",
+        "He asks real follow-up questions instead of waiting for his turn to talk",
+        "He respects your pace — no weird pushiness when you call it a night",
+        "He texts to make sure you got home safe instead of playing the 2-day game",
+        "Your shoulders drop on the Uber home — you feel like yourself, not on trial"
+      ]
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 2,
+  "chat_style": "app",
+  "screens": [
+    "list"
+  ],
+  "format": "D3",
+  "format_name": "save-this-list",
+  "cover_style": "photo",
+  "end_card": false,
+  "app_mention": false,
+  "cover_hook": "woman-provocative"
+}
