@@ -1,0 +1,56 @@
+{
+  "type": "video",
+  "format": "slideshow-video",
+  "brand": "renewed-faith",
+  "slug": "t1-before-today-gets-loud-video",
+  "date": "2026-12-25",
+  "caption": "Merry Christmas. Before the day gets busy, pause for a quiet moment with God. Start each morning with a short verse and prayer in Renewed Faith (link in bio). 🤍",
+  "theme": "christmas-gratitude",
+  "hashtags": [
+    "#Faith",
+    "#PrayerLife",
+    "#Jesus",
+    "#Christian",
+    "#FaithTok"
+  ],
+  "templates": [
+    "rf-line"
+  ],
+  "transitions": [],
+  "slides": [
+    {
+      "template": "rf-line",
+      "title": "Before today gets loud, take a moment to thank Jesus. 🤍",
+      "background": "altar-cross-bible"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 9.0,
+    "size_bytes": 1149366
+  },
+  "music": null,
+  "photo": "altar-cross-bible",
+  "photos": [
+    "altar-cross-bible"
+  ],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "format_tag": "T1",
+  "format_template": 1,
+  "format_name": "keep-going-line",
+  "season": null,
+  "brand_mention": true,
+  "winner_id": null,
+  "slot": "13:00",
+  "brief": "v2-2026-12-04",
+  "rendered_at": "2026-12-25T12:33:55",
+  "buffer_text": "Merry Christmas. Before the day gets busy, pause for a quiet moment with God. Start each morning with a short verse and prayer in Renewed Faith (link in bio). 🤍\n\n#Faith #PrayerLife #Jesus #Christian #FaithTok"
+}
