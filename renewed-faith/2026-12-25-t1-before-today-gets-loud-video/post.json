@@ -32,7 +32,8 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 9.0,
-    "size_bytes": 1149366
+    "size_bytes": 1149366,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@3be14a4a0304527285712bb18eb93d2fdee4e287/renewed-faith/2026-12-25-t1-before-today-gets-loud-video/video.mp4"
   },
   "music": null,
   "photo": "altar-cross-bible",
