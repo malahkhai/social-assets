@@ -35,7 +35,8 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 13.79,
-    "size_bytes": 4801363
+    "size_bytes": 4801363,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@1b77708adfff31f3e722223204ba335d12c6611b/renewed-faith/2026-12-26-v7-affirmation-moment-video/video.mp4"
   },
   "files": [
     "video.mp4",
