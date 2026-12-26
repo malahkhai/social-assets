@@ -48,7 +48,8 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 13.67,
-    "size_bytes": 1089392
+    "size_bytes": 1089392,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@cefc8d75e57b762efd1d942a42caec697f729b22/debriefher/2026-12-26-quiet-signs-hes-attentive-save-this-video/video.mp4"
   },
   "music": {
     "id": "holiznacc0-bubbles-lofi-bright-relaxed",
@@ -76,5 +77,6 @@
   "app_mention": false,
   "cover_hook": "text-hook",
   "slot": "22:45",
-  "scheduled_at": "2026-12-26T22:45:00+01:00"
+  "scheduled_at": "2026-12-26T22:45:00+01:00",
+  "buffer_post_id": "6b302b0feecc05c0d3abc41b"
 }
