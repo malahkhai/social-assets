@@ -1,0 +1,80 @@
+{
+  "type": "video",
+  "format": "D3",
+  "brand": "debriefher",
+  "slug": "quiet-signs-hes-attentive-save-this-video",
+  "date": "2026-12-26",
+  "caption": "save this before you give a guy extra credit just for showing up on time \ud83d\udccc charm is easy on a first date \u2014 real attentiveness shows up in the little things he does without being asked. which one is your biggest green flag? drop the number below \ud83d\udc47 and if you want to debrief how a date actually felt without the group chat judging you, Debra is an AI who listens with zero judgment and helps you get clarity on the guy you're seeing now \ud83d\udc97",
+  "theme": "kind-attentive",
+  "hashtags": [
+    "#datingadvice",
+    "#datingtips",
+    "#greenflags",
+    "#girltalk"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink"
+  ],
+  "transitions": [
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "seconds": 4.5,
+      "title": "5 quiet signs he's actually attentive on a date (save this)"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "seconds": 9.5,
+      "title": "Quiet signs he's really paying attention",
+      "items": [
+        "He remembers the random detail you mentioned on Tuesday",
+        "His phone stays face-down instead of lighting up the table",
+        "He asks follow-up questions instead of waiting to talk",
+        "He walks you to your car or waits until your Uber pulls up",
+        "He texts the next day without making you guess where you stand"
+      ]
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 13.67,
+    "size_bytes": 1089392
+  },
+  "music": {
+    "id": "holiznacc0-bubbles-lofi-bright-relaxed",
+    "title": "Bubbles ( Lofi , Bright , Relaxed )",
+    "artist": "HoliznaCC0",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/bubbles-lofi-bright-relaxed/"
+  },
+  "photo": "",
+  "photos": [],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 2,
+  "chat_style": "app",
+  "screens": [
+    "list"
+  ],
+  "format_name": "save-this-list",
+  "cover_style": "pink",
+  "end_card": false,
+  "app_mention": false,
+  "cover_hook": "text-hook",
+  "slot": "22:45",
+  "scheduled_at": "2026-12-26T22:45:00+01:00"
+}
