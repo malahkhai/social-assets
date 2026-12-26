@@ -1,0 +1,54 @@
+{
+  "brand": "debriefher",
+  "slug": "mixed-signals-before-you-text-back-save-this",
+  "date": "2026-12-26",
+  "theme": "mixed-signals-current",
+  "caption": "if you need a whole group chat to decode one text from the guy you're seeing, that's already your answer 😭 📌 save this before you talk yourself out of what your gut already caught. mixed signals don't make him a villain, they just make things way more exhausting than they need to be. if you want to unpack what's happening without your friends judging you, Debra is an AI who listens with zero judgment and helps you get clarity 💗 which one on this list hits hardest right now? 👇",
+  "hashtags": [
+    "#datingadvice",
+    "#mixedsignals",
+    "#situationship",
+    "#girltalk"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "5 quiet signs he's giving mixed signals (save this before you text back)"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "Mixed signals worth noticing…",
+      "items": [
+        "He texts like your boyfriend at 11pm, then goes radio silent all weekend",
+        "Every plan is \"let's play it by ear\" — never an actual day or time",
+        "He's super warm in person, then leaves you guessing for three days after",
+        "He watches every Story within minutes while your text sits on delivered",
+        "You keep asking your group chat what his text meant instead of just knowing"
+      ]
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 2,
+  "chat_style": "app",
+  "screens": [
+    "list"
+  ],
+  "format": "D3",
+  "format_name": "save-this-list",
+  "cover_style": "pink",
+  "end_card": false,
+  "app_mention": false,
+  "cover_hook": "text-hook"
+}
