@@ -1,0 +1,110 @@
+{
+  "brand": "debriefher",
+  "slug": "dating-two-guys-smart-or-messy-debate",
+  "date": "2026-12-26",
+  "theme": "dating-two-guys",
+  "caption": "tag your girlies who are currently dating two guys at once 👀 until someone actually has the exclusivity talk, are we calling this protecting your peace or pure chaos? drop Smart move, Too messy, or Depends in the comments 👇 (if you want to unpack who you actually like without the group chat judging you, Debra is an AI who listens with zero judgment and helps you get clarity 💗)",
+  "hashtags": [
+    "#datingdebate",
+    "#dating",
+    "#girltalk",
+    "#datingadvice"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "woman-hair-in-wind",
+  "photos": [
+    "woman-hair-in-wind"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "Dating two guys at once until one asks to be exclusive: smart or messy?",
+      "background": "woman-hair-in-wind"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "app_screen": "thread",
+      "chat_step": [
+        2,
+        7
+      ],
+      "ai_note": true,
+      "chat": [
+        {
+          "from": "debra",
+          "text": "No judgment here. How does it actually feel juggling both of them right now?"
+        },
+        {
+          "from": "you",
+          "text": "Honestly? It keeps me from spiraling over one guy's slow texts 😭"
+        },
+        {
+          "from": "you",
+          "text": "My friends think I'm chaotic, I just don't wanna put all my eggs in a situationship."
+        },
+        {
+          "from": "debra",
+          "text": "Fair. When you're out with one, are you comparing him to the other or actually present?"
+        }
+      ]
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "app_screen": "poll",
+      "chat_step": [
+        4,
+        7
+      ],
+      "ai_note": true,
+      "chat": [
+        {
+          "from": "debra",
+          "text": "No wrong answer here. Where do you stand on dating two guys at once?"
+        }
+      ],
+      "sides": [
+        {
+          "label": "Smart move",
+          "emoji": "💅",
+          "sub": "single till it's official"
+        },
+        {
+          "label": "Too messy",
+          "emoji": "😵‍💫",
+          "sub": "one guy at a time pls"
+        },
+        {
+          "label": "Depends",
+          "emoji": "⚖️",
+          "sub": "only in the first 3 dates"
+        }
+      ],
+      "button": "Comment your take"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 3,
+  "chat_style": "app",
+  "screens": [
+    "thread",
+    "poll"
+  ],
+  "format": "D5",
+  "format_name": "debate-comment-bait",
+  "cover_style": "photo",
+  "end_card": false,
+  "app_mention": false,
+  "cover_hook": "woman-provocative"
+}
