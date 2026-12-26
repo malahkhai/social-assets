@@ -1,0 +1,47 @@
+{
+  "type": "video",
+  "format": "v7-showcase-video",
+  "brand": "renewed-faith",
+  "slug": "v7-affirmation-moment-video",
+  "date": "2026-12-26",
+  "slot": "18:30",
+  "format_tag": "V7",
+  "format_name": "v7-product-showcase",
+  "brand_mention": true,
+  "caption": "Twenty quiet seconds to speak God's truth out loud. The Daily Affirmation Moment in Renewed Faith. Link in bio.",
+  "hashtags": [
+    "#Faith",
+    "#PrayerLife",
+    "#Jesus",
+    "#Christian",
+    "#FaithTok"
+  ],
+  "buffer_text": "Twenty quiet seconds to speak God's truth out loud. The Daily Affirmation Moment in Renewed Faith. Link in bio.\n\n#Faith #PrayerLife #Jesus #Christian #FaithTok",
+  "photo": "golden-sunrise",
+  "hook": [
+    "If your thoughts won't settle,",
+    "speak one truth out loud."
+  ],
+  "screens": [
+    "ui-affirmation-timer.png"
+  ],
+  "outro": "/workspace/social-assets-tools/assets/v7/outro-v7.mp4",
+  "music": null,
+  "video": {
+    "file": "rf-v7-2026-12-26.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 13.79,
+    "size_bytes": 4801363
+  },
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "photos": [
+    "golden-sunrise"
+  ]
+}
