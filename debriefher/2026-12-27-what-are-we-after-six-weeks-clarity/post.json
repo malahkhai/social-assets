@@ -61,5 +61,11 @@
   "cover_style": "pink",
   "end_card": true,
   "app_mention": true,
-  "cover_hook": "text-hook"
+  "cover_hook": "text-hook",
+  "slot": "18:30",
+  "playbook_type": "SALES",
+  "pass_gate": "PASS",
+  "three_flop_reset": false,
+  "scheduled_at": "2026-12-27T18:30:00+01:00",
+  "buffer_post_id": "6b3142c8becfa9820189fb02"
 }
