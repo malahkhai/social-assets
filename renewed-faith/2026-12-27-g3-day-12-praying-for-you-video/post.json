@@ -1,0 +1,66 @@
+{
+  "type": "video",
+  "format": "slideshow-video",
+  "brand": "renewed-faith",
+  "slug": "g3-day-12-praying-for-you-video",
+  "date": "2026-12-27",
+  "caption": "Day 12 of praying for you until 2027. 🙏",
+  "theme": "series-until-2027",
+  "hashtags": [
+    "#Faith",
+    "#PrayerLife",
+    "#Jesus",
+    "#Christian",
+    "#FaithTok"
+  ],
+  "templates": [
+    "rf-line",
+    "rf-prayer"
+  ],
+  "transitions": [
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "rf-line",
+      "title": "Day 12 of praying for you until 2027 🙏",
+      "background": "quiet-pew-light"
+    },
+    {
+      "template": "rf-prayer",
+      "title": "Lord, I pray for the one\nwho is carrying too much.\nShow them what to set down\nand what to hold.\nAmen.",
+      "background": "quiet-pew-light"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 9.0,
+    "size_bytes": 1052598
+  },
+  "music": null,
+  "photo": "quiet-pew-light",
+  "photos": [
+    "quiet-pew-light"
+  ],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "format_tag": "G3",
+  "format_template": null,
+  "format_name": "series-praying-for-you",
+  "season": null,
+  "series_day": 12,
+  "prayer_id": "p12",
+  "brand_mention": false,
+  "winner_id": null,
+  "slot": "18:30",
+  "brief": "v2-2026-12-04",
+  "rendered_at": "2026-12-27T17:46:50",
+  "buffer_text": "Day 12 of praying for you until 2027. 🙏\n\n#Faith #PrayerLife #Jesus #Christian #FaithTok"
+}
