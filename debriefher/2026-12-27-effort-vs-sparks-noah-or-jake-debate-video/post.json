@@ -61,7 +61,8 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 13.67,
-    "size_bytes": 2392505
+    "size_bytes": 2392505,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@651ac1c4267fea67e9662f85d721183d94afbb36/debriefher/2026-12-27-effort-vs-sparks-noah-or-jake-debate-video/video.mp4"
   },
   "music": {
     "id": "holiznacc0-love-love-love",
@@ -93,5 +94,7 @@
   "slot": "22:45",
   "playbook_type": "EYES",
   "three_flop_reset": false,
-  "gate_verdict": "PASS"
+  "gate_verdict": "PASS",
+  "buffer_post_id": "6b317c9dbecfa98201a14a4e",
+  "scheduled_at": "2026-12-27T22:45:00+01:00"
 }
