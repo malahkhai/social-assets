@@ -1,0 +1,69 @@
+{
+  "brand": "debriefher",
+  "slug": "what-are-we-after-six-weeks-clarity",
+  "date": "2026-12-27",
+  "theme": "what-are-we-timing",
+  "caption": "pretending you're 'just going with the flow' while secretly googling what 6 weeks of sleepovers means is an Olympic sport 😭 you don't need to wait until month four to ask for clarity. if you want to talk through where things stand with the guy you're seeing without the group chat telling you to just chill, Debra is an AI in the DebriefHer app who listens with zero judgment — try Talk to Debra via the link in bio 💗",
+  "hashtags": [
+    "#datingadvice",
+    "#situationship",
+    "#datingtips",
+    "#girltalk"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "Six weeks in — too soon to ask 'what are we'?"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "app_screen": "step",
+      "ai_note": true,
+      "chat": [
+        {
+          "from": "debra",
+          "text": "Six weeks of daily texts and sleepovers — what's making you hesitate to ask where this is going?"
+        },
+        {
+          "from": "you",
+          "text": "honestly? my friends said i'll look clingy if i ask too soon, so i've been pretending i'm 'just going with the flow' 😭"
+        },
+        {
+          "from": "debra",
+          "text": "Wanting clarity isn't clingy. If asking scares him off at six weeks, you didn't ruin it — you just saved yourself three more months."
+        }
+      ]
+    },
+    {
+      "template": "debra-pink",
+      "role": "end",
+      "cta": "Talk to Debra in DebriefHer"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 3,
+  "chat_style": "app",
+  "screens": [
+    "step"
+  ],
+  "format": "D2",
+  "format_name": "debras-verdict",
+  "cover_style": "pink",
+  "end_card": true,
+  "app_mention": true,
+  "cover_hook": "text-hook"
+}
