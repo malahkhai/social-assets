@@ -1,0 +1,57 @@
+{
+  "brand": "debriefher",
+  "slug": "busy-or-pulling-back-slow-fade-save-this",
+  "date": "2026-12-27",
+  "theme": "slow-fade-current",
+  "caption": "when a guy's energy shifts before his words do, it's so easy to talk yourself into thinking he's just swamped at work 😭 none of this makes him a villain — it's just worth noticing so you don't spend weeks overthinking it. if you want to talk through what you're seeing without your friends judging you, Debra is an AI who listens with zero judgment and helps you get clarity 💗 save this for the next time your gut gets loud 📌",
+  "hashtags": [
+    "#datingadvice",
+    "#situationship",
+    "#datingtips",
+    "#girltalk"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "woman-hands-on-face",
+  "photos": [
+    "woman-hands-on-face"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "Is he actually busy, or quietly pulling back? (5 signs)",
+      "background": "woman-hands-on-face"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "5 signs it's a slow fade, not a busy week…",
+      "items": [
+        "He used to double-text — now your message sits for 18 hours while he's active online",
+        "Weekend plans shifted from picking a spot to \"let's play it by ear\"",
+        "His replies are still polite, just zero follow-up questions about your day",
+        "He cancels last minute without offering a real day to reschedule",
+        "Your gut already feels the shift, even though he hasn't technically done anything wrong"
+      ]
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 2,
+  "chat_style": "app",
+  "screens": [
+    "list"
+  ],
+  "format": "D3",
+  "format_name": "save-this-list",
+  "cover_style": "photo",
+  "end_card": false,
+  "app_mention": false,
+  "cover_hook": "woman-provocative"
+}
