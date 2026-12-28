@@ -1,0 +1,87 @@
+{
+  "type": "video",
+  "format": "slideshow-video",
+  "brand": "renewed-faith",
+  "slug": "t3-stop-rushing-morning-prayer-video",
+  "date": "2026-12-28",
+  "caption": "Most mornings feel rushed before they even start. Keep your prayer time simple with a daily verse and short prayer in Renewed Faith (link in bio). 🙏",
+  "theme": "prayer-habit",
+  "hashtags": [
+    "#Faith",
+    "#PrayerLife",
+    "#Jesus",
+    "#Christian",
+    "#FaithTok"
+  ],
+  "templates": [
+    "rf-line",
+    "rf-tip",
+    "rf-tip",
+    "rf-tip"
+  ],
+  "transitions": [
+    "fade",
+    "fade",
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "rf-line",
+      "title": "Stop rushing your morning prayer.\nTry this instead 👉",
+      "background": "clasped-hands-bible"
+    },
+    {
+      "template": "rf-tip",
+      "number": 1,
+      "number_total": 3,
+      "title": "Sit in silence for 10 seconds.",
+      "sub": "Before you ask for anything, let your mind slow down before God.",
+      "background": "clasped-hands-bible"
+    },
+    {
+      "template": "rf-tip",
+      "number": 2,
+      "number_total": 3,
+      "title": "Read one verse out loud.",
+      "sub": "Let Scripture set the tone before your phone sets your mood.",
+      "background": "clasped-hands-bible"
+    },
+    {
+      "template": "rf-tip",
+      "number": 3,
+      "number_total": 3,
+      "title": "Pray one honest sentence.",
+      "sub": "God doesn't need polished words—He wants your real heart today.",
+      "background": "clasped-hands-bible"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 12.97,
+    "size_bytes": 2514414
+  },
+  "music": null,
+  "photo": "clasped-hands-bible",
+  "photos": [
+    "clasped-hands-bible"
+  ],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "format_tag": "T3",
+  "format_template": 3,
+  "format_name": "bible-habit-hook",
+  "season": null,
+  "brand_mention": true,
+  "winner_id": null,
+  "slot": "13:00",
+  "brief": "v2-2026-12-04",
+  "rendered_at": "2026-12-28T12:32:59",
+  "buffer_text": "Most mornings feel rushed before they even start. Keep your prayer time simple with a daily verse and short prayer in Renewed Faith (link in bio). 🙏\n\n#Faith #PrayerLife #Jesus #Christian #FaithTok"
+}
