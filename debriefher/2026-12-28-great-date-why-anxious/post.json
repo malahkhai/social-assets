@@ -62,5 +62,6 @@
   "playbook_type": "SALES",
   "pass_gate": "PASS",
   "three_flop_reset": false,
-  "scheduled_at": "2026-12-28T18:30:00+01:00"
+  "scheduled_at": "2026-12-28T18:30:00+01:00",
+  "buffer_post_id": "6b3293b7fc98c371423a5b1d"
 }
