@@ -1,0 +1,106 @@
+{
+  "type": "video",
+  "format": "D3",
+  "brand": "debriefher",
+  "slug": "quiet-signs-hes-into-you-miss-5-save-this-video",
+  "date": "2026-12-28",
+  "caption": "when a guy is actually into you, you stop playing detective on his texts at 11pm 😭 save this checklist for the guy you're seeing right now — especially #5. if you want to debrief how a date actually felt without the group chat judging you, Debra is an AI who listens with zero judgment and helps you get clarity 💗",
+  "theme": "signs-hes-actually-into-you",
+  "hashtags": [
+    "#datingadvice",
+    "#datingtips",
+    "#greenflags",
+    "#girltalk"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "transitions": [
+    "cut",
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "seconds": 4,
+      "title": "5 quiet signs he's actually into you (most miss #5)"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "seconds": 8.5,
+      "title": "Save this: signs 1–4 he's actually into you",
+      "items": [
+        "He locks in the next plan before you even get home",
+        "He remembers tiny details from a random Tuesday text",
+        "His phone stays face-down across the table",
+        "His effort stays steady on boring weekdays, not just Friday"
+      ]
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "seconds": 7,
+      "app_screen": "step",
+      "chat_step": false,
+      "ai_note": true,
+      "chat": [
+        {
+          "from": "debra",
+          "text": "And #5 — the one most women miss: you don't need three friends to decode his texts just to feel calm. Does he make you feel steady, or guessing?"
+        },
+        {
+          "from": "you",
+          "text": "wait… I didn't screenshot a single text to the group chat this week 😭 I actually just feel calm around him."
+        }
+      ],
+      "_chat_pos": 1,
+      "_chat_total": 1,
+      "_chat_style": "app"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 19.17,
+    "size_bytes": 1500340
+  },
+  "music": {
+    "id": "holiznacc0-tranquil-mindscape-lofi-happy-reflection",
+    "title": "Tranquil Mindscape ( Lofi , Happy , Reflection )",
+    "artist": "HoliznaCC0",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/tranquil-mindscape-lofi-happy-reflection/"
+  },
+  "photo": "",
+  "photos": [],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 3,
+  "chat_style": "app",
+  "screens": [
+    "list",
+    "step"
+  ],
+  "format_name": "save-this-list",
+  "cover_style": "pink",
+  "end_card": false,
+  "app_mention": false,
+  "cover_hook": "text-hook",
+  "slot": "22:45",
+  "playbook_type": "SALES",
+  "pass_gate": "PASS",
+  "three_flop_reset": true,
+  "scheduled_at": "2026-12-28T22:45:00+01:00"
+}
