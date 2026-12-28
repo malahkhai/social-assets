@@ -1,0 +1,63 @@
+{
+  "type": "video",
+  "format": "video",
+  "brand": "renewed-faith",
+  "slug": "t1-newyear-whatever-2027-holds-god-holds-you-video",
+  "date": "2026-12-28",
+  "caption": "New Year's is almost here. Whatever 2027 holds, God already holds you. 🤍",
+  "theme": "newyear-god-holds-you",
+  "hashtags": [
+    "#Faith",
+    "#PrayerLife",
+    "#Jesus",
+    "#Christian",
+    "#FaithTok"
+  ],
+  "templates": [
+    "rf-line"
+  ],
+  "transitions": [],
+  "slides": [
+    {
+      "template": "rf-line",
+      "title": "Whatever 2027 holds, God already holds you.",
+      "background": "starry-mountains"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 10.0,
+    "size_bytes": 3628902
+  },
+  "music": {
+    "id": "patrickdavies-entering-autumn",
+    "title": "Entering Autumn",
+    "artist": "Patrick Davies",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/patrick-davies/single/entering-autumn/"
+  },
+  "photo": "starry-mountains",
+  "photos": [
+    "starry-mountains"
+  ],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "format_tag": "T1",
+  "format_template": 1,
+  "format_name": "keep-going-line",
+  "season": "newyear",
+  "brand_mention": false,
+  "winner_id": null,
+  "slot": "20:00",
+  "brief": "v2-2026-12-04",
+  "rendered_at": "2026-12-28T19:30:50",
+  "buffer_text": "New Year's is almost here. Whatever 2027 holds, God already holds you. 🤍\n\n#Faith #PrayerLife #Jesus #Christian #FaithTok"
+}
