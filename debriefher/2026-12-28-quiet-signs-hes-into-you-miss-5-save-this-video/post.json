@@ -70,7 +70,8 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 19.17,
-    "size_bytes": 1500340
+    "size_bytes": 1500340,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@c5c9153e88d8ca21a65a6d4d408508f82f0b0c2d/debriefher/2026-12-28-quiet-signs-hes-into-you-miss-5-save-this-video/video.mp4"
   },
   "music": {
     "id": "holiznacc0-tranquil-mindscape-lofi-happy-reflection",
@@ -102,5 +103,6 @@
   "playbook_type": "SALES",
   "pass_gate": "PASS",
   "three_flop_reset": true,
-  "scheduled_at": "2026-12-28T22:45:00+01:00"
+  "scheduled_at": "2026-12-28T22:45:00+01:00",
+  "buffer_post_id": "6b32ce1826472f34b884303a"
 }
