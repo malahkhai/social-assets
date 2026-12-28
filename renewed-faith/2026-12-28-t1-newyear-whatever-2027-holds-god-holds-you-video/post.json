@@ -32,7 +32,8 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 10.0,
-    "size_bytes": 3628902
+    "size_bytes": 3628902,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@a620a6e57a42e789d2de0729ea7f10bb4bf15ae6/renewed-faith/2026-12-28-t1-newyear-whatever-2027-holds-god-holds-you-video/video.mp4"
   },
   "music": {
     "id": "patrickdavies-entering-autumn",
