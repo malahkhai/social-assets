@@ -1,0 +1,64 @@
+{
+  "type": "video",
+  "format": "slideshow-video",
+  "brand": "renewed-faith",
+  "slug": "t5-nobody-knows-what-it-took-video",
+  "date": "2026-12-29",
+  "caption": "For every quiet battle you fought behind closed doors this year. God saw all of it, and He is still with you. 🤍",
+  "theme": "private-battles-carried-by-god-through-the-year",
+  "hashtags": [
+    "#Faith",
+    "#PrayerLife",
+    "#Jesus",
+    "#Christian",
+    "#FaithTok"
+  ],
+  "templates": [
+    "rf-line",
+    "rf-line"
+  ],
+  "transitions": [
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "rf-line",
+      "title": "Nobody knows what it really took to make it here.",
+      "background": "wooden-church-aisle"
+    },
+    {
+      "template": "rf-line",
+      "title": "Except the God who carried you through every quiet night.",
+      "background": "wooden-church-aisle"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 9.0,
+    "size_bytes": 2295028
+  },
+  "music": null,
+  "photo": "wooden-church-aisle",
+  "photos": [
+    "wooden-church-aisle"
+  ],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "format_tag": "T5",
+  "format_template": 5,
+  "format_name": "private-battles",
+  "season": null,
+  "brand_mention": false,
+  "winner_id": null,
+  "slot": "13:00",
+  "brief": "v2-2026-12-04",
+  "rendered_at": "2026-12-29T12:36:31",
+  "buffer_text": "For every quiet battle you fought behind closed doors this year. God saw all of it, and He is still with you. 🤍\n\n#Faith #PrayerLife #Jesus #Christian #FaithTok"
+}
