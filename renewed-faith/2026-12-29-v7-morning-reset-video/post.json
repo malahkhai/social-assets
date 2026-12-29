@@ -34,7 +34,9 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 10.52,
-    "size_bytes": 2715016
+    "size_bytes": 2715016,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@d497a6348bb1869756881cc756c4ef464e9e0b41/renewed-faith/2026-12-29-v7-morning-reset-video/video.mp4",
+    "cdn_branch": "cdn/renewed-faith-2026-12-29-v7-morning-reset"
   },
   "photos": [
     "mug-by-window"
@@ -44,5 +46,7 @@
     "cover.jpg"
   ],
   "playbook_type": "SALES",
-  "pass_gate": "PASS"
+  "pass_gate": "PASS",
+  "buffer_post_id": "6b33e4e82a68e87cc66afca0",
+  "buffer_due_at": "2026-12-29T17:30:00.000Z"
 }
