@@ -1,0 +1,59 @@
+{
+  "brand": "debriefher",
+  "slug": "real-first-date-green-flags-save-this",
+  "date": "2026-12-29",
+  "theme": "green-flags-first-date",
+  "caption": "calling bare minimum behavior a green flag is how we lose three months on a guy who just held the door once 😭 save this before your next first date so you know what real effort actually feels like. (and if you want to debrief a date without the group chat judging you, Debra is an AI who listens with zero judgment 💗)",
+  "hashtags": [
+    "#datingadvice",
+    "#firstdate",
+    "#greenflags",
+    "#girltalk"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "5 real first-date green flags (most girls miss #4)"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "Real first-date green flags (save this)",
+      "items": [
+        "He picked the spot — didn't make you plan your own date.",
+        "He asks real follow-ups instead of waiting for his turn.",
+        "Your phone stays face-down — you're not bored once.",
+        "You feel calm in the Uber home — not replaying every word.",
+        "He texts that night instead of playing the 48-hour game."
+      ]
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 2,
+  "chat_style": "app",
+  "screens": [
+    "list"
+  ],
+  "format": "D3",
+  "format_name": "save-this-list",
+  "cover_style": "pink",
+  "end_card": false,
+  "app_mention": false,
+  "cover_hook": "text-hook",
+  "slot": "18:30",
+  "playbook_type": "EYES",
+  "pass_gate": "PASS",
+  "three_flop_reset": true,
+  "scheduled_at": "2026-12-29T18:30:00+01:00"
+}
