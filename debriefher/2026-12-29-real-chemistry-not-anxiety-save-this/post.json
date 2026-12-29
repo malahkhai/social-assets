@@ -1,0 +1,65 @@
+{
+  "brand": "debriefher",
+  "slug": "real-chemistry-not-anxiety-save-this",
+  "date": "2026-12-29",
+  "theme": "chemistry-check",
+  "caption": "half the time we call it \"butterflies\" when it's literally just our nervous system working overtime on a Tuesday night 😭 save this for after your next date so you can tell real chemistry from anxiety. (Debra in DebriefHer is an AI who listens with zero judgment when you want to talk a date through without the group chat telling you to chill 💗)",
+  "hashtags": [
+    "#datingadvice",
+    "#datingtips",
+    "#girltalk",
+    "#firstdate",
+    "#dating"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "woman-hat-red-hair",
+  "photos": [
+    "woman-hat-red-hair"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "5 signs it's real chemistry — not anxiety (#5 hits)",
+      "background": "woman-hat-red-hair"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "Real chemistry vs. anxiety (save this)",
+      "items": [
+        "Your shoulders actually drop when you sit across from him.",
+        "Silence in the car feels easy, not like a pop quiz.",
+        "You remember how you felt — not just how you looked.",
+        "You're curious about him, not panicked about his next text.",
+        "You stop rehearsing every message before hitting send."
+      ]
+    },
+    {
+      "template": "debra-pink",
+      "role": "end",
+      "cta": "Talk to Debra in DebriefHer"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 3,
+  "chat_style": "app",
+  "screens": [
+    "list"
+  ],
+  "format": "D3",
+  "format_name": "save-this-list",
+  "cover_style": "photo",
+  "end_card": true,
+  "app_mention": true,
+  "cover_hook": "woman-provocative"
+}
