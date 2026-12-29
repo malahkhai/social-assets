@@ -1,0 +1,48 @@
+{
+  "type": "video",
+  "format": "v7-showcase-video",
+  "brand": "renewed-faith",
+  "slug": "v7-morning-reset-video",
+  "date": "2026-12-29",
+  "slot": "18:30",
+  "format_tag": "V7",
+  "format_name": "v7-product-showcase",
+  "brand_mention": true,
+  "caption": "Give God the first minute, before your phone. Today's Scripture in the World English Bible is on the Home screen in Renewed Faith. Link in bio.",
+  "hashtags": [
+    "#Faith",
+    "#PrayerLife",
+    "#Jesus",
+    "#Christian",
+    "#FaithTok"
+  ],
+  "buffer_text": "Give God the first minute, before your phone. Today's Scripture in the World English Bible is on the Home screen in Renewed Faith. Link in bio.\n\n#Faith #PrayerLife #Jesus #Christian #FaithTok",
+  "photo": "mug-by-window",
+  "hook": [
+    "Before your phone gets your first minute"
+  ],
+  "screens": [
+    "ui-home-screen.png"
+  ],
+  "outro": "/workspace/social-assets-tools/assets/v7/outro-v7.mp4",
+  "music": null,
+  "video": {
+    "file": "rf-v7-2026-12-29.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 10.52,
+    "size_bytes": 2715016
+  },
+  "photos": [
+    "mug-by-window"
+  ],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "playbook_type": "SALES",
+  "pass_gate": "PASS"
+}
