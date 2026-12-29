@@ -40,7 +40,8 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 9.0,
-    "size_bytes": 2295028
+    "size_bytes": 2295028,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@686d347aba6dd1ed751ef570d63837f175ce452f/renewed-faith/2026-12-29-t5-nobody-knows-what-it-took-video/video.mp4"
   },
   "music": null,
   "photo": "wooden-church-aisle",
