@@ -72,7 +72,8 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 18.67,
-    "size_bytes": 2836753
+    "size_bytes": 2836753,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@55ed89d4d8332701a10d013a82510d1c33bd0c9a/debriefher/2026-12-29-five-signs-you-like-the-idea-of-him-video/video.mp4"
   },
   "music": {
     "id": "holiznacc0-day-dreams",
@@ -103,5 +104,7 @@
   "app_mention": false,
   "cover_hook": "woman-provocative",
   "slot": "22:45",
-  "playbook_type": "SALES"
+  "playbook_type": "SALES",
+  "scheduled_at": "2026-12-29T22:45:00+01:00",
+  "buffer_post_id": "6b341fdcf825697b226f589f"
 }
