@@ -52,5 +52,9 @@
   "app_mention": false,
   "cover_hook": "text-hook",
   "buffer_post_id": "6b34e73a98eccc947ca92977",
-  "scheduled_at": "2026-12-30T13:00:00+01:00"
+  "scheduled_at": "2026-12-30T13:00:00+01:00",
+  "slot": "13:00",
+  "playbook_type": "EYES",
+  "pass_gate": "PASS",
+  "three_flop_reset": true
 }
