@@ -1,0 +1,64 @@
+{
+  "type": "video",
+  "format": "video",
+  "brand": "renewed-faith",
+  "slug": "t1-newyear-give-god-the-first-word-video",
+  "date": "2026-12-30",
+  "caption": "Before the resolutions and the countdown, start the new year in prayer. 🤍",
+  "theme": "newyear-first-word",
+  "hashtags": [
+    "#Faith",
+    "#PrayerLife",
+    "#Jesus",
+    "#Christian",
+    "#FaithTok"
+  ],
+  "templates": [
+    "rf-line"
+  ],
+  "transitions": [],
+  "slides": [
+    {
+      "template": "rf-line",
+      "title": "Before you write resolutions, give God the first word.",
+      "background": "night-sky"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 10.0,
+    "size_bytes": 2684951,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@5912213be0477954fc7942ebef947c472c8e3ca9/renewed-faith/2026-12-30-t1-newyear-give-god-the-first-word-video/video.mp4"
+  },
+  "music": {
+    "id": "trgbanks-great-aunt-henrietta",
+    "title": "Great Aunt Henrietta",
+    "artist": "TRG Banks",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/TRG_Banks/Dreamland/Great_Aunt_Henrietta/"
+  },
+  "photo": "night-sky",
+  "photos": [
+    "night-sky"
+  ],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "format_tag": "T1",
+  "format_template": 1,
+  "format_name": "keep-going-line",
+  "season": "newyear",
+  "brand_mention": false,
+  "winner_id": null,
+  "slot": "20:00",
+  "brief": "v2-2026-12-04",
+  "rendered_at": "2026-12-30T19:31:04",
+  "buffer_text": "Before the resolutions and the countdown, start the new year in prayer. 🤍\n\n#Faith #PrayerLife #Jesus #Christian #FaithTok"
+}
