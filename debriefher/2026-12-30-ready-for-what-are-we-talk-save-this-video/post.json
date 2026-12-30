@@ -1,0 +1,86 @@
+{
+  "type": "video",
+  "format": "D3",
+  "brand": "debriefher",
+  "slug": "ready-for-what-are-we-talk-save-this-video",
+  "date": "2026-12-30",
+  "caption": "pretending you're chill while drafting the \"so… what are we\" text in your Notes app for the third time 😭 save this for the guy you're seeing right now, especially #5. (Debra in DebriefHer is an AI who listens with zero judgment when you want to talk it through before you hit send 💗)",
+  "theme": "what-are-we-timing",
+  "hashtags": [
+    "#datingadvice",
+    "#situationship",
+    "#whatarewe",
+    "#datingtips"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "transitions": [
+    "cut",
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "seconds": 4,
+      "title": "Signs you're ready for the 'what are we' talk (most ignore #5)"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "seconds": 9,
+      "title": "Save this: you're ready to ask when…",
+      "items": [
+        "You quietly stopped swiping on anyone else",
+        "You've met his friends and passed the vibe check",
+        "Plans for next month don't feel weird to bring up",
+        "You've drafted the text in your Notes app twice",
+        "You'd rather know than decode one more \"haha\""
+      ]
+    },
+    {
+      "template": "debra-pink",
+      "role": "end",
+      "seconds": 3,
+      "cta": "Talk to Debra in DebriefHer"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 15.67,
+    "size_bytes": 1232606
+  },
+  "music": {
+    "id": "holiznacc0-bubbles-lofi-bright-relaxed",
+    "title": "Bubbles ( Lofi , Bright , Relaxed )",
+    "artist": "HoliznaCC0",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/bubbles-lofi-bright-relaxed/"
+  },
+  "photo": "",
+  "photos": [],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 3,
+  "chat_style": "app",
+  "screens": [
+    "list"
+  ],
+  "format_name": "save-this-list",
+  "cover_style": "pink",
+  "end_card": true,
+  "app_mention": true,
+  "cover_hook": "text-hook"
+}
