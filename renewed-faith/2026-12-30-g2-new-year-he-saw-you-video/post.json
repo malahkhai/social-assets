@@ -1,0 +1,78 @@
+{
+  "type": "video",
+  "format": "slideshow-video",
+  "brand": "renewed-faith",
+  "slug": "g2-new-year-he-saw-you-video",
+  "date": "2026-12-30",
+  "caption": "Before 2026 ends, let this be a quiet reminder. 🤍",
+  "theme": "newyear",
+  "hashtags": [
+    "#Faith",
+    "#PrayerLife",
+    "#Jesus",
+    "#Christian",
+    "#FaithTok"
+  ],
+  "templates": [
+    "rf-line",
+    "rf-line",
+    "rf-line",
+    "rf-line"
+  ],
+  "transitions": [
+    "fade",
+    "fade",
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "rf-line",
+      "title": "If this showed up on your feed, God wants you to know…",
+      "background": "soft-sunrise"
+    },
+    {
+      "template": "rf-line",
+      "title": "The year did not have the last word.",
+      "background": "soft-sunrise"
+    },
+    {
+      "template": "rf-line",
+      "title": "What you carried in silence, He saw.",
+      "background": "soft-sunrise"
+    },
+    {
+      "template": "rf-line",
+      "title": "Walk into the new year with Him. 🤍",
+      "background": "soft-sunrise"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 12.97,
+    "size_bytes": 2263333
+  },
+  "music": null,
+  "photo": "soft-sunrise",
+  "photos": [
+    "soft-sunrise"
+  ],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "format_tag": "G2",
+  "format_template": null,
+  "format_name": "this-is-your-sign",
+  "season": null,
+  "brand_mention": false,
+  "winner_id": null,
+  "slot": "18:30",
+  "brief": "v2-2026-12-04",
+  "rendered_at": "2026-12-30T17:45:18",
+  "buffer_text": "Before 2026 ends, let this be a quiet reminder. 🤍\n\n#Faith #PrayerLife #Jesus #Christian #FaithTok"
+}
