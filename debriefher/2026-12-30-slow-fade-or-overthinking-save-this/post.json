@@ -1,0 +1,57 @@
+{
+  "brand": "debriefher",
+  "slug": "slow-fade-or-overthinking-save-this",
+  "date": "2026-12-30",
+  "theme": "slow-fade-current",
+  "caption": "the slow fade is sneaky because nothing actually \"happens\"... the texts just get shorter and the plans get vaguer 🫠 save this for the next time you're squinting at your phone wondering if it's you. (Debra is an AI who'll let you talk it through at 1am with zero judgment 💗)",
+  "hashtags": [
+    "#datingadvice",
+    "#situationship",
+    "#datingtips",
+    "#girltalk"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "woman-hijab-portrait",
+  "photos": [
+    "woman-hijab-portrait"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "Is he slowly fading, or are you overthinking? Sign #5 decides",
+      "background": "woman-hijab-portrait"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "Slow fade vs. busy week (save this)",
+      "items": [
+        "His texts went from paragraphs to \"haha\" and a thumbs up.",
+        "Plans turned into \"we should hang soon\" with no actual day.",
+        "You're the one restarting every conversation now.",
+        "He watches your stories in minutes but replies in hours.",
+        "Busy guys still say \"crazy week, Saturday?\" Fading guys just go quiet."
+      ]
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 2,
+  "chat_style": "app",
+  "screens": [
+    "list"
+  ],
+  "format": "D3",
+  "format_name": "save-this-list",
+  "cover_style": "photo",
+  "end_card": false,
+  "app_mention": false,
+  "cover_hook": "woman-provocative"
+}
