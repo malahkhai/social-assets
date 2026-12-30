@@ -1,0 +1,54 @@
+{
+  "brand": "debriefher",
+  "slug": "signs-its-time-for-what-are-we-save-this",
+  "date": "2026-12-30",
+  "theme": "what-are-we-timing",
+  "caption": "if you're both acting like a couple but nobody's said it out loud, it might be time 👀 save this for before you bring up the \"what are we\" talk with the guy you're seeing. (and if you want to talk it through first without the group chat weighing in, Debra is an AI who listens with zero judgment 💗)",
+  "hashtags": [
+    "#datingadvice",
+    "#situationship",
+    "#whatarewe",
+    "#girltalk"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "Signs it's time for 'what are we' (most girls miss #5)"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "Time for 'what are we' (save this)",
+      "items": [
+        "He makes plans for next weekend, not just 'u up?' at 10pm.",
+        "He introduced you to his friends as more than 'my friend.'",
+        "He remembers the little stuff, like your boss's name and your coffee order.",
+        "You stopped checking if he's still active on Hinge.",
+        "You're already acting like a couple. Nobody's said it out loud."
+      ]
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 2,
+  "chat_style": "app",
+  "screens": [
+    "list"
+  ],
+  "format": "D3",
+  "format_name": "save-this-list",
+  "cover_style": "pink",
+  "end_card": false,
+  "app_mention": false,
+  "cover_hook": "text-hook"
+}
