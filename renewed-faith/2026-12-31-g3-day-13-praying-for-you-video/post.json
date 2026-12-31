@@ -1,0 +1,67 @@
+{
+  "type": "video",
+  "format": "slideshow-video",
+  "brand": "renewed-faith",
+  "slug": "g3-day-13-praying-for-you-video",
+  "date": "2026-12-31",
+  "caption": "Day 13 of praying for you until 2027. 🙏",
+  "theme": "series-until-2027",
+  "hashtags": [
+    "#Faith",
+    "#PrayerLife",
+    "#Jesus",
+    "#Christian",
+    "#FaithTok"
+  ],
+  "templates": [
+    "rf-line",
+    "rf-prayer"
+  ],
+  "transitions": [
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "rf-line",
+      "title": "Day 13 of praying for you until 2027 🙏",
+      "background": "golden-sunrise"
+    },
+    {
+      "template": "rf-prayer",
+      "title": "God, for the one\nwho needs a little hope today:\nlet it find them\nwhen they least expect it.\nAmen.",
+      "background": "golden-sunrise"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 9.0,
+    "size_bytes": 2863689,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@acd2b6b04dbc3b724c9a68966d954d5713f56262/renewed-faith/2026-12-31-g3-day-13-praying-for-you-video/video.mp4"
+  },
+  "music": null,
+  "photo": "golden-sunrise",
+  "photos": [
+    "golden-sunrise"
+  ],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "format_tag": "G3",
+  "format_template": null,
+  "format_name": "series-praying-for-you",
+  "season": null,
+  "series_day": 13,
+  "prayer_id": "p13",
+  "brand_mention": false,
+  "winner_id": null,
+  "slot": "18:30",
+  "brief": "v2-2026-12-04",
+  "rendered_at": "2026-12-31T17:57:16",
+  "buffer_text": "Day 13 of praying for you until 2027. 🙏\n\n#Faith #PrayerLife #Jesus #Christian #FaithTok"
+}
