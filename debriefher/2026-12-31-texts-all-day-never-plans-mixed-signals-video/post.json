@@ -68,7 +68,8 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 12.67,
-    "size_bytes": 1797379
+    "size_bytes": 1797379,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@2c81df9b56fd338bd7513f2668c99db75379766d/debriefher/2026-12-31-texts-all-day-never-plans-mixed-signals-video/video.mp4"
   },
   "music": {
     "id": "holiznacc0-happy-dance",
