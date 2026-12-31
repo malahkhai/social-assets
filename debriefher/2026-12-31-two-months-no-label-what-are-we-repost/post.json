@@ -55,5 +55,16 @@
   "end_card": false,
   "app_mention": false,
   "cover_hook": "woman-provocative",
-  "repost_of": "2026-12-17-two-months-no-label-what-are-we"
+  "repost_of": "2026-12-17-two-months-no-label-what-are-we",
+  "slot": "13:00",
+  "playbook_type": "EYES",
+  "pass_gate": "PASS",
+  "three_flop_reset": true,
+  "three_flop_note": "Monid 31 Dec: 4 scored posts (27-29 Dec, median 120 views) all under the 234-view baseline, 0 comments/shares. Reset: reuse the account's strongest proven winner (17 Dec D2 'what are we', 917 views) as a 14-day winner repost with 1-2 tweaks, instead of the rotation's D1.",
+  "repost_tweaks": [
+    "cover hook shortened to under 12 words (gate fix)",
+    "cover photo woman-blonde-pink -> woman-hoodie-beanie (one-variable visual test)"
+  ],
+  "buffer_post_id": "6b3638e56fcef7f14c7d838e",
+  "buffer_due_at": "2026-12-31T13:00:00+01:00"
 }
