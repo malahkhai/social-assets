@@ -1,0 +1,100 @@
+{
+  "type": "video",
+  "format": "D2",
+  "brand": "debriefher",
+  "slug": "texts-all-day-never-plans-mixed-signals-video",
+  "date": "2026-12-31",
+  "caption": "good morning texts, memes all day, a \"you up?\" at 11:48pm... and not one actual date on the calendar 🫠 would you ask him out yourself or wait and see? tell me in the comments 👇 (Debra is an AI girls' girl who listens to the whole saga with zero judgment and helps you figure out what YOU want 💗)",
+  "theme": "mixed-signals-current",
+  "hashtags": [
+    "#datingadvice",
+    "#situationship",
+    "#mixedsignals",
+    "#girltalk"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink"
+  ],
+  "transitions": [
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "seconds": 4,
+      "title": "He texts me all day but never plans a date. Why?",
+      "background": "woman-journal-bw"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "app_screen": "thread",
+      "seconds": 9,
+      "chat_step": [
+        3,
+        7
+      ],
+      "chat": [
+        {
+          "from": "debra",
+          "text": "Okay babe, real talk. After he texts, how do YOU feel?"
+        },
+        {
+          "from": "you",
+          "text": "Giddy for ten minutes, then checking my phone all through my sister's birthday dinner 😭"
+        },
+        {
+          "from": "debra",
+          "text": "And when you picture a Saturday with him?"
+        },
+        {
+          "from": "you",
+          "text": "...I can't. He's never offered one. Oh. I want plans, not just pings."
+        }
+      ],
+      "ai_note": true,
+      "_chat_pos": 1,
+      "_chat_total": 1,
+      "_chat_style": "app"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 12.67,
+    "size_bytes": 1797379
+  },
+  "music": {
+    "id": "holiznacc0-happy-dance",
+    "title": "Happy Dance",
+    "artist": "HoliznaCC0",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/holiznacc0/power-pop/happy-dance-2/"
+  },
+  "photo": "woman-journal-bw",
+  "photos": [
+    "woman-journal-bw"
+  ],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 2,
+  "chat_style": "app",
+  "screens": [
+    "thread"
+  ],
+  "format_name": "debras-verdict",
+  "cover_style": "photo",
+  "end_card": false,
+  "app_mention": false,
+  "cover_hook": "woman-provocative"
+}
