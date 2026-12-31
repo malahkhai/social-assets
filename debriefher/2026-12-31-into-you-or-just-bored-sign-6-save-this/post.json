@@ -1,0 +1,55 @@
+{
+  "brand": "debriefher",
+  "slug": "into-you-or-just-bored-sign-6-save-this",
+  "date": "2026-12-31",
+  "theme": "signs-hes-actually-into-you",
+  "caption": "if you have to squint at his texts to figure out if he likes you... babe, that's data 👀 save this for the drive home after your next date 📌 (for the 'it's complicated' maybes, Debra is an AI girls' girl who listens to the whole saga with zero judgment and helps you figure out what YOU actually feel 💗)",
+  "hashtags": [
+    "#datingadvice",
+    "#dating",
+    "#situationship",
+    "#girltalk"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "Into you or just bored? Sign #6 settles it (save this)"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "He's actually into you (save this)",
+      "items": [
+        "He picks a real day and time, not \"we should hang sometime\"",
+        "He remembers your coworker drama and asks how it ended",
+        "He texts first on a random Tuesday, not just at 11pm",
+        "He brings you around his friends instead of keeping you a secret",
+        "He notices when you go quiet and checks in",
+        "You never have to decode him. You just know where you stand."
+      ]
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 2,
+  "chat_style": "app",
+  "screens": [
+    "list"
+  ],
+  "format": "D3",
+  "format_name": "save-this-list",
+  "cover_style": "pink",
+  "end_card": false,
+  "app_mention": false,
+  "cover_hook": "text-hook"
+}
