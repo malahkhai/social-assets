@@ -1,0 +1,64 @@
+{
+  "type": "video",
+  "format": "slideshow-video",
+  "brand": "renewed-faith",
+  "slug": "t2-before-the-countdown-pray-this-video",
+  "date": "2026-12-31",
+  "caption": "Before the countdown tonight, give God one quiet minute to close out the year. 🙏",
+  "theme": "new-years-eve-prayer",
+  "hashtags": [
+    "#Faith",
+    "#PrayerLife",
+    "#Jesus",
+    "#Christian",
+    "#FaithTok"
+  ],
+  "templates": [
+    "rf-line",
+    "rf-prayer"
+  ],
+  "transitions": [
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "rf-line",
+      "title": "Before the countdown tonight, pray this one quiet prayer. 🙏",
+      "background": "reading-at-table"
+    },
+    {
+      "template": "rf-prayer",
+      "title": "Lord, thank You for carrying me\nthrough every day of this year.\nI leave behind what You've healed\nand trust You with what's ahead.\nAmen.",
+      "background": "reading-at-table"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 9.67,
+    "size_bytes": 2781317
+  },
+  "music": null,
+  "photo": "reading-at-table",
+  "photos": [
+    "reading-at-table"
+  ],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "format_tag": "T2",
+  "format_template": 2,
+  "format_name": "thirty-seconds-with-god",
+  "season": null,
+  "brand_mention": false,
+  "winner_id": null,
+  "slot": "13:00",
+  "brief": "v2-2026-12-04",
+  "rendered_at": "2026-12-31T12:27:05",
+  "buffer_text": "Before the countdown tonight, give God one quiet minute to close out the year. 🙏\n\n#Faith #PrayerLife #Jesus #Christian #FaithTok"
+}
