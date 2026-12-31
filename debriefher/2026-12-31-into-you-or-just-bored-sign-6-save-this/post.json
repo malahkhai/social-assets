@@ -54,5 +54,10 @@
   "cover_hook": "text-hook",
   "buffer_post_id": "6b3686b4e2ea5b4836642c7f",
   "scheduled_at": "2026-12-31T18:30:00+01:00",
-  "slot": "18:30"
+  "slot": "18:30",
+  "playbook_type": "SALES",
+  "pass_gate": "PASS",
+  "three_flop_reset": true,
+  "three_flop_note": "Monid 31 Dec: 3-flop reset active (4 consecutive scored posts under the 234-view baseline). 13:00 already reused the D2 'what are we' winner, so this slot reuses the other proven winning format, the D3 save-this list (16 Dec 'signs he's actually into you' 839 views; 12 Dec slow fade 827), with fresh copy instead of the rotation's D1 score screen. One-variable test vs the 16 Dec winner: pink text cover instead of the woman-face cover. Cover kept from rotation (pink text-hook).",
+  "cover_mix": "alternate-50"
 }
