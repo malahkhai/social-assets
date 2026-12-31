@@ -40,7 +40,8 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 9.0,
-    "size_bytes": 2863689
+    "size_bytes": 2863689,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@acd2b6b04dbc3b724c9a68966d954d5713f56262/renewed-faith/2026-12-31-g3-day-13-praying-for-you-video/video.mp4"
   },
   "music": null,
   "photo": "golden-sunrise",
