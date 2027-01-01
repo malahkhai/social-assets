@@ -34,7 +34,9 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 10.52,
-    "size_bytes": 4119861
+    "size_bytes": 4119861,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@5d1c3ca0de801cfb2a2e7255513e4afe4f9e048a/renewed-faith/2027-01-01-v7-home-screen-widgets-video/video.mp4",
+    "cdn_branch": "cdn/renewed-faith-2027-01-01-v7-home-screen-widgets"
   },
   "photos": [
     "starry-mountains"
@@ -44,5 +46,7 @@
     "cover.jpg"
   ],
   "playbook_type": "SALES",
-  "pass_gate": "PASS"
+  "pass_gate": "PASS",
+  "buffer_post_id": "6b37d9014ded4d9c910ac41d",
+  "buffer_due_at": "2027-01-01T17:30:00.000Z"
 }
