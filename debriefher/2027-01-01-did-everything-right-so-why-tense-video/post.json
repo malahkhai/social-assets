@@ -1,0 +1,82 @@
+{
+  "type": "video",
+  "format": "D4",
+  "brand": "debriefher",
+  "slug": "did-everything-right-so-why-tense-video",
+  "date": "2027-01-01",
+  "caption": "he picked the cute ramen spot, held the door, actually asked about my job... and I spent the whole night sitting up super straight and laughing a half-second too late 🫠 sometimes the real question isn't \"is he great?\" it's \"was I me?\" which matters more to you: him checking every box, or feeling like yourself around him? tell me in the comments 👇 (Debra is an AI girls' girl who listens to the whole date recap with zero judgment and helps you sort out how YOU actually felt 💗)",
+  "theme": "how-you-felt-on-the-date",
+  "hashtags": [
+    "#datingadvice",
+    "#firstdate",
+    "#datinglife",
+    "#girltalk"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink"
+  ],
+  "transitions": [
+    "fade"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "seconds": 4,
+      "title": "He did everything right. So why was I so tense?"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "app_screen": "home",
+      "seconds": 7,
+      "chat": [
+        {
+          "from": "you",
+          "text": "I just had a date"
+        }
+      ],
+      "tip": "Forget his score for a sec. Did you feel like YOU around him?",
+      "ai_note": true,
+      "_chat_pos": 1,
+      "_chat_total": 1,
+      "_chat_style": "app"
+    }
+  ],
+  "video": {
+    "file": "video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 10.67,
+    "size_bytes": 909409
+  },
+  "music": {
+    "id": "holiznacc0-love-love-love",
+    "title": "Love Love Love",
+    "artist": "HoliznaCC0",
+    "licence": "CC0 1.0 Universal (Public Domain Dedication)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://freemusicarchive.org/music/holiznacc0/power-pop/love-love-love/"
+  },
+  "photo": "",
+  "photos": [],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 2,
+  "chat_style": "app",
+  "screens": [
+    "home"
+  ],
+  "format_name": "december-dating",
+  "cover_style": "pink",
+  "end_card": false,
+  "app_mention": false,
+  "cover_hook": "text-hook"
+}
