@@ -79,5 +79,11 @@
   "cover_style": "pink",
   "end_card": false,
   "app_mention": false,
-  "cover_hook": "text-hook"
+  "cover_hook": "text-hook",
+  "buffer_post_id": "6b38146abb0f54f22da5c862",
+  "buffer_due_at": "2027-01-01T22:45:00+01:00",
+  "slot": "22:45",
+  "playbook_type": "EYES",
+  "pass_gate": "PASS",
+  "three_flop_reset": false
 }
