@@ -52,7 +52,8 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 10.67,
-    "size_bytes": 909409
+    "size_bytes": 909409,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@74ae728e202b0611d27ce91e91c21b326bf412b9/debriefher/2027-01-01-did-everything-right-so-why-tense-video/video.mp4"
   },
   "music": {
     "id": "holiznacc0-love-love-love",
