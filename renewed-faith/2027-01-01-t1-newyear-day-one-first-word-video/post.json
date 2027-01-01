@@ -32,7 +32,8 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 10.0,
-    "size_bytes": 2758234
+    "size_bytes": 2758234,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@c6ad83402234721a8a26685a655c3d6b7d601900/renewed-faith/2027-01-01-t1-newyear-day-one-first-word-video/video.mp4"
   },
   "music": {
     "id": "patrickdavies-entering-autumn",
