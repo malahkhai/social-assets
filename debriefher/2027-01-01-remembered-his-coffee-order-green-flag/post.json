@@ -1,0 +1,94 @@
+{
+  "brand": "debriefher",
+  "slug": "remembered-his-coffee-order-green-flag",
+  "date": "2027-01-01",
+  "theme": "kind-attentive",
+  "caption": "he remembered your order from date one (oat milk latte, extra shot, no foam ☕) AND asked how your sister's job interview went... genuinely attentive, or just really smooth? when the details look good on paper but your gut is still buffering, Debra helps you sort out how YOU actually feel about him, zero judgment (she's an AI girls' girl who just listens 💗). green flag or just smooth? drop your side in the comments 👇",
+  "hashtags": [
+    "#dating",
+    "#greenflags",
+    "#datingadvice",
+    "#girltalk"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "",
+  "photos": [],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "He remembered your coffee order. Green flag or just smooth?"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "app_screen": "score",
+      "chat_step": [
+        5,
+        7
+      ],
+      "chat": [
+        {
+          "from": "debra",
+          "text": "Oat milk, extra shot, no foam, and he got it right on date two. ☕ Forget him for a sec: how excited are YOU to see him again?"
+        }
+      ],
+      "score": {
+        "value": 7,
+        "selected": "Not Sure"
+      },
+      "ai_note": true
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "app_screen": "poll",
+      "chat_step": [
+        6,
+        7
+      ],
+      "chat": [
+        {
+          "from": "debra",
+          "text": "He nailed your order and asked how your sister's interview went. What's your read?"
+        }
+      ],
+      "sides": [
+        {
+          "label": "Green flag",
+          "emoji": "💚",
+          "sub": "he was actually listening"
+        },
+        {
+          "label": "Just smooth",
+          "emoji": "🤔",
+          "sub": "charm isn't the same as effort"
+        }
+      ],
+      "button": "Comment your side",
+      "ai_note": true
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 3,
+  "chat_style": "app",
+  "screens": [
+    "score",
+    "poll"
+  ],
+  "format": "D1",
+  "format_name": "red-flag-or-green-flag",
+  "cover_style": "pink",
+  "end_card": false,
+  "app_mention": false,
+  "cover_hook": "text-hook"
+}
