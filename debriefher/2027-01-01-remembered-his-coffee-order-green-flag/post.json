@@ -90,5 +90,16 @@
   "cover_style": "pink",
   "end_card": false,
   "app_mention": false,
-  "cover_hook": "text-hook"
+  "cover_hook": "text-hook",
+  "slot": "13:00",
+  "playbook_type": "SALES",
+  "pass_gate": "PASS",
+  "three_flop_reset": false,
+  "buffer_post_id": "6b378b4d4ded4d9c91e64142",
+  "buffer_asset_ids": [
+    "6b378b448396a525d2accc2a",
+    "6b378b4500d17fdba37eb473",
+    "6b378b474d8747557a1b90ae"
+  ],
+  "scheduled_paris": "2027-01-01 13:00"
 }
