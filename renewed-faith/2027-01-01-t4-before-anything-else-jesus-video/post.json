@@ -33,7 +33,8 @@
     "video_codec": "h264 (High)",
     "audio_codec": "aac",
     "duration_seconds": 10.0,
-    "size_bytes": 111091
+    "size_bytes": 111091,
+    "url": "https://cdn.jsdelivr.net/gh/malahkhai/social-assets@cabd4cb3a0e331154bc10857b41bc9f459dfbcd5/renewed-faith/2027-01-01-t4-before-anything-else-jesus-video/video.mp4"
   },
   "music": null,
   "photo": "",
