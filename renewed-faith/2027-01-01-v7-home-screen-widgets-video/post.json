@@ -1,0 +1,48 @@
+{
+  "type": "video",
+  "format": "v7-showcase-video",
+  "brand": "renewed-faith",
+  "slug": "v7-home-screen-widgets-video",
+  "date": "2027-01-01",
+  "slot": "18:30",
+  "format_tag": "V7",
+  "format_name": "v7-product-showcase",
+  "brand_mention": true,
+  "caption": "Start 2027 with today's verse and a daily affirmation already on your Home Screen. Renewed Faith. Link in bio.",
+  "hashtags": [
+    "#Faith",
+    "#PrayerLife",
+    "#Jesus",
+    "#Christian",
+    "#FaithTok"
+  ],
+  "buffer_text": "Start 2027 with today's verse and a daily affirmation already on your Home Screen. Renewed Faith. Link in bio.\n\n#Faith #PrayerLife #Jesus #Christian #FaithTok",
+  "photo": "starry-mountains",
+  "hook": [
+    "What meets you the moment you unlock your phone?"
+  ],
+  "screens": [
+    "appstore/appstore-03.png"
+  ],
+  "outro": "/workspace/social-assets-tools/assets/v7/outro-v7.mp4",
+  "music": null,
+  "video": {
+    "file": "rf-v7-2027-01-01.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264 (High)",
+    "audio_codec": "aac",
+    "duration_seconds": 10.52,
+    "size_bytes": 4119861
+  },
+  "photos": [
+    "starry-mountains"
+  ],
+  "files": [
+    "video.mp4",
+    "cover.jpg"
+  ],
+  "playbook_type": "SALES",
+  "pass_gate": "PASS"
+}
