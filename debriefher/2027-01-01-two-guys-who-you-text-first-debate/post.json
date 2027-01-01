@@ -1,0 +1,74 @@
+{
+  "brand": "debriefher",
+  "slug": "two-guys-who-you-text-first-debate",
+  "date": "2027-01-01",
+  "theme": "dating-two-guys",
+  "caption": "tag your girlie who's dating two guys and swears she doesn't have a favorite 👀 (we all know she does, right?) Marcus plans every date down to the reservation, Tyler makes her laugh so hard she snorts in public... she doesn't need a pros and cons spreadsheet, she needs to notice whose name pops into her head first when something wild happens. if you'd rather talk it through without the group chat judging, Debra is an AI in the DebriefHer app who just listens, zero judgment 💗",
+  "hashtags": [
+    "#dating",
+    "#datingadvice",
+    "#girltalk",
+    "#situationship"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "woman-looking-back",
+  "photos": [
+    "woman-looking-back"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "Dating two guys? One question shows who you actually like",
+      "background": "woman-looking-back"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "app_screen": "verdict",
+      "chat_step": [
+        7,
+        7
+      ],
+      "ai_note": true,
+      "chat": [
+        {
+          "from": "debra",
+          "text": "Okay so: Marcus plans the whole date, Tyler makes you snort-laugh at Trader Joe's. No judgment, you're allowed to still be figuring this out 💗"
+        },
+        {
+          "from": "debra",
+          "text": "Here's my question: your Uber driver says something totally unhinged. Who do you want to text about it first?"
+        }
+      ],
+      "tip": "Whose name popped up first? That's worth sitting with.",
+      "button": "Continue"
+    },
+    {
+      "template": "debra-pink",
+      "role": "end",
+      "cta": "Talk to Debra in DebriefHer"
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 3,
+  "chat_style": "app",
+  "screens": [
+    "verdict"
+  ],
+  "format": "D5",
+  "format_name": "debate-comment-bait",
+  "cover_style": "photo",
+  "end_card": true,
+  "app_mention": true,
+  "cover_hook": "woman-provocative"
+}
