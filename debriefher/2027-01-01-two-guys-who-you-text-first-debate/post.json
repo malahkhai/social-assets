@@ -70,5 +70,16 @@
   "cover_style": "photo",
   "end_card": true,
   "app_mention": true,
-  "cover_hook": "woman-provocative"
+  "cover_hook": "woman-provocative",
+  "slot": "18:30",
+  "playbook_type": "SALES",
+  "pass_gate": "PASS",
+  "three_flop_reset": false,
+  "buffer_post_id": "6b37d8cf5871fb99d58267fb",
+  "buffer_asset_ids": [
+    "6b37d8c7a48f01aa3e25ab55",
+    "6b37d8c86e8ec2f4b153f538",
+    "6b37d8ca3334fdbea48e3765"
+  ],
+  "scheduled_paris": "2027-01-01 18:30"
 }
