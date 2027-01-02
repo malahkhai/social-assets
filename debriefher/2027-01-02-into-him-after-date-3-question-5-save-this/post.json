@@ -1,0 +1,58 @@
+{
+  "brand": "debriefher",
+  "slug": "into-him-after-date-3-question-5-save-this",
+  "date": "2027-01-02",
+  "theme": "questions-after-date-3",
+  "caption": "three dates in and your brain is already running a full investigation 🕵️‍♀️ before you decode his reply times one more time, ask YOURSELF a few things first. question #5 is the one that tells you the truth. 📌 save this for after your next date with him. (and if you want to talk it through without the group chat weighing in, Debra is an AI girls' girl who listens with zero judgment and helps you get clarity on the guy you're seeing 💗)",
+  "hashtags": [
+    "#dating",
+    "#datingadvice",
+    "#girltalk",
+    "#talkingstage",
+    "#datingtips"
+  ],
+  "templates": [
+    "debra-pink",
+    "debra-pink"
+  ],
+  "photo": "woman-looking-down-tee",
+  "photos": [
+    "woman-looking-down-tee"
+  ],
+  "slides": [
+    {
+      "template": "debra-pink",
+      "role": "cover",
+      "title": "Into him after date 3? Question #5 settles it (save this)",
+      "background": "woman-looking-down-tee"
+    },
+    {
+      "template": "debra-pink",
+      "role": "card",
+      "title": "Ask yourself after date 3 (save this)",
+      "items": [
+        "Did I feel like myself, or like I was auditioning?",
+        "Does he ask follow-up questions, or just wait for his turn to talk?",
+        "How do I feel the morning after: calm, or buffering?",
+        "Is he making real plans, or still on \"we should hang sometime\"?",
+        "If he never texted again, would I feel relieved or bummed?"
+      ]
+    }
+  ],
+  "files": [
+    "slide-01.jpg",
+    "slide-02.jpg"
+  ],
+  "short_format": true,
+  "slide_count": 2,
+  "chat_style": "app",
+  "screens": [
+    "list"
+  ],
+  "format": "D3",
+  "format_name": "save-this-list",
+  "cover_style": "photo",
+  "end_card": false,
+  "app_mention": false,
+  "cover_hook": "woman-provocative"
+}
